@@ -140,7 +140,7 @@ OrangeMysticMenuDataHeader:
 	db $80 ; flags
 	db 3 ; items
 	db "TicketNaranja@"
-	db "TicketMistico@"
+	db "TicketMístico@"
 	db "Cancelar@"
 
 MysticOldSeaMapMenuDataHeader:
@@ -152,7 +152,7 @@ MysticOldSeaMapMenuDataHeader:
 .MenuData2:
 	db $80 ; flags
 	db 3 ; items
-	db "TicketMistico@"
+	db "TicketMístico@"
 	db "Viej Map Mar@"
 	db "Cancelar@"
 
@@ -179,7 +179,7 @@ ThreeTicketsMenuDataHeader:
 	db $80 ; flags
 	db 4 ; items
 	db "TicketNaranja@"
-	db "TicketMistico@"
+	db "TicketMístico@"
 	db "Viej Map Mar@"
 	db "Cancelar@"
 
