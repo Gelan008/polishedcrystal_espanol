@@ -108,8 +108,8 @@ BattleFactoryHallwayEnterScene:
 .DontSaveAndEndTheSession:
 	writethistext
 		text "¿Cancelar tu"
-		line "desafío en el"
-		cont "Piso de combates?"
+		line "desafío en la"
+		cont "Sala Batalla?"
 
 		para "Ojo, se"
 		line "considerará una"

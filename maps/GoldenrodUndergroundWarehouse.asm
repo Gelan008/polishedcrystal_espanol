@@ -122,7 +122,7 @@ DirectorIntroText:
 	line "Team Rocket?"
 
 	para "Toma. ¡Llévate"
-	line "esta Llave Magné.!"
+	line "esta Llave Magnét!"
 	done
 
 DirectorCardKeyText:

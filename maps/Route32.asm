@@ -965,7 +965,7 @@ MeetFriedaText:
 
 FriedaGivesGiftText:
 	text "¡Aquí tienes una"
-	line "Flecha Venenosa!"
+	line "Flecha Veneno!"
 	done
 
 FriedaFridayText:

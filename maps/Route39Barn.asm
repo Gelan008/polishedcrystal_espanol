@@ -177,7 +177,7 @@ MoomooHappyMooText:
 
 Text_AskGiveBerry:
 	text "¿Dar Baya Aranja o"
-	line "Cidra a Miltank?"
+	line "Zidra a Miltank?"
 	done
 
 Text_GaveOranBerry:
@@ -188,7 +188,7 @@ Text_GaveOranBerry:
 
 Text_GaveSitrusBerry:
 	text "<PLAYER> dio una"
-	line "Baya Cidra a"
+	line "Baya Zidra a"
 	cont "Miltank."
 	done
 
@@ -210,7 +210,7 @@ Text_TotallyHealthy:
 Text_NoBerries:
 	text "<PLAYER> no tiene"
 	line "Bayas Aranja ni"
-	cont "Cidra…"
+	cont "Zidra…"
 	done
 
 Text_RefusedToGiveBerry:

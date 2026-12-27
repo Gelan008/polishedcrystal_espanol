@@ -184,7 +184,7 @@ PluralTable:
 	plural "Despertar",      "Despertares"
 	plural "Protector",      "Protectores"
 	plural "Baya Uvav",      "Bayas Uvav"
-	plural "Carta Eon",      "Cartas Eon"
+	plural "Carta Eón",      "Cartas Eón"
 	plural "Chapa Plata",    "Chapas Plata"
 	plural "Gen Loco",       "Genes Locos"
 	plural "Refleluz",       "Refleluces"

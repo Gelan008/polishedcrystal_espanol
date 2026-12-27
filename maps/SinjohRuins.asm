@@ -17,5 +17,5 @@ SinjohRuins_MapScriptHeader:
 	def_object_events
 
 SinjohRuinsSignpostText:
-	text "Ruinas de Sinjoh"
+	text "Ruinas Sinjoh"
 	done

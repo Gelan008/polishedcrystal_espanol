@@ -159,8 +159,7 @@ BattleTower1FReceptionistScript:
 		cont "bienvenida!"
 
 		para "Puedo acompañarte"
-		line "a la Sala de"
-		cont "combates."
+		line "a la Sala Batalla."
 		done
 	promptbutton
 	checkevent EVENT_BATTLE_TOWER_INTRO
@@ -185,12 +184,12 @@ BattleTower1FReceptionistScript:
 		para "Entrenadores de"
 		line "#mon acuden de"
 		cont "todas partes a"
-		cont "luchar en Salas de"
-		cont "combate diseñadas"
+		cont "luchar en Salas"
+		cont "Batalla diseñadas"
 		cont "especialmente."
 
 		para "Hay muchas Salas"
-		line "de combate en la"
+		line "Batalla en la"
 		cont "Torre Batalla."
 
 		para "En cada Sala hay"
@@ -212,8 +211,7 @@ BattleTower1FReceptionistScript:
 	setscene SCENE_BATTLETOWER1F_NOOP
 	writethistext
 		text "¿Quieres entrar en"
-		line "la Sala de"
-		cont "combates?"
+		line "la Sala Batalla?"
 		done
 	loadmenu MenuDataHeader_BattleInfoCancel
 	verticalmenu
@@ -235,8 +233,8 @@ BattleTower1FReceptionistScript:
 	iffalse .BattleTowerMenu
 	writethistext
 		text "Antes de entrar"
-		line "en la Sala de"
-		cont "combates,"
+		line "en la Sala"
+		cont "Batalla,"
 
 		para "se guardará tu"
 		line "progreso."
@@ -262,7 +260,7 @@ Script_ReturnToBattleTowerChallenge:
 	; Everything ready to go for challenge start
 	writethistext
 		text "Por aquí a tu Sala"
-		line "de combates."
+		line "Batalla."
 		done
 	waitbutton
 	closetext
@@ -365,7 +363,7 @@ BattleTowerTutorTrickScript:
 
 Text_BattleTowerCooltrainerF:
 	text "Hay muchísimas"
-	line "Salas de combate,"
+	line "Salas Batalla,"
 	cont "¡pero yo voy a"
 	cont "ganar en todas!"
 	done

@@ -63,7 +63,7 @@ BattleFactory1FContinueChallenge:
 		line "No guardaste la"
 		cont "partida antes de"
 		cont "salir de la Sala"
-		cont "de Batalla."
+		cont "Batalla."
 
 		para "Lo siento mucho,"
 		line "pero tu desafío"
@@ -160,8 +160,7 @@ BattleFactory1FReceptionistScript:
 		cont "bienvenida!"
 
 		para "Puedo acompañarte"
-		line "al Piso de"
-		cont "combates."
+		line "a la Sala Batalla."
 		done
 	promptbutton
 	checkevent EVENT_BATTLE_FACTORY_INTRO
@@ -188,8 +187,8 @@ BattleFactory1FReceptionistScript:
 		para "Entrenadores de"
 		line "#mon acuden"
 		cont "de todas partes a"
-		cont "luchar en el Piso"
-		cont "de combates."
+		cont "luchar en la Sala"
+		cont "Batalla."
 
 		para "Cada desafío son"
 		line "7 entrenadores."
@@ -201,8 +200,8 @@ BattleFactory1FReceptionistScript:
 		line "la sesión, debes"
 		cont "guardar. Si no, no"
 		cont "podrás retomar"
-		cont "tu desafío del"
-		cont "Piso."
+		cont "tu desafío de"
+		cont "la Sala."
 		prompt
 	; fallthrough
 .BattleFactoryMenu:
@@ -210,8 +209,8 @@ BattleFactory1FReceptionistScript:
 	setscene SCENE_BATTLEFACTORY1F_NOOP
 	writethistext
 		text "¿Quieres entrar"
-		line "en el Piso de"
-		cont "combates?"
+		line "en la Sala"
+		cont "Batalla?"
 		done
 	loadmenu MenuDataHeader_BattleInfoCancel
 	verticalmenu
@@ -227,8 +226,7 @@ BattleFactory1FReceptionistScript:
 .Challenge:
 	writethistext
 		text "Antes de entrar en"
-		line "el Piso de"
-		cont "combates,"
+		line "la Sala Batalla,"
 
 		para "se guardará tu"
 		line "progreso."
@@ -259,8 +257,8 @@ Script_ReturnToRentalChallenge:
 
 	; Everything ready to go for challenge start
 	writethistext
-		text "Por aquí hacia el"
-		line "Piso de combates."
+		text "Por aquí hacia la"
+		line "Sala Batalla."
 		done
 	waitbutton
 	closetext

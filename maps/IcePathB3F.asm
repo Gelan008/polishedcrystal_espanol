@@ -193,9 +193,9 @@ LoreleiRematchSeenText:
 	text "¿Así que luchaste"
 	line "con el Alto Mando?"
 
-	para "Espero que le ba-"
-	line "jaras los humos a"
-	cont "Karen."
+	para "Espero que le"
+	line "hayas bajado los"
+	cont "humos a Karen."
 
 	para "…Eres el nuevo"
 	line "Campeón. ¡Me has"

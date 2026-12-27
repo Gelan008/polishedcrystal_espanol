@@ -108,8 +108,9 @@ Script_BattleRoomLoop:
 	special SoftReset
 .DontSaveAndEndTheSession:
 	writethistext
-		text "¿Salir del desafío"
-		line "Sala de combates?"
+		text "¿Cancelar tu"
+		line "desafío en la"
+		cont "Sala Batalla?"
 
 		para "Ojo, se"
 		line "considerará una"

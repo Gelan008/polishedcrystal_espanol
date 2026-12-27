@@ -563,7 +563,7 @@ PicnickerTiffany1BeatenText:
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "Hago un picnic con"
+	text "Hago un pícnic con"
 	line "mis #mon."
 
 	para "¿Por qué no te"

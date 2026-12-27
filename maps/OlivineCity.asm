@@ -384,10 +384,9 @@ OlivineCityLass1Text:
 	done
 
 OlivineCityYoungster2Text:
-	text "Tanto marineros"
-	line "como campistas"
-	cont "nos encanta"
-	cont "cantar."
+	text "A marineros y"
+	line "campistas nos"
+	cont "encanta cantar."
 
 	para "¡Aunque sus cantos"
 	line "son muy distintos!"

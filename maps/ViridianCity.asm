@@ -103,7 +103,7 @@ ViridianCityTutorDreamEaterScript:
 
 	text "Ahora tu #mon"
 	line "sabe cómo usar"
-	cont "Come Sueños…"
+	cont "Comesueños…"
 
 	para "…Zzzzz…"
 	done
@@ -171,7 +171,7 @@ Text_ViridianCityTutorDreamEater:
 
 Text_ViridianCityTutorQuestion:
 	text "¿Quieres que le"
-	line "enseñe Come Sueños"
+	line "enseñe Comesueños"
 	cont "a tu #mon?"
 	done
 

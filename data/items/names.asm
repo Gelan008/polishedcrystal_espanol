@@ -318,7 +318,7 @@ endc
 	li "Carta Azul"
 	li "CartaRetrato"
 	li "Carta Amor"
-	li "Carta Eon"
+	li "Carta Eón"
 	li "CartMorfosis"
 	li "CartaCeleste"
 	li "Carta Música"

@@ -85,7 +85,7 @@ GenericTrainerGruntM2:
 
 	text "Hace falta pasta,"
 	line "pero ¿vender Colas"
-	cont "de Slowpoke?"
+	cont "Slowpoke?"
 
 	para "¡Es duro ser un"
 	line "Recluta Rocket!"
@@ -94,7 +94,7 @@ GenericTrainerGruntM2:
 GenericTrainerGruntF1:
 	generictrainer GRUNTF, 1, EVENT_BEAT_ROCKET_GRUNTF_1, GruntF1SeenText, GruntF1BeatenText
 
-	text "¡Las Colas de"
+	text "¡Las Colas"
 	line "Slowpoke crecen"
 	cont "rápido!"
 

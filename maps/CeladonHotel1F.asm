@@ -103,7 +103,7 @@ RichBoyGeraldNoBattleText:
 CeladonHotel1FSignpost1Text:
 	text "Hotel Azulona"
 
-	para "¡Disfrute de su"
+	para "¡Disfruta de tu"
 	line "estancia!"
 	done
 
