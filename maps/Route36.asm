@@ -33,7 +33,7 @@ Route36_MapScriptHeader:
 	object_event 21,  9, SPRITE_WEIRD_TREE, SPRITEMOVEDATA_SUDOWOODO, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, SudowoodoScript, EVENT_ROUTE_36_SUDOWOODO
 	object_event 33,  6, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_WANDER, 1, 1, -1, 0, OBJECTTYPE_SCRIPT, 0, ArthurScript, EVENT_ROUTE_36_ARTHUR_OF_THURSDAY
 	object_event 19, 12, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route36FloriaScript, EVENT_FLORIA_AT_SUDOWOODO
-	pokemon_event  7,  6, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_BLUE, ClearText, EVENT_SAW_SUICUNE_ON_ROUTE_36
+	pokemon_event  7,  6, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, ClearText, EVENT_SAW_SUICUNE_ON_ROUTE_36
 	object_event 12,  6, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, Route36CooltrainerfChiaraScript, -1
 	object_event  6, 13, SPRITE_PSYCHIC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerPsychicMark, -1
 	object_event 17, 14, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 5, TrainerSchoolboyAlan1, -1
@@ -307,8 +307,7 @@ TrainerSchoolboyAlan1:
 
 .GiveFireStone:
 	callstd giftm
-	verbosegiveitem FIRE_STONE
-	iffalsefwd .BagFull
+	verbosegiveitem FIRE_STONE, iffalsefwd .BagFull
 	clearflag ENGINE_ALAN_HAS_FIRE_STONE
 	setevent EVENT_ALAN_GAVE_FIRE_STONE
 	jumpstd numberacceptedm
@@ -362,8 +361,7 @@ Route36CooltrainerfChiaraScript:
 	opentext
 	writetext .AfterText1
 	promptbutton
-	verbosegiveitem BINDING_BAND
-	iffalse_endtext
+	verbosegiveitem BINDING_BAND, iffalse_endtext
 	setevent EVENT_GOT_BINDING_BAND_FROM_ROUTE_36_LEADER
 	jumpthisopenedtext
 
@@ -461,8 +459,7 @@ ArthurScript:
 .MetArthur:
 	writetext ArthurGivesGiftText
 	promptbutton
-	verbosegiveitem HARD_STONE
-	iffalsefwd .BagFull
+	verbosegiveitem HARD_STONE, iffalsefwd .BagFull
 	setevent EVENT_GOT_HARD_STONE_FROM_ARTHUR
 	jumpthisopenedtext
 

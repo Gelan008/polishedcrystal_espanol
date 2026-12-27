@@ -581,6 +581,7 @@ LoadNote:
 	add hl, bc
 	bit SOUND_PITCH_SLIDE, [hl]
 	ret z
+	res SOUND_PITCH_SLIDE_DIR, [hl] ; assume decreasing
 	; get note duration
 	ld hl, wChannel1NoteDuration - wChannel1
 	add hl, bc
@@ -603,60 +604,26 @@ LoadNote:
 	ld a, [hli]
 	ld d, [hl]
 	ld e, a
-	; get direction of pitch wheel
+	; Subtract the target frequency, carrying the borrow into the high byte.
 	ld hl, wChannel1PitchWheelTarget - wChannel1
 	add hl, bc
 	ld a, e
 	sub [hl]
 	ld e, a
-	sbc a
-	add d
+	inc hl
+	ld a, d
+	sbc [hl]
 	ld d, a
-	ld hl, wChannel1PitchWheelTarget + 1 - wChannel1
-	add hl, bc
-	sub [hl]
-	jr nc, .greater_than
+	jr nc, .resume
+	; For an increasing slide, negate de to get the distance to the target.
 	ld hl, wChannel1Flags2 - wChannel1
 	add hl, bc
 	set SOUND_PITCH_SLIDE_DIR, [hl]
-	; get frequency
-	ld hl, wChannel1Frequency - wChannel1
-	add hl, bc
-	ld a, [hli]
-	ld d, [hl]
-	ld e, a
-	ld hl, wChannel1PitchWheelTarget - wChannel1
-	add hl, bc
-	ld a, [hli]
+	xor a
 	sub e
 	ld e, a
 	sbc a
-	add d
-	ld d, a
-	ld a, [hl]
 	sub d
-	ld d, a
-	jr .resume
-
-.greater_than
-	ld hl, wChannel1Flags2 - wChannel1
-	add hl, bc
-	res SOUND_PITCH_SLIDE_DIR, [hl]
-	; get frequency
-	ld hl, wChannel1Frequency - wChannel1
-	add hl, bc
-	ld a, [hli]
-	ld d, [hl]
-	; get distance from pitch wheel target
-	ld hl, wChannel1PitchWheelTarget - wChannel1
-	add hl, bc
-	sub [hl]
-	ld e, a
-	sbc a
-	add d
-	ld d, a
-	inc hl
-	sub [hl]
 	ld d, a
 .resume
 	; de = x * [wCurNoteDuration] + y
@@ -1331,10 +1298,10 @@ Music_JumpChannel:
 Music_LoopChannel:
 ; loops xx - 1 times
 ; 	00: infinite
-; params: 3
-;	xx ll hh
+; params: 2
+;	xx rr
 ;		xx : loop count
-;   	ll hh : pointer
+;   	rr : relative pointer
 
 	; get loop count
 	call GetMusicByte
@@ -1343,7 +1310,7 @@ Music_LoopChannel:
 	bit SOUND_LOOPING, [hl] ; has the loop been initiated?
 	jr nz, .checkloop
 	and a ; loop counter 0 = infinite
-	jr z, Music_JumpChannel
+	jr z, .doloop
 	; initiate loop
 	dec a
 	set SOUND_LOOPING, [hl] ; set loop flag
@@ -1357,7 +1324,21 @@ Music_LoopChannel:
 	and a ; are we done?
 	jr z, .endloop
 	dec [hl]
-	jr Music_JumpChannel
+.doloop
+	ld hl, wChannel1MusicAddress - wChannel1
+	add hl, bc
+	; get the relative offset in d
+	call GetMusicByte
+	ld d, a
+	; subtract d from the current address
+	ld a, [hli]
+	sub d
+	jr nc, .nocarry
+	dec [hl]
+.nocarry
+	dec hl
+	ld [hl], a
+	ret
 
 .endloop
 	; reset loop flag
@@ -1370,8 +1351,7 @@ Music_LoopChannel:
 	ld a, [hli]
 	ld d, [hl]
 	ld e, a
-	inc de ; skip
-	inc de ; pointer
+	inc de ; skip relative pointer
 	ld a, d
 	ld [hld], a
 	ld [hl], e
@@ -1504,17 +1484,26 @@ Music_SlidePitchTo:
 
 Music_Tone:
 ; tone
-; params: 1 (dw)
+; params: 1 (db or dw)
 	ld hl, wChannel1Flags2 - wChannel1
 	add hl, bc
 	set SOUND_PITCH_OFFSET, [hl]
 	ld hl, wChannel1PitchOffset - wChannel1
 	add hl, bc
-	call GetMusicWord
-	ld a, e
+	call GetMusicByte
+	bit 7, a
+	jr nz, .big_pitch_offset
+	ld d, 0
+.got_pitch_offset
 	ld [hli], a
 	ld [hl], d
 	ret
+
+.big_pitch_offset
+	and $7f
+	ld d, a
+	call GetMusicByte
+	jr .got_pitch_offset
 
 Music_SoundDuty:
 ; sequence of 4 duty cycles to be looped
@@ -1628,7 +1617,14 @@ Music_Tempo:
 ; global tempo
 ; params: 2
 ;	de: tempo
-	call GetMusicWord
+	call GetMusicByte
+	; de = a + TEMPO_OFFSET
+	assert 0 < TEMPO_OFFSET && TEMPO_OFFSET < 256
+	sub LOW(-TEMPO_OFFSET)
+	ld e, a
+	sbc a
+	inc a
+	ld d, a
 	ld a, [wCurChannel]
 	cp CHAN5
 	jmp nc, SetGlobalTempo
@@ -2103,8 +2099,9 @@ _PlayCry::
 	ld hl, Cries
 	add hl, de
 	add hl, de
+	add hl, de
 
-	ld a, BANK("Cries")
+	ld a, [hli]
 	ld [wMusicBank], a
 
 	ld a, [hli]

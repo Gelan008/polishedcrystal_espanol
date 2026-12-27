@@ -60,6 +60,6 @@ CeladonDeptStore1FDirectoryText:
 
 	para "P4: Farmacia"
 
-	para "P5: Atrio de la"
+	para "P5: Plaza de la"
 	line "    Azotea"
 	done

@@ -19,11 +19,14 @@ FuchsiaCity_MapScriptHeader:
 	warp_event 15, 27, FUCHSIA_SAFARI_BALL_HOUSE, 1
 	warp_event 22, 13, FUCHSIA_AQUARIUM_1F, 1
 	warp_event 23, 13, FUCHSIA_AQUARIUM_1F, 2
+	warp_event 31, 27, FUCHSIA_FISHING_SPEECH_HOUSE, 1
+	warp_event 31, 24, FUCHSIA_FISHING_SPEECH_HOUSE, 3
+	warp_event 32, 24, FUCHSIA_FISHING_SPEECH_HOUSE, 3
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 25, 19, BGEVENT_JUMPTEXT, FuchsiaCitySignText
+	bg_event 35, 16, BGEVENT_JUMPTEXT, FuchsiaCitySignText
 	bg_event  7, 27, BGEVENT_JUMPTEXT, FuchsiaGymSignText
 	bg_event 21, 16, BGEVENT_JUMPTEXT, FuchsiaZooSignText
 	bg_event 27, 29, BGEVENT_JUMPTEXT, WardensHomeSignText
@@ -37,7 +40,6 @@ FuchsiaCity_MapScriptHeader:
 	bg_event  9, 15, BGEVENT_READ, FuchsiaCityZooLaprasSign
 	bg_event 11, 35, BGEVENT_JUMPTEXT, FuchsiaCityCarefulSwimmingSignText
 	bg_event 26, 13, BGEVENT_JUMPTEXT, FuchsiaAquariumSignText
-	bg_event 31, 27, BGEVENT_JUMPTEXT, HouseForSaleSignText
 	bg_event 26, 12, BGEVENT_ITEM + NUGGET, EVENT_FUCHSIA_CITY_HIDDEN_NUGGET
 
 	def_object_events
@@ -47,15 +49,18 @@ FuchsiaCity_MapScriptHeader:
 	object_event 30,  9, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WANDER, 2, 2, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, FuchsiaCityPokefanFText, -1
 	cuttree_event 16, 19, EVENT_FUCHSIA_CITY_CUT_TREE
 	fruittree_event 14, 17, FRUITTREE_FUCHSIA_CITY, LIECHI_BERRY, PAL_NPC_RED
-	pokemon_event  6,  5, DRATINI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_AZURE, EmptyString, -1
-	pokemon_event 12,  6, KANGASKHAN, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_BROWN, EmptyString, -1
-	pokemon_event 26,  6, TAUROS, TAUROS_PALDEAN_FIRE_FORM, SPRITEMOVEDATA_POKEMON, 1 << MORN, PAL_MON_RED, EmptyString, -1
-	pokemon_event 25,  6, TAUROS, NO_FORM, SPRITEMOVEDATA_POKEMON, 1 << DAY, PAL_MON_BROWN, EmptyString, -1
-	pokemon_event 25,  5, TAUROS, PALDEAN_FORM, SPRITEMOVEDATA_POKEMON, 1 << EVE, PAL_MON_BLACK, EmptyString, -1
-	pokemon_event 26,  5, TAUROS, TAUROS_PALDEAN_WATER_FORM, SPRITEMOVEDATA_POKEMON, 1 << NITE, PAL_MON_BLUE, EmptyString, -1
-	pokemon_event 31,  5, CHANSEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_PINK, EmptyString, -1
-	pokemon_event 30, 12, SLOWPOKE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_PINK, EmptyString, -1
+	pokemon_event  6,  5, DRATINI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_AZURE, EmptyString, -1
+	pokemon_event 12,  6, KANGASKHAN, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_BROWN, EmptyString, -1
+	pokemon_event 26,  6, TAUROS, TAUROS_PALDEAN_FIRE_FORM, SPRITEMOVEDATA_POKEMON, 1 << MORN, PAL_MON_RED_BLACK, EmptyString, -1
+	pokemon_event 25,  6, TAUROS, NO_FORM, SPRITEMOVEDATA_POKEMON, 1 << DAY, PAL_MON_TAN_BROWN, EmptyString, -1
+	pokemon_event 25,  5, TAUROS, PALDEAN_FORM, SPRITEMOVEDATA_POKEMON, 1 << EVE, PAL_MON_WHITE_BLACK, EmptyString, -1
+	pokemon_event 26,  5, TAUROS, TAUROS_PALDEAN_WATER_FORM, SPRITEMOVEDATA_POKEMON, 1 << NITE, PAL_MON_BLUE_BLACK, EmptyString, -1
+	pokemon_event 31,  5, CHANSEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PINK, EmptyString, -1
+	pokemon_event 30, 12, SLOWPOKE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_WHITE_PINK, EmptyString, -1
 	object_event  8, 17, SPRITE_LAPRAS, SPRITEMOVEDATA_SWIM_AROUND, 2, 1, -1, 0, OBJECTTYPE_DONOTHING, NO_FORM, DoNothingScript, -1
+	smashrock_event  6, 39
+	object_event  9, 39, SPRITE_ENGINEER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
+	object_event 11, 39, SPRITE_ENGINEER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
 
 FuchsiaCityFlyPoint:
 	setflag ENGINE_FLYPOINT_FUCHSIA
@@ -66,7 +71,7 @@ FuchsiaCitySetUpPaletteSwap:
 	endcallback
 
 .PaletteSwap:
-	paletteswap 9, 31, 0, 19, PAL_BG_ROOF, FuchsiaCityRoofPalettes, SafariZoneRoofPalettes
+	paletteswap 9, 31, 0, 19, PAL_BG_ROOF, GROUP_FUCHSIA_CITY, GROUP_SAFARI_ZONE_HUB
 	db -1 ; end
 
 FuchsiaCityYoungsterText:
@@ -324,15 +329,6 @@ FuchsiaCityZooLaprasSign:
 
 	para "comprender el"
 	line "lenguaje humano."
-	done
-	done
-
-HouseForSaleSignText:
-	text "¿Qué es esto?"
-
-	para "Casa en Venta…"
-	line "Aquí no vive"
-	cont "nadie."
 	done
 
 FuchsiaCityCarefulSwimmingSignText:

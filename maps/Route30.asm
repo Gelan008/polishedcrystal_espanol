@@ -21,7 +21,7 @@ Route30_MapScriptHeader:
 
 	def_object_events
 	object_event  7, 26, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, YoungsterJoey_ImportantBattleScript, EVENT_ROUTE_30_BATTLE
-	pokemon_event  7, 24, PIDGEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_BROWN, ClearText, EVENT_ROUTE_30_BATTLE
+	pokemon_event  7, 24, PIDGEY, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_BROWN, ClearText, EVENT_ROUTE_30_BATTLE
 	object_event  7, 25, SPRITE_RATTATA_BACK, SPRITEMOVEDATA_RATTATA_BACK, 0, 0, -1, PAL_NPC_PURPLE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ROUTE_30_BATTLE
 	object_event  4, 28, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerYoungsterJoey, EVENT_ROUTE_30_YOUNGSTER_JOEY
 	object_event  7, 23, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerYoungsterMikey, -1
@@ -33,6 +33,7 @@ Route30_MapScriptHeader:
 	fruittree_event 12, 39, FRUITTREE_ROUTE_30_1, ORAN_BERRY, PAL_NPC_BLUE
 	fruittree_event 13,  5, FRUITTREE_ROUTE_30_2, PECHA_BERRY, PAL_NPC_PINK
 	itemball_event 10, 35, ANTIDOTE, 1, EVENT_ROUTE_30_ANTIDOTE
+	object_event  3, -5, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
 
 	object_const_def
 	const ROUTE30_YOUNGSTER1
@@ -44,7 +45,7 @@ Route30SetUpPaletteSwap:
 	endcallback
 
 .PaletteSwap:
-	paletteswap 11, 255, 0, 27, PAL_BG_WATER, OverworldWaterPalettes, MrPokemonsHouseRoofPalettes
+	paletteswap 11, 255, 0, 27, PAL_BG_WATER, PAL_BG_WATER, MrPokemonsHouseRoofPalettes
 	db -1 ; end
 
 YoungsterJoey_ImportantBattleScript:
@@ -159,8 +160,7 @@ TrainerYoungsterJoey:
 	checkevent EVENT_GOT_HP_UP_FROM_JOEY
 	iftruefwd .done
 	callstd rematchgiftm
-	verbosegiveitem HP_UP
-	iffalsefwd .PackFull
+	verbosegiveitem HP_UP, iffalsefwd .PackFull
 	setevent EVENT_GOT_HP_UP_FROM_JOEY
 	jumpstd numberacceptedm
 
@@ -171,8 +171,7 @@ TrainerYoungsterJoey:
 	opentext
 	writetext YoungsterJoeyText_GiveHPUpAfterBattle
 	waitbutton
-	verbosegiveitem HP_UP
-	iffalsefwd .PackFull
+	verbosegiveitem HP_UP, iffalsefwd .PackFull
 	clearevent EVENT_JOEY_HP_UP
 	setevent EVENT_GOT_HP_UP_FROM_JOEY
 	jumpstd numberacceptedm

@@ -208,25 +208,6 @@ CopyWarpData::
 	scf
 	ret
 
-CheckOutdoorOrIsolatedMap::
-	cp ISOLATED
-	ret z
-CheckOutdoorMap::
-	cp ROUTE
-	ret z
-	cp TOWN
-	ret
-
-CheckIndoorMap::
-	cp INDOOR
-	ret z
-	cp CAVE
-	ret z
-	cp DUNGEON
-	ret z
-	cp GATE
-	ret
-
 LoadMapAttributes_Connection::
 	ld hl, wMapSetupFlags
 	set MAPSETUP_CONNECTION_F, [hl]
@@ -517,7 +498,7 @@ LoadBlockData::
 	ldh [hVBlank], a
 	ld hl, wOverworldMapBlocks
 	ld bc, wOverworldMapBlocksEnd - wOverworldMapBlocks
-	xor a
+	ld a, [wMapBorderBlock]
 	rst ByteFill
 	call ChangeMap
 	call FillMapConnections
@@ -1093,7 +1074,7 @@ LoadTilesetGFX::
 	ret
 
 BufferScreen::
-	ld hl, wOverworldMapAnchor
+	ld hl, hOverworldMapAnchor
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
@@ -1120,7 +1101,7 @@ BufferScreen::
 	ret
 
 SaveScreen::
-	ld hl, wOverworldMapAnchor
+	ld hl, hOverworldMapAnchor
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
@@ -1128,7 +1109,7 @@ SaveScreen::
 	ld a, [wMapWidth]
 	add 6
 	ldh [hMapObjectIndexBuffer], a
-	ld a, [wPlayerStepDirection]
+	ldh a, [hPlayerStepDirection]
 	and a
 	jr z, .down
 	cp UP
@@ -1165,7 +1146,7 @@ SaveScreen::
 	jr SaveScreen_LoadConnection
 
 LoadConnectionBlockData::
-	ld hl, wOverworldMapAnchor
+	ld hl, hOverworldMapAnchor
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
@@ -1432,12 +1413,13 @@ GetBlockLocation::
 	add 6
 	ld c, a
 	ld b, 0
-	ld hl, wOverworldMapBlocks + 1
-	add hl, bc
+	; Coordinates include 4 tiles of padding, but the buffer has 6.
+	; Add the difference before halving so -5 and -6 use the outermost block.
+	ld hl, wOverworldMapBlocks
 	ld a, e
+	add 2
 	srl a
 	jr z, .nope
-	and a
 .loop
 	srl a
 	jr nc, .ok
@@ -1451,6 +1433,8 @@ GetBlockLocation::
 
 .nope
 	ld c, d
+	inc c
+	inc c
 	srl c
 	ld b, 0
 	add hl, bc

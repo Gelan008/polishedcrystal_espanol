@@ -14,7 +14,7 @@ Route16FuchsiaSpeechHouse_MapScriptHeader:
 
 	def_object_events
 	object_event  2,  3, SPRITE_POKEMANIAC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route16FuchsiaSpeechHouseSuperNerdText, -1
-	object_event  5,  4, SPRITE_LADY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_COMMAND, jumptextfaceplayer, Route16FuchsiaSpeechHouseLadyText, -1
+	object_event  5,  4, SPRITE_LADY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route16FuchsiaSpeechHouseLadyScript, -1
 
 Route16FuchsiaSpeechHouseSuperNerdText:
 	text "Si bajas por el"
@@ -24,11 +24,30 @@ Route16FuchsiaSpeechHouseSuperNerdText:
 	line "a Ciudad Fucsia."
 	done
 
-Route16FuchsiaSpeechHouseLadyText:
-	text "Quien vivía aquí"
-	line "se mudó hace tres"
-	cont "años."
+Route16FuchsiaSpeechHouseLadyScript:
+	checkevent EVENT_GOT_BLUNDRPOLICY_FROM_ROUTE_16_NORTH
+	iftrue_jumptextfaceplayer .Text2
+	faceplayer
+	opentext
+	writetext .Text1
+	promptbutton
+	verbosegiveitem BLUNDRPOLICY, iffalse_endtext
+	setevent EVENT_GOT_BLUNDRPOLICY_FROM_ROUTE_16_NORTH
+	jumpthisopenedtext
+
+.Text2:
+	text "La celebridad que"
+	line "vivía aquí…"
 
 	para "¿Adónde habrá"
 	line "ido?"
+	done
+
+.Text1:
+	text "La celebridad que"
+	line "vivía aquí se mudó"
+	cont "hace tres años."
+
+	para "Pero se dejó este"
+	line "objeto aquí."
 	done

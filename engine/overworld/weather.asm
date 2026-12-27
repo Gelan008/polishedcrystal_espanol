@@ -27,6 +27,7 @@ DoOverworldWeather:
 	and a
 	jr z, .no_cooldown
 	dec a
+	jr z, .finish_cooldown
 	ld [wOverworldWeatherCooldown], a
 .no_cooldown
 
@@ -77,6 +78,8 @@ DoOverworldWeather:
 	ld a, [wOverworldWeatherCooldown]
 	dec a
 	jr nz, .done
+.finish_cooldown
+	ld [wOverworldWeatherCooldown], a
 	call ClearWeather
 	call LoadWeatherGraphics
 	jr .done
@@ -1164,103 +1167,59 @@ IsEvenSpriteIndex:
 	ret
 
 WeatherSpriteLimitCheck:
+; Admit sprites in reverse-OAM priority order.
+; Each candidate touches at most eight counters, once.
+; If it exceeds the ten-sprite limit, undo its tentative counts and hide it.
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wWeatherScratch)
 	ldh [rWBK], a
 
-	; Write (sprite limit + 1) to wWeatherScratch.
-	; Call SpriteLimitExceeded if the sprite overlap count reaches zero.
 	ld a, 11
 	ld hl, wWeatherScratch
-	ld bc, SCREEN_HEIGHT_PX
-	push hl
+	ld bc, SCREEN_HEIGHT_PX + 2 * TILE_WIDTH
 	rst ByteFill
-	pop hl
-
-	ld de, wShadowOAM
-.loop ; for (wShadowOAM -> wShadowOAMEnd)
+	ld h, HIGH(wWeatherScratch)
+	ld de, wShadowOAM + (OAM_COUNT - 1) * OBJ_SIZE
+.loop
 	ld a, [de]
-
-	; convert OAM y coord to screen y coord
-	sub TILE_WIDTH * 2 ; underflows if OAM is above the screen
-	cp SCREEN_HEIGHT_PX + 1
-	jr nc, .next ; OAM is below the screen, or above after underflow
-
-	; increment bytes in wWeatherScratch associated with this sprite
+	; Y=9..159 intersects the display for an 8-pixel sprite. Shift that
+	; interval to 0..150; padding accommodates its final seven scanlines.
+	; Counting the clipped portions too is harmless: overlapping sprites
+	; there also overlap the first/last visible scanline.
+	assert TILE_WIDTH == 8
+	sub TILE_WIDTH + 1
+	cp SCREEN_HEIGHT_PX + TILE_WIDTH - 1
+	jr nc, .next
+	; A zero base low byte makes hl = wWeatherScratch + a when l is replaced.
+	assert LOW(wWeatherScratch) == 0
 	ld l, a
-rept TILE_WIDTH - 1
+for n, 1, TILE_WIDTH + 1
 	dec [hl]
-	call z, SpriteLimitExceeded
+	jr z, .reject{d:n}
+if n < TILE_WIDTH
 	inc l
+endc
 endr
-	dec [hl]
-	call z, SpriteLimitExceeded
+	jr .next
+for n, TILE_WIDTH, 1, -1
+.reject{d:n}
+	inc [hl]
+	dec l
+endr
+.reject1
+	inc [hl]
+	ld a, OAM_YCOORD_HIDDEN
+	ld [de], a
 .next
-	ld a, OBJ_SIZE
-	add e
+	; Page alignment lets e alone walk OAM backwards; carry marks passing entry 0.
+	assert LOW(wShadowOAM) == 0
+	ld a, e
+	sub OBJ_SIZE
 	ld e, a
-	cp LOW(wShadowOAMEnd)
-	jr nz, .loop
+	jr nc, .loop
 	pop af
 	ldh [rWBK], a
-	ret
-
-SpriteLimitExceeded:
-	push hl
-	push de
-
-	; initialize wSpriteOverlapCount to 0.
-	xor a
-	ld [wSpriteOverlapCount], a
-	ld a, l
-	; convert screen y coord to OAM y coord
-	add TILE_WIDTH * 2
-	ld c, a
-	ld hl, wShadowOAM + (OAM_COUNT - 1) * OBJ_SIZE
-	ld e, l ; d is still set to HIGH(wShadowOAM)
-
-	ld b, OAM_COUNT
-.loop
-	; check if OAM y coord is <= (scanline + 16)
-	ld a, [hl]
-	sub c ; get distance between OAM y coord and (scanline + 16)
-	jr z, .continue ; Sprite starts on the scanline; continue
-	jr nc, .next ; OAM's y coord is below the scanline; skip sprite
-.continue
-	; use two's complement to make a positive number
-	cpl
-	inc a
-	; check if distance <= TILE_WIDTH
-	cp TILE_WIDTH
-	jr nc, .next ; distance is greater than TILE_WIDTH; skip sprite
-	ld a, [wSpriteOverlapCount]
-	inc a ; no-optimize inefficient WRAM increment/decrement
-	ld [wSpriteOverlapCount], a
-	cp 11 ; horizontal sprite limit + 1
-	jr c, .next
-	; for all sprites after the 10th, delete them
-	ld a, [hl]
-	ld [hl], OAM_YCOORD_HIDDEN
-	; convert OAM y coord to screen y coord
-	sub TILE_WIDTH * 2
-	; decrement bytes in wWeatherScratch associated with this sprite
-	ld h, HIGH(wWeatherScratch)
-	ld l, a
-rept TILE_WIDTH - 1
-	dec [hl]
-	inc l
-endr
-	dec [hl]
-.next
-	ld hl, -OBJ_SIZE
-	add hl, de
-	ld e, l
-	dec b
-	jr nz, .loop
-
-	pop de
-	pop hl
 	ret
 
 Lightning:
@@ -1284,7 +1243,14 @@ Lightning:
 	farjp OWFadePalettesInit
 
 LoadWeatherGraphics:
+	; Lingering particles still use the previous weather during
+	; transitions.
+	ld a, [wOverworldWeatherCooldown]
+	and a
 	ld a, [wCurWeather]
+	jr z, .got_weather
+	ld a, [wPrevWeather]
+.got_weather
 	assert OW_WEATHER_NONE == 0
 	and a
 	ret z
@@ -1302,5 +1268,131 @@ LoadWeatherGraphics:
 	ld c, [hl]
 	ld hl, vTiles0 tile WEATHER_TILE_1
 	jmp Get2bpp
+
+SetCurrentWeather::
+	farcall GetOvercastIndex
+	and a
+	jr z, .not_raining
+	ld a, [wOvercastCurIntensity]
+	assert OVERCAST_INTENSITY_OVERCAST == 0
+	and a
+	jr z, .not_raining
+	ld b, a
+	ld a, OW_WEATHER_RAIN
+	assert OVERCAST_INTENSITY_RAIN == 1
+	dec b
+	jr z, .set_weather
+	ld a, OW_WEATHER_THUNDERSTORM
+.set_weather
+	ld b, a
+	ld a, [wWeatherFlags]
+	bit OW_WEATHER_DO_FLY_F, a
+	jr nz, .skip_cooldown
+	; if there was weather running then no cooldown
+	ld a, [wCurWeather]
+	and a
+	jr z, .skip_cooldown
+	; No cooldown if switching from rain to thunderstorm or vice versa
+	ld c, a
+	cp OW_WEATHER_RAIN
+	jr nz, .not_rain
+	ld a, b
+	cp OW_WEATHER_THUNDERSTORM
+	jr z, .skip_cooldown
+.not_rain
+	ld a, c
+	cp OW_WEATHER_THUNDERSTORM
+	jr nz, .compare_cur_and_prev_weather
+	ld a, b
+	cp OW_WEATHER_RAIN
+	jr z, .skip_cooldown
+	ld a, c
+.compare_cur_and_prev_weather
+	; if weather is different from previous weather then do cooldown
+	cp b
+	jr nz, .do_cooldown
+.skip_cooldown
+	ld a, b
+	ld [wCurWeather], a
+	xor a
+	ld [wOverworldWeatherCooldown], a
+	; Move any object out of the fixed weather slot before overwriting it.
+	farcall CheckForUsedObjPals
+	farcall LoadWeatherPal
+	jr LoadWeatherGraphics
+
+.do_cooldown
+	ld [wPrevWeather], a
+	ld a, b
+	ld [wCurWeather], a
+	ld a, 32
+	ld [wOverworldWeatherCooldown], a
+	ret
+
+.not_raining
+	ld a, [wMapGroup]
+	cp GROUP_SNOWTOP_MOUNTAIN_OUTSIDE
+	jr z, .snowtop_mountain
+	cp GROUP_SILVER_CAVE_ROOM_3
+	jr nz, .not_snowing
+	ld a, [wMapNumber]
+	cp MAP_SILVER_CAVE_ROOM_3
+	jr nz, .not_snowing
+	jr .snowing
+.snowtop_mountain
+	ld a, [wMapNumber]
+	cp MAP_SNOWTOP_MOUNTAIN_OUTSIDE
+	jr z, .snowing
+	cp MAP_SNOWTOP_MOUNTAIN_INSIDE
+	jr nz, .not_snowing
+.snowing
+	ld a, OW_WEATHER_SNOW
+	jr .set_weather
+
+.not_snowing
+	ld a, [wMapGroup]
+	cp GROUP_RUGGED_ROAD_NORTH
+	jr nz, .no_sandstorm
+	ld a, [wMapNumber]
+	cp MAP_RUGGED_ROAD_NORTH
+	jr z, .sandstorm
+	cp MAP_RUGGED_ROAD_SOUTH
+	jr nz, .no_sandstorm
+.sandstorm
+	ld a, OW_WEATHER_SANDSTORM
+	jr .set_weather
+
+.no_sandstorm
+	ld a, [wMapGroup]
+	cp GROUP_CHERRYGROVE_CITY
+	jr nz, .no_weather
+	ld a, [wMapNumber]
+	cp MAP_CHERRYGROVE_CITY
+	jr z, .cherrygrove_city
+	cp MAP_CHERRYGROVE_BAY
+	jr z, .cherrygrove_bay
+	jr .no_weather
+
+.cherrygrove_city
+	; Guaranteed in Cherrygrove City until the Mystery Egg has been delivered to Elm.
+	eventflagcheck EVENT_GAVE_MYSTERY_EGG_TO_ELM
+	jr nz, .cherrygrove_random
+	ld a, OW_WEATHER_CHERRY_BLOSSOMS
+	jmp .set_weather
+
+.cherrygrove_bay
+	; After the initial arrival, cherry blossoms are only a 10% chance,
+	; and only when no other map weather is active (handled by control flow).
+.cherrygrove_random
+	call Random
+	cp 10 percent
+	jr nc, .no_weather
+	ld a, OW_WEATHER_CHERRY_BLOSSOMS
+	jmp .set_weather
+; fallthrough
+.no_weather
+	assert OW_WEATHER_NONE == 0
+	xor a
+	jmp .set_weather
 
 INCLUDE "data/sprites/weather.asm"

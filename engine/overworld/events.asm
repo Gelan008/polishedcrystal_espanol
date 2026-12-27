@@ -174,6 +174,7 @@ HandleMapTimeAndJoypad:
 HandleMapObjects:
 	farcall HandleNPCStep ; engine/map_objects.asm
 	farcall _HandlePlayerStep
+	farcall UpdateObjectGlowPals
 	ld hl, wPlayerStepFlags
 	bit PLAYERSTEP_STOP_F, [hl]
 	ret z
@@ -286,7 +287,7 @@ CheckTileEvent:
 	jr c, .warp_tile
 
 .connections_disabled
-	call HandlePaletteSwap
+	farcall HandlePaletteSwap
 
 	call CheckCoordEventsEnabled
 	jr z, .coord_events_disabled
@@ -510,6 +511,10 @@ OWPlayerInput:
 	farcall CheckStandingOnIce
 	jr c, .NoAction
 
+	ld a, [wPanningAroundTinyMap]
+	and a
+	jr nz, .PanningAroundSnowtopMountain
+
 	call CheckAPressOW
 	jr c, .Action
 
@@ -524,6 +529,16 @@ OWPlayerInput:
 	push af
 	farcall StopPlayerForEvent
 	pop af
+	scf
+	ret
+
+.PanningAroundSnowtopMountain
+	ldh a, [hJoyPressed]
+	and PAD_B
+	jr z, .NoAction
+	ld a, BANK(SnowtopMountainOutsideStopPanningScript)
+	ld hl, SnowtopMountainOutsideStopPanningScript
+	call CallScript
 	scf
 	ret
 
@@ -566,6 +581,7 @@ TryObjectEvent:
 	ld hl, MAPOBJECT_TYPE
 	add hl, bc
 	ld a, [hl]
+	and $0f
 
 	; failsafe
 	cp NUM_OBJECT_TYPES
@@ -873,10 +889,6 @@ CheckMenuOW:
 	ldh [hMenuReturn], a
 	ldh [hMenuReturn + 1], a
 
-	ld a, [wPanningAroundTinyMap]
-	and a
-	jr nz, .PanningAroundSnowtopMountain
-
 	ldh a, [hJoyPressed]
 	bit B_PAD_SELECT, a
 	jr nz, .Select
@@ -896,16 +908,6 @@ CheckMenuOW:
 .Select:
 	ld a, BANK(SelectMenuScript)
 	ld hl, SelectMenuScript
-	call CallScript
-	scf
-	ret
-
-.PanningAroundSnowtopMountain:
-	ldh a, [hJoyPressed]
-	and PAD_B
-	ret z
-	ld a, BANK(SnowtopMountainOutsideStopPanningScript)
-	ld hl, SnowtopMountainOutsideStopPanningScript
 	call CallScript
 	scf
 	ret
@@ -1308,10 +1310,8 @@ CanUseSweetHoney::
 	cp HI_NYBBLE_CURRENT
 	jr z, .no
 	ld a, [wEnvironment]
-	cp CAVE
-	jr z, .skip_grass_check
-	cp DUNGEON
-	jr z, .skip_grass_check
+	cp FIRST_DIGGABLE_ENV
+	jr nc, .skip_grass_check
 	farcall CheckGrassCollision
 	jr nc, .no
 .skip_grass_check
@@ -1475,8 +1475,6 @@ DoBikeStep::
 	; Queue the call.
 	ld a, SPECIALCALL_BIKESHOP
 	ld [wSpecialPhoneCallID], a
-	xor a
-	ld [wSpecialPhoneCallID + 1], a
 	ld hl, wStatusFlags2
 	res STATUSFLAGS2_BIKE_SHOP_CALL_F, [hl]
 	scf

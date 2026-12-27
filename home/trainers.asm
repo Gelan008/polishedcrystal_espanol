@@ -28,6 +28,7 @@ CheckTrainerBattle::
 	ld hl, MAPOBJECT_TYPE
 	add hl, de
 	ld a, [hl]
+	and $0f
 	sub OBJECTTYPE_TRAINER
 	jr z, .is_trainer
 	assert OBJECTTYPE_TRAINER + 1 == OBJECTTYPE_GENERICTRAINER
@@ -123,6 +124,7 @@ TalkToTrainerAtBC::
 	ld hl, MAPOBJECT_TYPE
 	add hl, bc
 	ld a, [hl]
+	and $0f
 	cp OBJECTTYPE_GENERICTRAINER
 	push af
 
@@ -355,20 +357,3 @@ FacingPlayerDistance::
 	pop bc ; b = distance, c = direction
 	scf
 	ret
-
-PrintWinLossText::
-	ld a, [wBattleResult]
-	and $f
-	ld hl, wWinTextPointer
-	jr z, .got_pointer
-	assert wWinTextPointer + 2 == wLossTextPointer
-	inc hl
-	inc hl
-.got_pointer
-	ld a, [hli]
-	ld h, [hl]
-	ld l, a
-	ld a, [wMapScriptsBank]
-	call FarPrintText
-	call ApplyTilemapInVBlank
-	jmp WaitPressAorB_BlinkCursor

@@ -13,7 +13,7 @@ GoldenrodHoneyHouse_MapScriptHeader:
 
 	def_object_events
 	object_event  2,  4, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GoldenrodHoneyHousePokefanFScript, -1
-	pokemon_event  6,  3, BUTTERFREE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_BLUE, GoldenrodHoneyHouseButterfreeText, -1
+	pokemon_event  6,  3, BUTTERFREE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_AZURE, GoldenrodHoneyHouseButterfreeText, -1
 
 GoldenrodHoneyHousePokefanFScript:
 	checkevent EVENT_GOT_HONEY_FROM_GOLDENROD
@@ -22,8 +22,7 @@ GoldenrodHoneyHousePokefanFScript:
 	opentext
 	writetext .IntroText
 	promptbutton
-	verbosegiveitem SWEET_HONEY
-	iffalse_endtext
+	verbosegiveitem SWEET_HONEY, iffalse_endtext
 	setevent EVENT_GOT_HONEY_FROM_GOLDENROD
 	jumpthisopenedtext
 
@@ -81,16 +80,14 @@ endc
 .Buy1:
 	checkmoney YOUR_MONEY, 1000
 	ifequalfwd HAVE_LESS, .NotEnoughMoney
-	giveitem SWEET_HONEY
-	iffalse_jumpopenedtext .BagFullText
+	giveitem SWEET_HONEY, iffalse_jumpopenedtext .BagFullText
 	takemoney YOUR_MONEY, 1000
 	sjumpfwd .Done
 
 .Buy10:
 	checkmoney YOUR_MONEY, 10000
 	ifequalfwd HAVE_LESS, .NotEnoughMoney
-	giveitem SWEET_HONEY, 10
-	iffalse_jumpopenedtext .BagFullText
+	giveitems SWEET_HONEY, 10, iffalse_jumpopenedtext .BagFullText
 	takemoney YOUR_MONEY, 10000
 
 .Done:

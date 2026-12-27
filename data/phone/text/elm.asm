@@ -109,19 +109,18 @@ ElmPhonePokerusText:
 
 	para "Se multiplica muy"
 	line "rápido e infecta a"
-	cont "otros #mon. Y"
-	cont "ya está."
+	cont "otros #mon."
 
-	para "No parece hacer"
-	line "nada más y"
-	cont "desaparece con"
-	cont "el tiempo."
+	para "Al contagiarse, se"
+	line "esfuerzan más en"
+	cont "su entrenamiento."
 
-	para "Supongo que no"
-	line "hay de qué"
-	cont "preocuparse."
-	
-	para "¡Adiós!"
+	para "Por suerte, no es"
+	line "dañino."
+
+	para "Desaparece con el"
+	line "tiempo, así que"
+	cont "¡no te preocupes!"
 	done
 
 ElmPhoneDisasterText:

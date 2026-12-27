@@ -27,6 +27,7 @@ Route40_MapScriptHeader:
 	smashrock_event  8, 10
 	smashrock_event  6, 9
 	smashrock_event  7, 8
+	object_event  2, 46, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
 
 	object_const_def
 	const ROUTE40_MONICA
@@ -182,8 +183,7 @@ MonicaScript:
 .MetMonica:
 	writetext MonicaGivesGiftText
 	promptbutton
-	verbosegiveitem SHARP_BEAK
-	iffalsefwd MonicaDoneScript
+	verbosegiveitem SHARP_BEAK, iffalsefwd MonicaDoneScript
 	setevent EVENT_GOT_SHARP_BEAK_FROM_MONICA
 	jumpthisopenedtext
 

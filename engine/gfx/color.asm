@@ -13,12 +13,23 @@ CheckShininess:
 	and a
 	ret
 
-InitPartyMenuPalettes:
+LoadPartyMenuPalettes:
 	ld de, wBGPals1
-	ld hl, PartyMenuBGPals
-	ld c, 4 palettes
-	call LoadPalettes
-	call InitPartyMenuOBPals
+	ld hl, GenderAndExpBarPals
+	call LoadPalette_White_Col1_Col2_Black
+	assert GenderAndExpBarPals + 2 colors == HPBarInteriorPals
+rept 3
+	call LoadPalette_White_Col1_Col2_Black
+endr
+	assert HPBarInteriorPals + (3 * 2) colors == StatusIconPals
+rept 8 / 2
+	call LoadPalette_White_Col1_Col2_Black
+endr
+	assert StatusIconPals + 8 colors == EndPartyMenuPals
+	jmp InitPartyMenuOBPals
+
+InitPartyMenuPalettes:
+	call LoadPartyMenuPalettes
 	; fallthrough
 WipeAttrMap:
 	hlcoord 0, 0, wAttrmap
@@ -102,9 +113,6 @@ _LoadStatusIconPalette:
 	add hl, bc
 	ld bc, 2
 	jmp FarCopyColorWRAM
-
-StatusIconPals:
-INCLUDE "gfx/battle/status.pal"
 
 LoadBattleCategoryAndTypePals:
 	ld a, [wPlayerMoveStruct + MOVE_ANIM]
@@ -446,7 +454,7 @@ ApplyAttrMap:
 ApplyAttrMapVBank0::
 	ldh a, [hBGMapMode]
 	push af
-	ld a, 2
+	ld a, TRANSFER_ATTRMAP
 	ldh [hBGMapMode], a
 	call Delay2
 	pop af
@@ -915,178 +923,6 @@ else
 	jr nz, .mono_loop
 endc
 	ret
-
-LoadMapPals:
-	; Which palette group is based on whether we're outside or inside
-	ld a, [wEnvironment]
-	and 7
-	ld e, a
-	ld d, 0
-	ld hl, EnvironmentColorsPointers
-	add hl, de
-	ld e, [hl]
-	add hl, de
-
-	; Further refine by time of day
-	ld a, [wTimeOfDayPal]
-	and 3
-	add a
-	add a
-	add a
-	ld e, a
-	ld d, 0
-	add hl, de
-	ld e, l
-	ld d, h
-
-	; Switch to palettes WRAM bank
-	ldh a, [rWBK]
-	push af
-	ld a, $5
-	ldh [rWBK], a
-
-	ld hl, wBGPals1
-	ld b, 7
-.outer_loop
-	ld a, [de] ; lookup index for TilesetBGPalette
-	push de
-	push hl
-	ld l, a
-	ld h, 0
-	add hl, hl
-	add hl, hl
-	add hl, hl
-	ld de, TilesetBGPalette
-	add hl, de
-	ld e, l
-	ld d, h
-	pop hl
-	ld c, 1 palettes
-.inner_loop
-	ld a, [de]
-	inc de
-	ld [hli], a
-	dec c
-	jr nz, .inner_loop
-	pop de
-	inc de
-	dec b
-	jr nz, .outer_loop
-
-	pop af
-	ldh [rWBK], a
-
-	; special map palettes may overwrite only a subset of the default ones
-	farcall LoadSpecialMapPalette
-
-	ld hl, wPalFlags
-	bit MAP_CONNECTION_PAL_F, [hl]
-	res MAP_CONNECTION_PAL_F, [hl]
-	jr nz, .skip_clearing_obj_pals
-	farcall ClearSavedObjPals
-.skip_clearing_obj_pals
-
-	; only TOWN, ROUTE, or ISOLATED environments load roof palettes
-	ld a, [wEnvironment]
-	cp TOWN
-	jr z, .outside
-	cp ROUTE
-	jr z, .outside
-	cp ISOLATED
-	jr nz, .finish
-.outside
-
-	; some exceptions to the usual rules which do not load roof palettes
-	ld a, [wMapTileset]
-	cp TILESET_SNOWTOP_MOUNTAIN ; covers map_id SNOWTOP_MOUNTAIN_OUTSIDE
-	jr z, .finish
-	cp TILESET_FOREST ; covers map_id YELLOW_FOREST
-	jr z, .finish
-	cp TILESET_FARAWAY_ISLAND ; covers map_id FARAWAY_ISLAND_SOUTH
-	jr z, .finish
-
-	; load a roof palette based on map group and overcast weather
-	farcall GetOvercastIndex
-	and a
-	ld hl, RoofPals
-	jr z, .not_overcast
-	ld hl, OvercastRoofPals
-.not_overcast
-	ld a, [wMapGroup]
-	add a
-	add a
-	ld e, a
-	ld d, 0
-	add hl, de
-	add hl, de
-	add hl, de
-	ld de, 4
-	ld a, [wTimeOfDayPal]
-	and 3
-	cp NITE
-	jr c, .morn_day
-	jr z, .nite
-; eve
-	add hl, de
-.nite
-	add hl, de
-.morn_day
-	ld de, wBGPals1 palette PAL_BG_ROOF + 2
-	ld bc, 4
-	call FarCopyColorWRAM
-
-.finish
-	jmp InitializeSwappedPalette
-
-; input: `de` = palette table (in this bank), `b` = BG palette ID (0-7)
-; palette table order: regular morn, day, nite, eve, overcast morn, day, nite, eve
-SwapColorPalette::
-	; Do not swap if the palette table is NULL.
-	; This allows maps to specify multiple `palette_swap`s for the same palette.
-	ld a, d
-	or e
-	ret z
-
-	; Set `hl` to the `[wTimeOfDayPal]`th palette in the table at `de`.
-	ld a, [wTimeOfDayPal]
-	and 3
-	add a
-	add a
-	add a
-	ld l, a
-	ld h, 0
-	add hl, de
-
-	; Set `de` to the `b`th palette of `wBGPals1`.
-	ld a, b
-	add a
-	add a
-	add a
-	add LOW(wBGPals1)
-	ld e, a
-	adc HIGH(wBGPals1)
-	sub e
-	ld d, a
-
-	; Skip past the regular palettes to the overcast ones if applicable.
-	push hl
-	push de
-	farcall GetOvercastIndex
-	pop de
-	pop hl
-	and a
-	jr z, .not_overcast
-	ld bc, 4 palettes
-	add hl, bc
-.not_overcast
-
-	; Apply the swapped palette.
-	ld bc, 1 palettes
-	jmp FarCopyColorWRAM
-
-INCLUDE "data/tileset_palettes.asm"
-
-INCLUDE "data/maps/environment_colors.asm"
 
 INCLUDE "data/pokemon/palettes.asm"
 

@@ -17,18 +17,27 @@ He tenido planes vagos de hacer un juego de Pokémon durante años. Estoy muy im
 
 ## Descargar y Jugar
 
-La **versión oficial actual** es la **v3.2.3** (la versión "Polished Crystal"). Es completamente jugable de principio a fin e incluye revisiones importantes de la jugabilidad, mecánicas y calidad de vida. Pronto publicaremos un registro de cambios más detallado, pero a continuación puedes encontrar los aspectos más destacados.
+La **versión oficial original** (en inglés) es la **v3.3.0**: **[descárgala aquí](https://github.com/Rangi42/polishedcrystal/releases/latest)**.
 
-- **[Descarga la v3.2.3 aquí](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3)**
+**La traducción al español se está actualizando a la v3.3.0.** Mientras tanto, puedes descargar la última versión publicada de la traducción en la pestaña "releases": [v3.2.x](https://github.com/Gelan008/polishedcrystal_espanol/releases/tag/v3.2.x-es-v1.0).
 
-La versión oficial anterior fue la [v3.1.1](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.1.1) (1 de febrero de 2025).
+**¿Vienes de una versión anterior?** Hay que convertir las partidas guardadas, incluso las de la [v3.2.3](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3). Guarda junto a las escaleras de la segunda planta de un Centro Pokémon en tu juego antiguo, haz una copia de seguridad y usa el [Polished Crystal Save Patcher](https://fellowship-of-the-roms.github.io/polished-save-patcher/) sobre una copia. Esta herramienta está hecha para la versión original; no se ha comprobado con la versión en español.
 
 *Si tienes alguna pregunta sobre cómo jugar o aplicar el parche, ¡[lee las Preguntas Frecuentes (FAQ)](FAQ.md)!*
 
-En español no existe una versión oficial actual, ya que la traducción comenzó con código más actualizado, y de momento no he podido pasar los textos a la v3.2.3, puedes descargar la última versión de la traducción en la pestaña "releases":[v3.2.x](https://github.com/Gelan008/polishedcrystal_espanol/releases/tag/v3.2.x-es-v1.0)
+Si encuentras algún fallo en los textos, házmelo saber.
 
-Si encuentras algún fallo en los textos hazmelo saber.
+## Novedades de la v3.3.0
 
+Estos son algunos de los cambios más destacados desde la [v3.2.3](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3) (12 de diciembre de 2025).
+
+- **Un cuarto personaje jugable**, Krys, basado en el diseño prototipo de Kris.
+- **Nuevos lugares que visitar**, como un teleférico de la Ruta 3 a la Plaza Monte Moon, y un zoo y un acuario en Ciudad Fucsia.
+- **Cambios de clima diarios** en zonas de Johto y Kanto, y flores de cerezo en Ciudad Cerezo y su bahía.
+- **Resurrección de fósiles en Johto**, en el Centro de Investigación de las Ruinas Alfa.
+- **Nuevas opciones de menú** para poner motes a los Pokémon y volver a pescar cuando no pica nada. El tipo de Poder Oculto ahora aparece en la pantalla de datos y en combate.
+
+Consulta el [registro de cambios completo](CHANGELOG.md) (en inglés) para ver más novedades y correcciones. Contiene spoilers.
 
 ## Novedades de la v3.2.3
 

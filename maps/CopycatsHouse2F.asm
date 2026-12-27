@@ -13,11 +13,11 @@ CopycatsHouse2F_MapScriptHeader:
 
 	def_object_events
 	object_event  4,  3, SPRITE_COPYCAT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_TEAL, OBJECTTYPE_SCRIPT, 0, CopycatScript, -1
-	object_event  6,  4, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, DODRIO, -1, PAL_MON_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsDodrioScript, -1
-	object_event  6,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, CLEFAIRY, -1, PAL_MON_PINK, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, EVENT_COPYCATS_HOUSE_2F_DOLL
-	object_event  2,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, GENGAR, -1, PAL_MON_PURPLE, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
-	object_event  7,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, MURKROW, -1, PAL_MON_BLUE, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
-	pokemon_event  0,  4, DITTO, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_PURPLE, CopycatsHouse2FDittoText, -1
+	object_event  6,  4, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, DODRIO, -1, PAL_MON_TAN_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsDodrioScript, -1
+	object_event  6,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, CLEFAIRY, -1, PAL_MON_TAN_PINK, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, EVENT_COPYCATS_HOUSE_2F_DOLL
+	object_event  2,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, GENGAR, -1, PAL_MON_WHITE_RED, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
+	object_event  7,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, MURKROW, -1, PAL_MON_YELLOW_BLUE, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
+	pokemon_event  0,  4, DITTO, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_TAN_PURPLE, CopycatsHouse2FDittoText, -1
 
 	object_const_def
 	const COPYCATSHOUSE2F_COPYCAT
@@ -108,7 +108,7 @@ CopycatEnbyScript:
 	checkevent EVENT_RETURNED_LOST_ITEM_TO_COPYCAT
 	iftrue CopycatReturnedLostItemScript
 	checkkeyitem LOST_ITEM
-	iftrue CopycatFoundLostItemScript
+	iftruefwd CopycatFoundLostItemScript
 	applymovement COPYCATSHOUSE2F_COPYCAT, CopycatSpinMovement
 	faceplayer
 	loadmem wObject1Palette, 0
@@ -140,7 +140,7 @@ CopycatBetaScript:
 	checkevent EVENT_GOT_PASS_FROM_COPYCAT
 	iftruefwd .GotPass
 	checkevent EVENT_RETURNED_LOST_ITEM_TO_COPYCAT
-	iftrue CopycatReturnedLostItemScript
+	iftruefwd CopycatReturnedLostItemScript
 	checkkeyitem LOST_ITEM
 	iftruefwd CopycatFoundLostItemScript
 	applymovement COPYCATSHOUSE2F_COPYCAT, CopycatSpinMovement

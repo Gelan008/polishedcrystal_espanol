@@ -9,6 +9,8 @@ DragonsDenB1F_MapScriptHeader:
 	def_warp_events
 	warp_event 20,  3, DRAGONS_DEN_1F, 3
 	warp_event 19, 29, DRAGON_SHRINE, 1
+	warp_event 19, 26, DRAGON_SHRINE, 3
+	warp_event 20, 26, DRAGON_SHRINE, 4
 
 	def_coord_events
 	coord_event 19, 30, SCENE_DRAGONSDENB1F_CLAIR_GIVES_TM, DragonsDenB1FClairTrigger
@@ -22,7 +24,6 @@ DragonsDenB1F_MapScriptHeader:
 	def_object_events
 	object_event 14, 30, SPRITE_CLAIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_DRAGONS_DEN_CLAIR
 	object_event 20, 23, SPRITE_RIVAL, SPRITEMOVEDATA_WANDER, 2, 2, -1, 0, OBJECTTYPE_SCRIPT, 0, DragonsDenB1FRivalScript, EVENT_RIVAL_DRAGONS_DEN
-	object_event 34, 19, SPRITE_KIMONO_GIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, KimonoGirlMinaScript, -1
 	object_event 20,  8, SPRITE_DRAGON_TAMER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerDragonTamerDarin, -1
 	object_event  8,  8, SPRITE_DRAGON_TAMER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerDragonTamerAdam, -1
 	object_event  4, 17, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerAceDuoDanandcara1, -1
@@ -38,7 +39,6 @@ DragonsDenB1F_MapScriptHeader:
 	object_const_def
 	const DRAGONSDENB1F_CLAIR
 	const DRAGONSDENB1F_RIVAL
-	const DRAGONSDENB1F_KIMONO_GIRL
 
 DragonsDenB1FRivalCallback:
 	checkevent EVENT_BEAT_RIVAL_IN_MT_MOON
@@ -367,87 +367,4 @@ GenericTrainerTwinsLeaandpia2:
 
 .BeatenText:
 	text "Malo."
-	done
-
-KimonoGirlMinaScript:
-	checkevent EVENT_GOT_ABILITYPATCH_FROM_KIMONO_GIRL_MINA
-	iftrue_jumptextfaceplayer .OutroText
-	faceplayer
-	checkevent EVENT_BEAT_KIMONO_GIRL_MINA
-	iftruefwd .Beaten
-	checkevent EVENT_BEAT_KIMONO_GIRL_NAOKO
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_KIMONO_GIRL_SAYO
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_KIMONO_GIRL_ZUKI
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_KIMONO_GIRL_KUNI
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_KIMONO_GIRL_MIKI
-	iffalse_jumptext .IntroText
-	showtext .SeenText
-	winlosstext .BeatenText, 0
-	setlasttalked DRAGONSDENB1F_KIMONO_GIRL
-	loadtrainerwithpal KIMONO_GIRL, MINA, TRAINERPAL_MINA
-	startbattle
-	reloadmapafterbattle
-	setevent EVENT_BEAT_KIMONO_GIRL_MINA
-.Beaten:
-	opentext
-	writetext .AfterText
-	promptbutton
-	verbosegiveitem ABILITYPATCH
-	iffalse_jumpopenedtext .BagFullText
-	setevent EVENT_GOT_ABILITYPATCH_FROM_KIMONO_GIRL_MINA
-	jumpthisopenedtext
-
-.OutroText:
-	text "Valió la pena"
-	line "venir aquí desde"
-	cont "Ciudad Iris."
-
-	para "La Guarida Dragón"
-	line "es ideal para"
-	cont "entrenar."
-	done
-
-.BagFullText:
-	text "…Eso es, una"
-	line "vez que hagas"
-	cont "espacio en tu"
-	cont "Mochila."
-	done
-
-.IntroText:
-	text "Soy una Chica"
-	line "Kimono."
-
-	para "¿No has conocido a"
-	line "mis cinco primas"
-	cont "bailarinas en"
-	cont "Iris?"
-
-	para "Avísame si lo"
-	line "haces."
-	done
-
-.SeenText:
-	text "¡Quien más sabe,"
-	line "menos habla!"
-
-	para "¡Permíteme retar a"
-	line "todos tus #mon!"
-	done
-
-.BeatenText:
-	text "Oh, qué maravilla"
-	line "de entrenador…"
-	done
-
-.AfterText:
-	text "Eres un grandioso"
-	line "entrenador."
-
-	para "¡Eres digno de"
-	line "este objeto!"
 	done

@@ -1,30 +1,18 @@
 LoadWildMonData:
 	call _GrassWildmonLookup
-	jr c, .copy
-	ld hl, wMornEncounterRate
-	xor a
-	ld [hli], a ; morn rate
-	ld [hli], a ; day rate
-	ld [hli], a ; nite rate
-	ld [hl], a  ; eve rate
-	jr .done_copy
-
-.copy
-	inc hl
-	inc hl
-	ld de, wMornEncounterRate
-	ld bc, 3
-	rst CopyBytes
-	ld [de], a ; eve rate = nite rate
-.done_copy
+	call .get_rate
+	ld [wGrassEncounterRate], a
 	call _WaterWildmonLookup
+	call .get_rate
+	ld [wWaterEncounterRate], a
+	ret
+
+.get_rate:
 	ld a, 0 ; no-optimize a = 0
-	jr nc, .no_copy
+	ret nc
 	inc hl
 	inc hl
 	ld a, [hl]
-.no_copy
-	ld [wWaterEncounterRate], a
 	ret
 
 GetWildLocations:
@@ -168,23 +156,18 @@ TryWildEncounter::
 	call GetMapEncounterRate
 	call ApplyMusicEffectOnEncounterRate
 	call ApplyCleanseTagEffectOnEncounterRate
-	call SetBattlerLevel
 	call ApplyAbilityEffectsOnEncounterMon
 	call Random
 	cp b
 	ret
 
 GetMapEncounterRate:
-	ld hl, wMornEncounterRate
 	call CheckOnWater
-	ld a, wWaterEncounterRate - wMornEncounterRate
+	ld a, [wWaterEncounterRate]
 	jr z, .ok
-	ld a, [wTimeOfDay]
+	ld a, [wGrassEncounterRate]
 .ok
-	ld c, a
-	ld b, 0
-	add hl, bc
-	ld b, [hl]
+	ld b, a
 	ret
 
 ApplyMusicEffectOnEncounterRate::
@@ -314,8 +297,19 @@ _ChooseWildEncounter:
 .get_random_mon
 	dec c
 	push hl ; wild mon data pointer
-	ld a, 100
+
+; Roll [0, 100) normally, or [LONG_GRASS_BIAS, 100) in long grass for more rare encounters.
+	ld a, [wPlayerTileCollision]
+	cp COLL_LONG_GRASS
+	ld a, 100 - LONG_GRASS_BIAS
+	ld b, LONG_GRASS_BIAS
+	jr z, .got_prob_params
+	add b ; a = 100
+	ld b, 0
+.got_prob_params
 	call RandomRange
+	add b
+
 	ld b, -1
 	ld h, d
 	ld l, e
@@ -406,7 +400,7 @@ _ChooseWildEncounter:
 	cp c
 	jr z, .loadwildmon
 	inc c
-	jr nz, .get_random_mon
+	jmp nz, .get_random_mon
 
 .loadwildmon
 	ld a, [wCurForm]
@@ -457,12 +451,18 @@ CheckRepelEffect::
 	ret
 
 ApplyAbilityEffectsOnEncounterMon:
-; Consider making the abilities more useful in non-faithful
+; Keep the encounter rate in b for the handler to modify.
 	call GetLeadAbility
 	and a
 	ret z
+	push bc
 	ld hl, .AbilityEffects
-	jmp BattleJumptable
+	ld de, 3
+	call IsInArray
+	pop bc
+	ret nc
+	inc hl
+	jmp IndirectHL
 
 .AbilityEffects:
 	dbw ARENA_TRAP,    .ArenaTrap
@@ -482,7 +482,7 @@ ApplyAbilityEffectsOnEncounterMon:
 	dbw STENCH,        .Stench
 	dbw VITAL_SPIRIT,  .VitalSpirit
 	dbw WHITE_SMOKE,   .WhiteSmoke
-	dbw -1, -1
+	db -1
 
 .ArenaTrap:
 .Illuminate:
@@ -493,17 +493,24 @@ ApplyAbilityEffectsOnEncounterMon:
 	ld b, $ff
 	ret
 
+.Intimidate:
+.KeenEye:
+; Halve encounter rate if enemy is 5+ levels below leading nonfainted mon
+	call SetBattlerLevel
+	ld a, [wCurPartyLevel]
+	add 5 - 1
+	cp c
+	ret nc
+	; fallthrough
 .Infiltrator:
 .QuickFeet:
 .Stench:
 .WhiteSmoke:
-.halve_encounter_rate
-	srl b
-.avoid_rate_underflow
+; Keep a minimum rate of 1 without enabling encounters at 0.
 	ld a, b
-	and a
-	ret nz
-	ld b, 1
+	cp 2
+	ret c
+	srl b
 	ret
 
 .Hustle:
@@ -514,30 +521,26 @@ ApplyAbilityEffectsOnEncounterMon:
 	call Random
 	add a
 	ret c
-	ld a, c
+	ld a, [wBattleType]
+	cp BATTLETYPE_ROAMING
+	ret z
+	ld hl, wCurPartyLevel
+	ld a, [hl]
 	rrca
 	rrca
 	inc a ; round x.5+ up
 	rrca
 	and %11111
-	jr nz, .increased
+	jr nz, .got_increment
 	inc a
-.increased
-	cp MAX_LEVEL
-	jr c, .got_increment
-	ld a, MAX_LEVEL
 .got_increment
-	ld c, a
+	add [hl]
+	cp MAX_LEVEL
+	jr c, .store_level
+	ld a, MAX_LEVEL
+.store_level
+	ld [hl], a
 	ret
-
-.Intimidate:
-.KeenEye:
-; Halve encounter rate if enemy is 5+ levels below leading nonfainted mon
-	ld a, [wCurPartyLevel]
-	add 5
-	cp c
-	ret nc
-	jr .halve_encounter_rate
 
 .FlashFire:
 	push bc

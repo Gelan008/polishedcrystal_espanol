@@ -1056,6 +1056,10 @@ Script_variablesprite:
 	add hl, de
 	call GetScriptByte
 	ld [hl], a
+	; Keep battle text intact until the overworld graphics are reloaded.
+	ld a, [wSpriteUpdatesEnabled]
+	and a
+	ret z
 	farjp ReloadSpriteIndex
 
 Script_appear:
@@ -2047,13 +2051,10 @@ Script_checkcellnum:
 Script_specialphonecall:
 	call GetScriptByte
 	ld [wSpecialPhoneCallID], a
-	xor a
-	ld [wSpecialPhoneCallID + 1], a
 	ret
 
 Script_checkphonecall:
 ; returns false if no special phone call is stored
-
 	ld a, [wSpecialPhoneCallID]
 	and a
 	jr z, .ok
@@ -2298,6 +2299,7 @@ Script_changeblock:
 
 Script_refreshmap::
 	xor a
+	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	call LoadMapPart
 	call GetMovementPermissions
@@ -2522,6 +2524,11 @@ Script_tmhmnotify:
 	; The tm/hm icon overwrites nine font tiles, including
 	; the "▶" needed by the right cursor arrow.
 	farjp LoadFonts_NoOAMUpdate
+
+GetCurTMHMName:
+	ld a, [wCurTMHM]
+	ld [wNamedObjectIndex], a
+	jmp GetTMHMName
 
 Script_gettmhmname:
 	call GetScriptByte
@@ -2774,7 +2781,7 @@ ShowBadgeIcon:
 	ld [hli], a
 	inc a
 	ld [hl], a
-	ld b, 2
+	ld b, MAPS_COPY_SET_DEFAULT_PALS
 	jmp SafeCopyTilemapAtOnce
 
 Script_setquantity:

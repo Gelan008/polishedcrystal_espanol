@@ -18,6 +18,29 @@ Route35CoastNorth_MapScriptHeader:
 	bg_event  5,  9, BGEVENT_JUMPSTD, treegrotto, HIDDENGROTTO_ROUTE_35_COAST
 
 	def_object_events
+	object_event  6, 18, SPRITE_LASS, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerLassRose, -1
+
+GenericTrainerLassRose:
+	generictrainer LASS, ROSE, EVENT_BEAT_LASS_ROSE, LassRoseSeenText, LassRoseBeatenText
+
+	text "¡Heriste a mis"
+	line "#mon con mundo!"
+
+	para "¡Llévalos a un"
+	line "Centro #mon ya!"
+	done
+
+LassRoseSeenText:
+	text "¡Atrapé a estos"
+	line "#mon por todo"
+	cont "el mundo!"
+	done
+
+LassRoseBeatenText:
+	text "¡Oh, no!"
+	line "¡Di la vuelta al"
+	cont "mundo por ellos!"
+	done
 
 Route35CoastNorthAdvancedTipsSignText:
 	text "¡Consejo Avanzado!"

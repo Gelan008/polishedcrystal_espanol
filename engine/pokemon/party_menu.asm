@@ -357,6 +357,7 @@ BT_ConfirmPartySelection:
 BT_DisplayMenu:
 	call CopyMenuHeader
 	xor a
+	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 	call MenuBox
 	call UpdateSprites
@@ -515,6 +516,10 @@ InitPartyMenuLayout:
 
 LoadPartyMenuGFX:
 	call LoadFontsBattleExtra
+	ld hl, GFX_StatusIcons
+	ld de, vTiles2 tile $00
+	lb bc, BANK(GFX_StatusIcons), 8 * 2
+	call DecompressRequest2bpp
 	farcall InitPartyMenuPalettes
 	jmp ClearSpriteAnims2
 
@@ -525,6 +530,7 @@ WritePartyMenuTilemap:
 	set NO_TEXT_SCROLL, [hl]
 
 	xor a
+	assert NO_BG_MAP_TRANSFER == 0
 	ldh [hBGMapMode], a
 
 	hlcoord 0, 0
@@ -533,6 +539,7 @@ WritePartyMenuTilemap:
 	rst ByteFill
 
 	call PlacePartyNicknames
+	call PlacePartyMonStatus
 
 	ld a, [wPartyMenuActionText]
 	and $f0
@@ -549,7 +556,6 @@ WritePartyMenuTilemap:
 
 	call PlacePartyMonLevel
 	call PlacePartyMonGender
-	call PlacePartyMonStatus
 
 	pop af
 	ld [wOptions1], a
@@ -624,12 +630,17 @@ PlacePartyHPBar:
 	pop hl
 	ld d, 6
 	call DrawBattleHPBar
-	ld hl, wHPPals
 	ld a, [wHPPalIndex]
-	ld c, a
-	ld b, 0
-	add hl, bc
-	call SetHPPal
+	ld hl, wPartyMon1HP
+	call GetPartyLocation
+	call GetHPPal
+	ld a, [wHPPalIndex]
+	add LOW(wHPPals)
+	ld l, a
+	adc HIGH(wHPPals)
+	sub l
+	ld h, a
+	ld [hl], d
 	farcall ApplyPartyMenuHPPals ; updates wHPPalIndex
 .skip
 	ld hl, wHPPalIndex
@@ -757,6 +768,7 @@ PlacePartyMonStatus:
 	push hl
 	call PartyMenuCheckEgg
 	jr nz, .next
+
 	push hl
 	ld a, b
 	ld bc, PARTYMON_STRUCT_LENGTH
@@ -764,8 +776,22 @@ PlacePartyMonStatus:
 	rst AddNTimes
 	ld e, l
 	ld d, h
+	call GetStatusConditionOrFaintIndex
 	pop hl
-	call PlaceStatusString
+
+	push af
+	add a
+	ld [hli], a
+	inc a
+	ld [hl], a
+	pop af
+
+	srl a
+	add 4
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	ld [hld], a
+	ld [hl], a
 
 .next
 	pop hl

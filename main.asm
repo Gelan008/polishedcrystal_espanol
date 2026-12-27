@@ -19,6 +19,7 @@ SECTION "Special Events", ROMX
 INCLUDE "engine/events/shiny_ditto.asm"
 INCLUDE "engine/events/shuckle.asm"
 INCLUDE "engine/events/mint_tea.asm"
+INCLUDE "engine/events/eusine.asm"
 
 
 SECTION "bank2", ROMX
@@ -64,6 +65,7 @@ SECTION "Load Map Part", ROMX
 ; do not separate
 INCLUDE "engine/overworld/player_step.asm"
 INCLUDE "engine/overworld/load_map_part.asm"
+INCLUDE "engine/overworld/stream_map_part.asm"
 
 
 SECTION "bank4", ROMX
@@ -284,6 +286,7 @@ INCLUDE "engine/events/card_key.asm"
 INCLUDE "engine/events/basement_key.asm"
 INCLUDE "engine/events/sacred_ash.asm"
 INCLUDE "engine/events/sweet_honey.asm"
+INCLUDE "engine/events/fossils.asm"
 
 
 SECTION "bank14", ROMX
@@ -521,7 +524,6 @@ SECTION "bank38", ROMX
 
 INCLUDE "engine/games/card_flip.asm"
 INCLUDE "engine/games/unown_puzzle.asm"
-;INCLUDE "engine/games/memory_game.asm"
 INCLUDE "engine/gfx/fade.asm"
 
 
@@ -722,7 +724,6 @@ INCLUDE "engine/gfx/dynamic_pals.asm"
 SECTION "Weather System", ROMX
 
 INCLUDE "engine/overworld/weather.asm"
-INCLUDE "engine/events/weather.asm"
 
 
 SECTION "Exp Candy Names", ROMX
@@ -740,3 +741,13 @@ INCLUDE "audio/music/printer.asm"
 SECTION "LureMenu", ROMX
 
 INCLUDE "engine/menus/lure_menu.asm"
+
+
+SECTION "Weekday text", ROMX
+
+INCLUDE "engine/text/weekday.asm"
+
+
+SECTION "Text decoder", ROMX
+
+INCLUDE "engine/text/compressed_text.asm"

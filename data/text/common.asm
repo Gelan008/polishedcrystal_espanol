@@ -1025,12 +1025,12 @@ _BuenaRadioMidnightText8::
 
 SECTION "_BuenaRadioMidnightText9", ROMX
 _BuenaRadioMidnightText9::
-	text "¡Me voy de aquí!"
+	line "¡Me voy de aquí!"
 	done
 
 SECTION "_BuenaRadioMidnightText10", ROMX
 _BuenaRadioMidnightText10::
-	text "…"
+	line "…"
 	done
 
 SECTION "_BuenaOffTheAirText", ROMX
@@ -3004,16 +3004,6 @@ _OakPCText4::
 	text "La conexión al PC"
 	line "del Prof.Oak"
 	cont "se cerró."
-	done
-
-SECTION "_MemoryGameYeahText", ROMX
-_MemoryGameYeahText::
-	text " , yeah!"
-	done
-
-SECTION "_MemoryGameDarnText", ROMX
-_MemoryGameDarnText::
-	text "Rayos…"
 	done
 
 SECTION "_StartMenuContestEndText", ROMX

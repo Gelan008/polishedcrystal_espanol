@@ -527,8 +527,8 @@ WillOWispDescription:
 	done
 
 ThunderWaveDescription:
-	db   "Movimiento que"
-	next "paraliza al rival@"
+	text "Movimiento que"
+	next "paraliza al rival"
 	done
 
 StunSporeDescription:

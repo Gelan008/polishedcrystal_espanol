@@ -93,7 +93,8 @@ BattleFactory1FContinueChallenge:
 		para "Por eso, ¡obtienes"
 		line "este gran premio!"
 		prompt
-	verbosegiveitem MINT_LEAF
+	; Commit the challenge result even if the Bag cannot fit the prize.
+	verbosegiveitem_unsafe MINT_LEAF
 	; fallthrough
 Script_CommitBattleFactoryResult:
 	special Special_BattleTower_CommitChallengeResult

@@ -778,7 +778,7 @@ endc
 	and CAUGHT_MASK ; z = is not caught
 	push af
 	push hl
-	xor a
+	ld a, [wPokedex_Shiny]
 	farcall GetMonPalInBCDE
 	pop hl
 	pop af
@@ -2520,12 +2520,13 @@ _Pokedex_Search:
 
 .SearchOptionRanges:
 	db 2 ; by Number/by Name
-	db NUM_TYPES
-	db NUM_TYPES
-	db NUM_EGG_GROUPS
-	db NUM_EGG_GROUPS
-	db NUM_BODY_COLORS
-	db NUM_SHAPES
+	assert UNKNOWN_T == NUM_TYPES - 1
+	db NUM_TYPES ; discount UNKNOWN_T
+	db NUM_TYPES ; discount UNKNOWN_T
+	db NUM_EGG_GROUPS + 1
+	db NUM_EGG_GROUPS + 1
+	db NUM_BODY_COLORS + 1
+	db NUM_SHAPES + 1
 
 .SearchStringTableLocations:
 	dab .DexOrdering
@@ -3514,9 +3515,32 @@ Pokedex_CopyTypeIconPals:
 	pop hl
 	ret
 
+FastPrintNum:
+; Prints 3 digits of 16bit number in hl with leading zeros + terminator.
+; Assumes hl is between 000-999.
+	ld bc, -100
+	ld a, '0' - 1
+.printloop1
+	inc a
+	add hl, bc
+	jr c, .printloop1
+	ld [de], a
+	inc de
+	ld bc, 10
+	ld a, '9' + 1
+.printloop2
+	dec a
+	add hl, bc
+	jr nc, .printloop2
+	ld [de], a
+	inc de
+	ld a, '0'
+	add l
+	ld [de], a
+	ret
+
 INCLUDE "data/pokemon/dex_order_alpha.asm"
 INCLUDE "data/pokemon/dex_order_new.asm"
-
 
 NewPokedexEntry:
 	; Disable H-blank as invoked in battles.

@@ -74,6 +74,13 @@ SECTION "Trade Graphics", ROMX
 
 TradeScreenGFX:: INCBIN "gfx/trade/trade_screen.2bpp.lzp"
 
+TradePoofCableGFX:: INCBIN "gfx/trade/poof_cable.2bpp.lzp"
+TradeBubbleGFX:: INCBIN "gfx/trade/bubble.2bpp"
+
+TradeGameBoyLZ::   INCBIN "gfx/trade/game_boy_cable.2bpp.lzp"
+TradeBGTilemapLZ:: INCBIN "gfx/trade/background.tilemap.lzp"
+TradeBGAttrmapLZ:: INCBIN "gfx/trade/background.attrmap.lzp"
+
 
 SECTION "Evolution Graphics", ROMX
 
@@ -84,9 +91,10 @@ EggHatchGFX::     INCBIN "gfx/evo/egg_hatch.2bpp"
 
 SECTION "Stats Graphics", ROMX
 
-GFX_Summary:: INCBIN "gfx/stats/summary.2bpp.lzp"
+GFX_Summary::         INCBIN "gfx/stats/summary.2bpp.lzp"
 GFX_Summary_Sprites:: INCBIN "gfx/stats/summary_sprites.2bpp.lzp"
-GFX_Balls:: INCBIN "gfx/stats/balls.2bpp.lzp"
+GFX_Balls::           INCBIN "gfx/stats/balls.2bpp.lzp"
+GFX_StatusIcons::     INCBIN "gfx/stats/status-party.2bpp.lzp"
 
 
 SECTION "Town Map Graphics", ROMX

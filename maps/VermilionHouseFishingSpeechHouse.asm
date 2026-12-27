@@ -10,18 +10,21 @@ VermilionHouseFishingSpeechHouse_MapScriptHeader:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5,  0, BGEVENT_JUMPTEXT, FishingDudesHousePhotoText
+	bg_event  5,  0, BGEVENT_JUMPTEXT, FishingGurusHousePhotoText
 
 	def_object_events
-	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, FishingDudeText, -1
+	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, FishingGuruText, -1
 
-FishingDudeText:
-	text "Soy el Gurú Pesca,"
-	line "el mayor de los"
-	cont "Hermanos Pesca."
+FishingGuruText:
+	text "Soy el Gurú"
+	line "Pescador, el"
+	cont "mediano de los"
+	cont "tres Hermanos"
+	cont "Pescadores."
 
-	para "¿Has visto al Gurú"
-	line "Pescador del Lago"
+	para "¿Has visto a mi"
+	line "amigo, el Colega"
+	cont "Pescador del Lago"
 	cont "de la Furia?"
 
 	para "Sueña con ver al"
@@ -38,7 +41,7 @@ FishingDudeText:
 	cont "sus sueños!"
 	done
 
-FishingDudesHousePhotoText:
+FishingGurusHousePhotoText:
 	text "Es una foto de"
 	line "gente pescando…"
 

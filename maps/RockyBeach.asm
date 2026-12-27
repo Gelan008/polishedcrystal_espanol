@@ -180,16 +180,23 @@ RockyBeachWilhomenaScript:
 .Text1
 	text "Oh, no. Oh, no…"
 
-	para "Mi pobre Pikablu"
-	line "ha desaparecido."
+	para "Mi pobre y pequeño"
+	line "Pikablu ha"
+	cont "desaparecido."
 
 	para "No… No puede haber"
 	line "ido hacia el"
 	cont "Bosque Murmullos."
 
-	para "¡Jamás podré dar"
-	line "con él entre los"
-	cont "árboles…"
+	para "Podría pasarse"
+	line "semanas vagando"
 
-	para "¿Qué voy a hacer?"
+	para "sin encontrar el"
+	line "camino a casa…"
+
+	para "Oh, ¿qué voy a"
+	line "hacer…?"
+
+	para "Snif… Snif…"
+	line "¡Buaaaaa!"
 	done
