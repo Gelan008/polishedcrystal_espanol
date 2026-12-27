@@ -60,7 +60,7 @@ _PlayerDecorationMenu:
 	dw DecoExitMenu,     .exit
 	assert_table_length NUM_DECO_CATEGORIES + 1
 
-.bed:      db "Cama@"
+.bed:      db "Edredón@"
 .carpet:   db "Alfombra@"
 .plant:    db "Planta@"
 .poster:   db "Póster@"

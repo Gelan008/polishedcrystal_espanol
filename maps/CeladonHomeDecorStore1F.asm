@@ -197,7 +197,7 @@ CeladonHomeDecorStore1FCooltrainerfText:
 CeladonHomeDecorStore1FDirectoryText:
 	text "PB: Vestíbulo"
 
-	para "P1: Camas"
+	para "P1: Edredones"
 
 	para "P2: Alfombras"
 

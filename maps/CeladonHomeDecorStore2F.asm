@@ -94,44 +94,44 @@ CeladonHomeDecorStore2FClerkScript:
 .MenuData2:
 	db $80 ; flags
 	db 4 ; items
-	db "Pink      62000¥@"
-	db "PolkaDot  94000¥@"
+	db "Rosa      62000¥@"
+	db "Lunares   94000¥@"
 	db "Pikachu  126000¥@"
 	db "Salir@"
 
 CeladonHomeDecorStore2FClerkText:
 	text "¡Hola! ¿Estás de"
 	line "compras buscando"
-	cont "una cama nueva?"
+	cont "un edredón nuevo?"
 	done
 
 BoughtPinkBedText:
-	text "<PLAYER> compró la"
-	line "Cama Rosa."
+	text "<PLAYER> compró el"
+	line "Edredón Rosa."
 	done
 
 PinkBedSentText:
-	text "La Cama Rosa"
+	text "El Edredón Rosa"
 	line "fue a casa."
 	done
 
 BoughtPolkaDotBedText:
-	text "<PLAYER> compró la"
-	line "Cama Lunares."
+	text "<PLAYER> compró el"
+	line "Edredón Lunares."
 	done
 
 PolkaDotBedSentText:
-	text "La Cama Lunares"
+	text "El Edredón Lunares"
 	line "fue a casa."
 	done
 
 BoughtPikachuBedText:
-	text "<PLAYER> compró la"
-	line "Cama Pikachu."
+	text "<PLAYER> compró el"
+	line "Edredón Pikachu."
 	done
 
 PikachuBedSentText:
-	text "La Cama Pikachu"
+	text "El Edredón Pikachu"
 	line "fue a casa."
 	done
 
@@ -149,14 +149,14 @@ CeladonHomeDecorStore2FPokefanfText:
 	line "cuestan más que"
 	cont "las normales."
 
-	para "Pero la Cama de"
+	para "Pero el Edredón de"
 	line "Pikachu es tan"
-	cont "linda…"
+	cont "lindo…"
 	done
 
 CeladonHomeDecorStore2FDirectoryText:
 	text "¡Suave y"
-	line "esponjosa!"
+	line "esponjoso!"
 
-	para "P1: Camas"
+	para "P1: Edredones"
 	done
