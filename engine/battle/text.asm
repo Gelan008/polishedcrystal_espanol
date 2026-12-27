@@ -58,6 +58,8 @@ _StdBattleTextbox:
 	ret
 
 .EnemyLinebreakTable:
+	dw BattleText_EnemyWasDefeated
+	dw BattleText_EnemyWereDefeated
 	dw TiedAgainstText
 	dw LostAgainstText
 	dw BattleText_WentBackToEnemy

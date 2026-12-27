@@ -890,7 +890,7 @@ PlacePartyMonTMHMCompatibility:
 	db "No apto@"
 
 .string_learned
-	db "Aprendido@"
+	db "Ya sabe@"
 
 PlacePartyMonEvoStoneCompatibility:
 	ld a, [wPartyCount]

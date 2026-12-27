@@ -63,7 +63,7 @@ _PlayerDecorationMenu:
 .bed:      db "Cama@"
 .carpet:   db "Alfombra@"
 .plant:    db "Planta@"
-.poster:   db "Poster@"
+.poster:   db "Póster@"
 .game:     db "Consola@"
 .ornament: db "Adorno@"
 .big_doll: db "Muñeco gde@"
@@ -536,35 +536,35 @@ GetDecoName:
 	dw .bigdoll
 	assert_table_length NUM_DECO_TYPES + 1
 
+.bed:
+	ld a, _BED
+	jr .noun_then_deconame
+
+.carpet:
+	ld a, _CARPET
+	; fallthrough
+.noun_then_deconame:
+	push de
+	call .getdeconame
+	pop de
+	; fallthrough
 .plant:
 	ld a, e
 	jr .getdeconame
 
-.bed:
-	call .plant
-	ld a, _BED
-	jr .getdeconame
-
-.carpet:
-	call .plant
-	ld a, _CARPET
-	jr .getdeconame
-
 .poster:
-	ld a, e
-	call .getpokename
 	ld a, _POSTER
-	jr .getdeconame
+	jr .noun_then_pokename
 
 .doll:
-	ld a, e
-	call .getpokename
 	ld a, _DOLL
-	jr .getdeconame
+	jr .noun_then_pokename
 
 .bigdoll:
-	push de
 	ld a, BIG_
+	; fallthrough
+.noun_then_pokename:
+	push de
 	call .getdeconame
 	pop de
 	ld a, e

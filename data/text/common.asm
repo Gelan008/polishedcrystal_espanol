@@ -1042,16 +1042,16 @@ _BuenaOffTheAirText::
 
 SECTION "Text_EnemyUsed", ROMX
 Text_EnemyUsed::
-	text "¡<ENEMY>"
-	line "usó "
+	text "<ENEMY>"
+	line "¡usó "
 	text_ram wMonOrItemNameBuffer
 	text "!"
 	prompt
 
 SECTION "Text_EnemyUsedOn", ROMX
 Text_EnemyUsedOn::
-	text "¡<ENEMY>"
-	line "usó "
+	text "<ENEMY>"
+	line "¡usó "
 	text_ram wMonOrItemNameBuffer
 	cont "en "
 	text_ram wEnemyMonNickname

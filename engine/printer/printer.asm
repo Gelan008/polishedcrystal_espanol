@@ -220,7 +220,7 @@ PlacePrinterStatusString:
 	ret
 
 String_PressBToCancel:
-	db "Pulsa B para Cancelar@"
+	db "Pulsa B: cancelar@"
 
 PrinterStatusStringPointers:
 	dw GBPrinterString_Null ; @

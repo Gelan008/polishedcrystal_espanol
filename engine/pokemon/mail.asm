@@ -508,7 +508,7 @@ MailboxPC:
 
 .SubMenuDataHeader:
 	db MENU_BACKUP_TILES
-	menu_coords 0, 0, 13, 9
+	menu_coords 0, 0, 15, 9
 	dw .SubMenuData2
 	db 1 ; default option
 

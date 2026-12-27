@@ -329,7 +329,7 @@ CeladonUniversityHyperTestRoomWestwoodScript:
 
 .Question3MenuData:
 	db MENU_BACKUP_TILES
-	menu_coords 0, 1, 13, 11
+	menu_coords 0, 1, 14, 11
 	dw .Question3MenuData2
 	db 1 ; default option
 

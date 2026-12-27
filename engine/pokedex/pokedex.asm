@@ -1617,7 +1617,7 @@ Pokedex_Main:
 	jmp Pokedex_ScheduleScreenUpdateWithHBlank
 
 .ResultString:
-	db " Resultados/  @"
+	db " Result./  @"
 
 Pokedex_Bio:
 	ld a, DEXDISP_BIO

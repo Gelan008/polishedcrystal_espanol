@@ -441,8 +441,8 @@ BattleText_EnemyAreAboutToSwitchWillPlayerSwitchPkmn:
 	done
 
 BattleText_EnemySentOut:
-	text "¡<ENEMY>"
-	line "envió a"
+	text "<ENEMY>"
+	line "¡envió a"
 	cont ""
 	text_ram wEnemyMonNickname
 	text "!"
@@ -1666,8 +1666,8 @@ SuckedUpOozeText:
 	prompt
 
 BattleText_EnemyWithdrew::
-	text "¡<ENEMY>"
-	line "retiró a"
+	text "<ENEMY>"
+	line "¡retiró a"
 	cont ""
 	text_ram wEnemyMonNickname
 	text "!"

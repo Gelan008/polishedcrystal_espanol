@@ -6,13 +6,13 @@ MomPhoneGreetingText:
 	done
 
 MomPhoneLandmarkText:
-	text "Oh, así que estás"
-	line "en "
+	text "Vaya, estás en"
+	line ""
 	text_ram wStringBuffer3
 	text "…"
 
-	para "¿No es ahí donde"
-	line "está "
+	para "¿No es donde está"
+	line ""
 	text_ram wStringBuffer4
 	text "?"
 
@@ -21,8 +21,8 @@ MomPhoneLandmarkText:
 	done
 
 MomPhoneGenericAreaText:
-	text "¿De verdad, estás"
-	line "en "
+	text "¿Así que estás en"
+	line ""
 	text_ram wStringBuffer3
 	text "?"
 

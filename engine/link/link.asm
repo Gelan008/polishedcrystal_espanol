@@ -1360,15 +1360,15 @@ LinkTrade:
 	bccoord 1, 14
 	call PlaceWholeStringInBoxAtOnce
 	call LoadStandardMenuHeader
-	hlcoord 10, 7
-	lb bc, 3, 7
+	hlcoord 8, 7
+	lb bc, 3, 9
 	call LinkTextbox
 	ld de, .TradeCancel
-	hlcoord 12, 8
+	hlcoord 10, 8
 	rst PlaceString
 	ld a, 8
 	ld [w2DMenuCursorInitY], a
-	ld a, 11
+	ld a, 9
 	ld [w2DMenuCursorInitX], a
 	ld a, 1
 	ld [w2DMenuNumCols], a
