@@ -1471,7 +1471,8 @@ _DayCareManIntroEggText::
 	cont "unos #mon."
 
 	para "¡Nos sorprendió"
-	line "hallar un Huevo!"
+	line "encontrar un"
+	cont "Huevo!"
 
 	para "¿No es increíble?"
 
@@ -1499,7 +1500,8 @@ _DayCareLadyIntroEggText::
 	cont "unos #mon."
 
 	para "¡Nos sorprendió"
-	line "hallar un Huevo!"
+	line "encontrar un"
+	cont "Huevo!"
 
 	para "¿No es increíble?"
 

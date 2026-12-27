@@ -321,8 +321,9 @@ RuinsOfAlphResearchCenterScientist4Script:
 	end
 
 .TooBusyText:
-	text "A veces hallamos"
-	line "fósiles en las"
+	text "A veces"
+	line "encontramos"
+	cont "fósiles en las"
 	cont "rocas que"
 	cont "excavamos aquí."
 
@@ -487,7 +488,8 @@ RuinsOfAlphResearchCenterComputerText_GotAllUnown:
 
 	para "Un total de "
 	text_decimal hScriptVar, 1, 2
-	line "formas halladas."
+	line "formas"
+	cont "encontradas."
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:

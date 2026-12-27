@@ -111,8 +111,9 @@ GenericTrainerLassMiriam:
 GenericTrainerSuperNerdJovan:
 	generictrainer SUPER_NERD, JOVAN, EVENT_BEAT_SUPER_NERD_JOVAN, SuperNerdJovanSeenText, SuperNerdJovanBeatenText
 
-	text "Aún no he hallado"
-	line "a #mon fuertes."
+	text "Aún no he"
+	line "encontrado #mon"
+	cont "fuertes."
 
 	para "¿Dónde podrán"
 	line "estar?"

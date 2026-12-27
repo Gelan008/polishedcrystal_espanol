@@ -398,9 +398,9 @@ Route32LyraIntroducesHiddenGrottoesOutroScript:
 	line "Oculto!"
 
 	para "Los Claros Ocultos"
-	line "se hallan entre"
-	cont "árboles o en los"
-	cont "acantilados."
+	line "se encuentran"
+	cont "entre árboles o en"
+	cont "los acantilados."
 
 	para "¡Podría haber"
 	line "#mon increíbles"

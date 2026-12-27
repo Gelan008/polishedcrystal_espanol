@@ -297,7 +297,7 @@ MystriStageCynthiaFinalText:
 	done
 
 MystriStageEggText:
-	text "¡<PLAYER> halló"
+	text "¡<PLAYER> encontró"
 	line "un misterioso"
 	cont "Huevo!"
 	done

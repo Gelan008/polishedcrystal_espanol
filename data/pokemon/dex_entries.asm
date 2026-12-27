@@ -1346,8 +1346,8 @@ OmanytePokedexEntry::
 	next "nadaba por el"
 	next "fondo del mar"
 	page "comiendo plancton."
-	next "A veces se hallan"
-	next "sus fósiles.@"
+	next "Se encuentran a"
+	next "veces sus fósiles.@"
 
 SECTION "OmastarPokedexEntry", ROMX
 OmastarPokedexEntry::

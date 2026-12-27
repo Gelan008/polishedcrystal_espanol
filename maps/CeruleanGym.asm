@@ -371,7 +371,7 @@ CeruleanGymGuyWinText:
 	done
 
 CeruleanGymFoundMachinePartText:
-	text "¡<PLAYER> halló"
+	text "¡<PLAYER> encontró"
 	line "la PiezaMáquina!"
 	done
 

@@ -209,7 +209,8 @@ SSAquaCaptainHowDoYouLikeText:
 
 SSAquaCantFindGranddaughterText:
 	text "Oh, hola… Aún no"
-	line "hallo a mi nieta."
+	line "encuentro a mi"
+	cont "nieta."
 
 	para "Mientras esté a"
 	line "bordo, todo bien,"

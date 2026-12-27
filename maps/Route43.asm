@@ -162,7 +162,7 @@ Route43SightseerfScript:
 
 .AfterText1:
 	text "¡Guau! ¡Por fin he"
-	line "hallado lo que"
+	line "encontrado lo que"
 	cont "buscaba!"
 
 	para "Te daré una"

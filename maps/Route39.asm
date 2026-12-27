@@ -445,8 +445,9 @@ Route39AdvancedTips2Text:
 	cont "Moneda Amuleto"
 	cont "equipada"
 
-	para "ayudará a hallar"
-	line "#mon salvajes"
+	para "ayudará a"
+	line "encontrar #mon"
+	cont "salvajes"
 	cont "con objetos!"
 	done
 

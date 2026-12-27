@@ -113,7 +113,7 @@ BattleGirlPadmaBeatenText:
 	done
 
 YoungsterTylerSeenText:
-	text "¡Puedes hallar"
+	text "¡Puedes encontrar"
 	line "#mon donde sea!"
 
 	para "¡En la hierba, en"

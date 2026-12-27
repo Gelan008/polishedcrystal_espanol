@@ -658,11 +658,12 @@ SnowWarningDescription:
 	done
 
 HoneyGatherDescription:
-	text "El #mon puede"
 if DEF(FAITHFUL)
+	text "El #mon puede"
 	next "recomponer Miel."
 else
-	next "hallar Miel Dulce."
+	text "Puede encontrar"
+	next "Miel Dulce."
 endc
 	done
 

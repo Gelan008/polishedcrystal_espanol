@@ -145,7 +145,8 @@ LyraPhoneSpecialText_LyrasEgg:
 	text_ram wStringBuffer4
 	text " en la"
 	cont "Guardería y han"
-	cont "hallado un Huevo!"
+	cont "encontrado un"
+	cont "Huevo!"
 
 	para "Ya tengo un equipo"
 	line "entero de #mon,"

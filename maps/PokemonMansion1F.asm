@@ -41,8 +41,9 @@ GenericTrainerBurglarPete:
 GenericTrainerBurglarLouis:
 	generictrainer BURGLAR, LOUIS, EVENT_BEAT_BURGLAR_LOUIS, BurglarLouisSeenText, BurglarLouisBeatenText
 
-	text "Solo quiero hallar"
-	line "algo de botín e"
+	text "Solo quiero"
+	line "encontrar algo de"
+	cont "botín e"
 	cont "irme de aquí."
 	done
 

@@ -249,8 +249,8 @@ CeladonCityTeacher2Text:
 
 	para "Si no puedes"
 	line "conseguirlo ahí,"
-	cont "no lo hallarás en"
-	cont "ningún sitio."
+	cont "no lo encontrarás"
+	cont "en ningún sitio."
 
 	para "Vaya… Parezco"
 	line "una dependienta."

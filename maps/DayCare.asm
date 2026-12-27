@@ -296,7 +296,8 @@ DayCareManText_GiveOddEgg:
 	cont "mi mujer."
 
 	para "¡Y nos sorprendió"
-	line "hallar un Huevo!"
+	line "encontrar un"
+	cont "Huevo!"
 
 	para "¿A que es"
 	line "increíble?"

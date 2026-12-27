@@ -328,8 +328,9 @@ PokemonJournalGiovanniScript:
 	cont "abandonó en"
 	cont "Ciudad Verde,"
 
-	para "la policía halló"
-	line "que su Líder,"
+	para "la policía"
+	line "descubrió que su"
+	cont "Líder,"
 	cont "Giovanni, era el"
 	cont "jefe del Team"
 	cont "Rocket."

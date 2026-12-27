@@ -173,9 +173,9 @@ EmbeddedTowerSteven2ChallengeText:
 	text "Máximo: ¡Nos vemos"
 	line "de nuevo, <PLAYER>!"
 
-	para "Hallé muy buenas"
-	line "piedras para mi"
-	cont "colección."
+	para "He encontrado muy"
+	line "buenas piedras"
+	cont "para mi colección."
 
 	para "¿Y qué hay de ti?"
 	line "¿Has vencido otra"

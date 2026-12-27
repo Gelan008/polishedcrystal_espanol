@@ -278,8 +278,9 @@ OakLabSeenAllText:
 OakLabOvalCharmText:
 	text "Llevar el Amuleto"
 	line "Oval aumentará tus"
-	cont "opciones de hallar"
-	cont "un Huevo en la"
+	cont "opciones de"
+	cont "encontrar un Huevo"
+	cont "en la"
 	cont "Guardería."
 	done
 
@@ -304,8 +305,8 @@ OakLabShinyCharmText:
 	text "Llevar el Amuleto"
 	line "Iris aumentará tus"
 	cont "probabilidades de"
-	cont "hallar un #mon"
-	cont "variocolor."
+	cont "encontrar #mon"
+	cont "variocolores."
 	done
 
 OakMightBeReadyText:

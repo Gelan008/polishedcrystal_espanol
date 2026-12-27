@@ -25,7 +25,7 @@ GenericTrainerRuin_maniacLeland:
 	generictrainer RUIN_MANIAC, LELAND, EVENT_BEAT_RUIN_MANIAC_LELAND, .SeenText, .BeatenText
 
 	text "¡Algún día voy a"
-	line "hallar ruinas"
+	line "encontrar ruinas"
 	cont "nuevas y seré"
 	cont "famoso!"
 	done

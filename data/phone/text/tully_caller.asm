@@ -68,8 +68,9 @@ TullyFoundItemText:
 	done
 
 TullyNoItemText:
-	text "¿Que si he hallado"
-	line "algo bueno?"
+	text "¿Que si he"
+	line "encontrado algo"
+	cont "bueno?"
 
 	para "Nop, aún nada."
 

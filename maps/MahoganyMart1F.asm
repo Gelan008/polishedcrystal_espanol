@@ -187,9 +187,9 @@ MahoganyMart1FLanceApproachHiddenStairsMovement:
 	step_end
 
 MahoganyMart1FPharmacistText_LanceEntered:
-	text "¡Aaarg! Hallaste"
-	line "la escalera"
-	cont "secreta…"
+	text "¡Aaarg! Has"
+	line "encontrado la"
+	cont "escalera secreta…"
 	done
 
 

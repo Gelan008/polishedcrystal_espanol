@@ -293,8 +293,9 @@ PowerPlantManagerThatsThePartText:
 	line "faltaba a mi gran"
 	cont "generador!"
 
-	para "¿La hallaste tú?"
-	line "¡Jaja! ¡Gracias!"
+	para "¿La has encontrado"
+	line "tú? ¡Jaja!"
+	cont "¡Gracias!"
 
 	para "¡A poner en marcha"
 	line "el generador!"

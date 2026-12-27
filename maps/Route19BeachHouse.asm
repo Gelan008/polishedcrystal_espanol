@@ -106,8 +106,9 @@ Route19BeachHouseVictorScript:
 	para "Tal vez el mío"
 	line "venga de allí."
 
-	para "Hallé a Puka en la"
-	line "orilla hace años y"
+	para "Encontré a Puka en"
+	line "la orilla hace"
+	cont "años y"
 	cont "desde entonces"
 	cont "estamos muy"
 	cont "unidos."

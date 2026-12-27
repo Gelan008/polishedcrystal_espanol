@@ -189,7 +189,7 @@ PewterCityGrampsText:
 
 	para "Toma. Quiero darte"
 	line "este objeto que"
-	cont "hallé en Johto."
+	cont "encontré en Johto."
 	done
 
 PewterCityGrampsText_GotSilverWing:

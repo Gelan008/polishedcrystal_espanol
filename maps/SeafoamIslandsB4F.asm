@@ -143,8 +143,9 @@ SeafoamIslandsB4FLawrenceSpeechText:
 
 	para "Ni yo, con mis"
 	line "medios y recursos,"
-	cont "he podido hallar"
-	cont "a Moltres…"
+	cont "he podido"
+	cont "encontrar a"
+	cont "Moltres…"
 
 	para "¿Por qué tuviste"
 	line "éxito donde yo"

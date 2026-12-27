@@ -176,8 +176,8 @@ GenericTrainerRuin_maniacGlyn:
 .SeenText:
 	text "¡Mis #mon"
 	line "vienen de fósiles"
-	cont "que hallé en esta"
-	cont "misma cueva!"
+	cont "que encontré en"
+	cont "esta misma cueva!"
 	done
 
 .BeatenText:
