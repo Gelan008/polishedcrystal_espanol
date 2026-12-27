@@ -27,7 +27,7 @@ TrainerClassNames::
 	li "Líder"           ; BLUE
 	li "Entre. <PK><MN>" ; RED
 	li "Entre. <PK><MN>" ; LEAF
-	li "Extraño"          ; RIVAL0
+	li "Transeúnte"       ; RIVAL0
 	li "Rival"            ; RIVAL1
 	li "Rival"            ; RIVAL2
 	li "Entre. <PK><MN>" ; LYRA1
