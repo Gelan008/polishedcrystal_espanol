@@ -2,81 +2,78 @@ SECTION "BulbasaurPokedexEntry", ROMX
 BulbasaurPokedexEntry::
 	db "Semilla@"
 	text "Mientras es joven,"
-	next "utiliza los"
-	next "nutrientes que"
-	page "almacena en las"
+	next "crece gracias a"
+	next "los nutrientes que"
+	page "guardan las"
 	next "semillas de su"
-	next "lomo para crecer.@"
+	next "lomo.@"
 
 SECTION "IvysaurPokedexEntry", ROMX
 IvysaurPokedexEntry::
 	db "Semilla@"
 	text "El bulbo de su"
-	next "espalda crece a"
-	next "medida que absorbe"
-	page "nutrientes y emite"
-	next "un dulce aroma"
-	next "al florecer.@"
+	next "lomo crece con los"
+	next "nutrientes que"
+	page "absorbe. Al"
+	next "florecer, suelta"
+	next "un grato aroma.@"
 
 SECTION "VenusaurPokedexEntry", ROMX
 VenusaurPokedexEntry::
 	db "Semilla@"
-	text "Al calentarse y"
-	next "absorber luz del"
-	next "sol los pétalos de"
-	page "su flor desprenden"
-	next "una agradable"
+	text "Al absorber la luz"
+	next "del sol y"
+	next "calentarse, los"
+	page "pétalos de su flor"
+	next "sueltan una grata"
 	next "fragancia.@"
 
 SECTION "CharmanderPokedexEntry", ROMX
 CharmanderPokedexEntry::
 	db "Lagartija@"
 	text "Si está sano, la"
-	next "llama del extremo"
-	next "de su cola arderá"
-	page "con fuerza, aun"
-	next "si se moja un"
-	next "poco.@"
+	next "llama de la punta"
+	next "de su cola arde"
+	page "con vigor, aunque"
+	next "se moje un poco.@"
 
 SECTION "CharmeleonPokedexEntry", ROMX
 CharmeleonPokedexEntry::
 	db "Llama@"
-	text "Si se altera"
-	next "en el combate,"
-	next "expulsa llamas"
-	page "intensas que"
+	text "Si se altera en"
+	next "pleno combate,"
+	next "escupe intensas"
+	page "llamas que"
 	next "incineran todo lo"
 	next "que lo rodea.@"
 
 SECTION "CharizardPokedexEntry", ROMX
 CharizardPokedexEntry::
 	db "Llama@"
-	text "Usa sus alas para"
-	next "volar alto. La"
-	next "temperatura de su"
-	page "fuego aumenta al"
-	next "ganar experiencia"
-	next "en combate.@"
+	text "Usa las alas para"
+	next "volar muy alto. Su"
+	next "fuego es más"
+	page "ardiente cuanta"
+	next "más experiencia"
+	next "gana luchando.@"
 
 SECTION "SquirtlePokedexEntry", ROMX
 SquirtlePokedexEntry::
 	db "Tortuguita@"
 	text "Cuando se siente"
-	next "amenazado, esconde"
-	next "sus extremidades"
-	page "en el caparazón y"
-	next "escupe agua por"
-	next "la boca.@"
+	next "amenazado, mete"
+	next "las patas en el"
+	page "caparazón y lanza"
+	next "agua por la boca.@"
 
 SECTION "WartortlePokedexEntry", ROMX
 WartortlePokedexEntry::
 	db "Tortuga@"
 	text "Su larga y peluda"
-	next "cola es un símbolo"
-	next "de longevidad,"
-	page "por lo que es muy"
-	next "popular entre la"
-	next "gente mayor.@"
+	next "cola es símbolo de"
+	next "longevidad, y por"
+	page "eso gusta mucho a"
+	next "la gente mayor.@"
 
 SECTION "BlastoisePokedexEntry", ROMX
 BlastoisePokedexEntry::
@@ -85,8 +82,8 @@ if DEF(FAITHFUL)
 else
 	db "Caparazón@"
 endc
-	text "Planta firmemente"
-	next "sus patas en el"
+	text "Planta los pies"
+	next "con firmeza en el"
 	next "suelo antes de"
 	page "disparar agua por"
 	next "los cañones de su"
@@ -96,111 +93,110 @@ SECTION "CaterpiePokedexEntry", ROMX
 CaterpiePokedexEntry::
 	db "Gusano@"
 	text "Se arrastra entre"
-	next "el follaje para"
-	next "camuflarse en las"
-	page "hojas del mismo"
-	next "color que su"
+	next "el follaje y se"
+	next "camufla en las"
+	page "hojas que son del"
+	next "mismo color que su"
 	next "cuerpo.@"
 
 SECTION "MetapodPokedexEntry", ROMX
 MetapodPokedexEntry::
 	db "Capullo@"
-	text "Es la fase previa."
-	next "En este estado"
-	next "solo puede usar"
-	page "Fortaleza, así que"
-	next "no se mueve para"
-	next "evitar ataques.@"
+	text "Es una fase"
+	next "intermedia. Solo"
+	next "puede endurecerse,"
+	page "así que no se"
+	next "mueve para que no"
+	next "lo ataquen.@"
 
 SECTION "ButterfreePokedexEntry", ROMX
 ButterfreePokedexEntry::
 	db "Mariposa@"
-	text "Aletea de flor en"
-	next "flor recolectando"
-	next "néctar. Puede"
-	page "distinguir flores"
-	next "distantes que"
-	next "estén en flor.@"
+	text "Revolotea de flor"
+	next "en flor recogiendo"
+	next "néctar. Distingue"
+	page "hasta las flores"
+	next "que se abren a lo"
+	next "lejos.@"
 
 SECTION "WeedlePokedexEntry", ROMX
 WeedlePokedexEntry::
 	db "Oruga@"
 	text "El aguijón de su"
 	next "cabeza segrega un"
-	next "veneno potente."
-	page "Usa esta púa"
-	next "tóxica para"
-	next "protegerse.@"
+	next "potente veneno."
+	page "Usa esa púa tóxica"
+	next "para protegerse.@"
 
 SECTION "KakunaPokedexEntry", ROMX
 KakunaPokedexEntry::
 	db "Capullo@"
 	text "Apenas puede"
-	next "moverse, por lo"
-	next "que se apoya en"
-	page "árboles robustos"
-	next "mientras espera"
-	next "su evolución.@"
+	next "moverse. Se apoya"
+	next "en árboles"
+	page "robustos mientras"
+	next "espera el momento"
+	next "de evolucionar.@"
 
 SECTION "BeedrillPokedexEntry", ROMX
 BeedrillPokedexEntry::
 	db "Abeja Ven.@"
-	text "Usa su aguzado"
-	next "aguijón venenoso"
-	next "para vencer a sus"
-	page "presas y llevarlas"
-	next "a su nido para"
-	next "comer.@"
+	text "Vence a sus presas"
+	next "con sus afilados"
+	next "aguijones"
+	page "venenosos y se las"
+	next "lleva al nido para"
+	next "comérselas.@"
 
 SECTION "PidgeyPokedexEntry", ROMX
 PidgeyPokedexEntry::
 	db "Pajarito@"
-	text "Bate sus alas en"
-	next "la hierba para"
-	next "crear una nube de"
-	page "polvo que hace"
+	text "Aletea muy rápido"
+	next "en la hierba y"
+	next "levanta una"
+	page "polvareda que hace"
 	next "salir a los"
-	next "insectos.@"
+	next "insectos que caza.@"
 
 SECTION "PidgeottoPokedexEntry", ROMX
 PidgeottoPokedexEntry::
 	db "Pájaro@"
-	text "Vuela en círculos"
-	next "despacio mientras"
-	next "mantiene una"
-	page "atenta mirada en"
-	next "busca de sus"
-	next "presas.@"
+	text "Vuela despacio en"
+	next "círculos, siempre"
+	next "con la vista bien"
+	page "atenta por si"
+	next "aparece alguna"
+	next "presa.@"
 
 SECTION "PidgeotPokedexEntry", ROMX
 PidgeotPokedexEntry::
 	db "Pájaro@"
-	text "Pidgeot vuela"
-	next "a Mach 2 buscando"
+	text "Vuela a velocidad"
+	next "Mach 2 en busca de"
 	next "presas. Sus"
 	page "grandes garras son"
-	next "temidas como"
-	next "armas letales.@"
+	next "temidas como armas"
+	next "mortales.@"
 
 SECTION "RattataPlainPokedexEntry", ROMX
 RattataPlainPokedexEntry::
 	db "Ratón@"
-	text "Su impresionante"
-	next "vitalidad le"
-	next "permite vivir en"
-	page "cualquier lugar."
-	next "Se reproduce"
-	next "muy rápido.@"
+	text "Es tan vital que"
+	next "puede vivir en"
+	next "cualquier sitio."
+	page "Además, se"
+	next "multiplica muy"
+	next "rápido.@"
 
 SECTION "RaticatePlainPokedexEntry", ROMX
 RaticatePlainPokedexEntry::
 	db "Ratón@"
-	text "Las membranas de"
-	next "sus patas traseras"
-	next "le dejan cruzar"
-	page "ríos. Recorre"
-	next "amplias zonas en"
-	next "busca de comida.@"
+	text "Cruza los ríos"
+	next "gracias a las"
+	next "membranas de sus"
+	page "patas traseras."
+	next "Busca comida por"
+	next "amplias zonas.@"
 
 SECTION "SpearowPokedexEntry", ROMX
 SpearowPokedexEntry::
@@ -208,438 +204,434 @@ SpearowPokedexEntry::
 	text "Para proteger su"
 	next "territorio, vuela"
 	next "sin descanso"
-	page "con chillidos"
-	next "muy agudos.@"
+	page "mientras lanza"
+	next "chillidos muy"
+	next "agudos.@"
 
 SECTION "FearowPokedexEntry", ROMX
 FearowPokedexEntry::
 	db "Pico@"
-	text "Usa su largo pico"
-	next "para atacar. Tiene"
-	next "un alcance mayor"
-	page "de lo que parece,"
-	next "así que hay que"
-	next "tener cuidado.@"
+	text "Ataca con su largo"
+	next "pico. Llega"
+	next "sorprendentemente"
+	page "lejos, así que hay"
+	next "que tratarlo con"
+	next "cuidado.@"
 
 SECTION "EkansPokedexEntry", ROMX
 EkansPokedexEntry::
 	db "Serpiente@"
-	text "Mueve la punta de"
-	next "su lengua para"
-	next "detectar el olor"
-	page "de sus presas y"
-	next "tragárselas"
+	text "Agita la punta de"
+	next "la lengua para"
+	next "captar el olor de"
+	page "sus presas, y"
+	next "luego se las traga"
 	next "enteras.@"
 
 SECTION "ArbokPokedexEntry", ROMX
 ArbokPokedexEntry::
 	db "Cobra@"
 	text "Para intimidar,"
-	next "ensancha su pecho"
-	next "y emite sonidos"
-	page "inquietantes al"
-	next "expulsar aire por"
-	next "su boca.@"
+	next "ensancha el pecho"
+	next "y suelta aire por"
+	page "la boca con un"
+	next "sonido"
+	next "escalofriante.@"
 
 SECTION "PikachuPokedexEntry", ROMX
 PikachuPokedexEntry::
 	db "Ratón@"
-	text "Cuando se enfada,"
-	next "descarga al"
-	next "instante la"
-	page "energía acumulada"
-	next "en las bolsas de"
-	next "sus mejillas.@"
+	text "Al enfadarse,"
+	next "suelta al instante"
+	next "la energía que"
+	page "almacena en las"
+	next "bolsas de sus"
+	next "mejillas.@"
 
 SECTION "RaichuPlainPokedexEntry", ROMX
 RaichuPlainPokedexEntry::
 	db "Ratón@"
-	text "Si sus bolsas de"
-	next "electricidad se"
-	next "vacían, levanta la"
-	page "cola para captar"
-	next "electricidad de"
+	text "Si agota sus"
+	next "bolsas eléctricas,"
+	next "alza la cola para"
+	page "captar energía de"
 	next "la atmósfera.@"
 
 SECTION "SandshrewPlainPokedexEntry", ROMX
 SandshrewPlainPokedexEntry::
 	db "Ratón@"
-	text "Prefiere lugares"
-	next "secos y arenosos,"
-	next "ya que usa la"
-	page "arena para"
-	next "protegerse si se"
-	next "siente amenazado.@"
+	text "Prefiere los"
+	next "sitios secos y"
+	next "arenosos, porque"
+	page "usa la arena para"
+	next "protegerse si está"
+	next "en peligro.@"
 
 SECTION "SandslashPlainPokedexEntry", ROMX
 SandslashPlainPokedexEntry::
 	db "Ratón@"
-	text "Experto en trepar"
-	next "árboles, se hace"
-	next "una bola de"
-	page "púas y ataca a sus"
-	next "enemigos desde"
-	next "arriba.@"
+	text "Es un gran"
+	next "trepador de"
+	next "árboles. Se hace"
+	page "una bola de púas y"
+	next "ataca desde arriba"
+	next "al enemigo.@"
 
 SECTION "NidoranFPokedexEntry", ROMX
 NidoranFPokedexEntry::
 	db "Pin Veneno@"
-	text "Pequeña y dócil,"
-	next "se protege con su"
-	next "pequeño cuerno"
-	page "venenoso si la"
+	text "Pequeña y muy"
+	next "dócil, se protege"
+	next "con su cuernecito"
+	page "venenoso cuando la"
 	next "atacan.@"
 
 SECTION "NidorinaPokedexEntry", ROMX
 NidorinaPokedexEntry::
 	db "Pin Veneno@"
-	text "Tiene un carácter"
-	next "dócil. Si se"
-	next "siente amenazada,"
-	page "eriza las púas"
-	next "que cubren todo"
-	next "su cuerpo.@"
+	text "Es de carácter"
+	next "dócil. Si ve que"
+	next "la van a atacar,"
+	page "eriza las púas que"
+	next "le cubren todo el"
+	next "cuerpo.@"
 
 SECTION "NidoqueenPokedexEntry", ROMX
 NidoqueenPokedexEntry::
 	db "Taladro@"
 	text "Las duras escamas"
 	next "que cubren su"
-	next "cuerpo le sirven"
-	page "de excelente"
-	next "protección ante"
-	next "cualquier ataque.@"
+	next "robusto cuerpo la"
+	page "protegen muy bien"
+	next "de cualquier"
+	next "ataque.@"
 
 SECTION "NidoranMPokedexEntry", ROMX
 NidoranMPokedexEntry::
 	db "Pin Veneno@"
-	text "Mueve sus grandes"
-	next "orejas en todas"
-	next "direcciones para"
-	page "detectar cualquier"
-	next "peligro al"
-	next "instante.@"
+	text "Mueve sin parar"
+	next "sus grandes orejas"
+	next "en todas"
+	page "direcciones para"
+	next "detectar enseguida"
+	next "el peligro.@"
 
 SECTION "NidorinoPokedexEntry", ROMX
 NidorinoPokedexEntry::
 	db "Pin Veneno@"
-	text "Se irrita con"
-	next "facilidad y usa su"
-	next "cuerno para"
-	page "atacar en cuanto"
-	next "nota a un"
-	next "agresor.@"
+	text "Se altera con"
+	next "facilidad y"
+	next "embiste con el"
+	page "cuerno en cuanto"
+	next "nota que lo van a"
+	next "atacar.@"
 
 SECTION "NidokingPokedexEntry", ROMX
 NidokingPokedexEntry::
 	db "Taladro@"
-	text "Usa sus fuertes"
-	next "extremidades y su"
-	next "cola para golpear."
-	page "El combate cuerpo"
-	next "a cuerpo es su"
-	next "especialidad.@"
+	text "Ataca con fuerza"
+	next "usando brazos,"
+	next "patas y cola. El"
+	page "cuerpo a cuerpo es"
+	next "su especialidad.@"
 
 SECTION "ClefairyPokedexEntry", ROMX
 ClefairyPokedexEntry::
 	db "Hada@"
-	text "Aunque es raro de"
-	next "ver, por alguna"
-	next "razón resulta más"
-	page "fácil de avistar"
-	next "en las noches de"
-	next "luna llena.@"
+	text "Es difícil de ver,"
+	next "pero, por alguna"
+	next "razón, se deja ver"
+	page "más en las noches"
+	next "de luna llena.@"
 
 SECTION "ClefablePokedexEntry", ROMX
 ClefablePokedexEntry::
 	db "Hada@"
-	text "Se dice que vive"
-	next "en montañas"
-	next "remotas y quietas."
-	page "A esta hada no le"
-	next "gusta nada que la"
-	next "vean.@"
+	text "Dicen que vive en"
+	next "montañas"
+	next "tranquilas y"
+	page "remotas. A esta"
+	next "hada no le gusta"
+	next "nada que la vean.@"
 
 SECTION "VulpixPlainPokedexEntry", ROMX
 VulpixPlainPokedexEntry::
 	db "Zorro@"
-	text "A medida que su"
-	next "cuerpo crece, sus"
+	text "Al crecer, sus"
 	next "seis cálidas colas"
-	page "se vuelven más"
-	next "bellas y con un"
-	next "pelaje más denso.@"
+	next "se vuelven más"
+	page "bellas y su"
+	next "pelaje, más"
+	next "lujoso.@"
 
 SECTION "NinetalesPlainPokedexEntry", ROMX
 NinetalesPlainPokedexEntry::
 	db "Zorro@"
-	text "Se dice que vive"
-	next "mil años y que"
-	next "cada una de sus"
-	page "colas posee"
+	text "Dicen que vive mil"
+	next "años y que cada"
+	next "una de sus colas"
+	page "está cargada de"
 	next "poderes"
 	next "sobrenaturales.@"
 
 SECTION "JigglypuffPokedexEntry", ROMX
 JigglypuffPokedexEntry::
 	db "Globo@"
-	text "Mueve sus bonitos"
+	text "Mueve sus lindos"
 	next "ojos mientras"
 	next "canta una dulce"
-	page "nana. Su suave"
-	next "canción duerme a"
-	next "quien la oiga.@"
+	page "nana que duerme a"
+	next "todo el que la"
+	next "oye.@"
 
 SECTION "WigglytuffPokedexEntry", ROMX
 WigglytuffPokedexEntry::
 	db "Globo@"
-	text "Su denso y suave"
-	next "pelaje resulta tan"
+	text "Su denso y mullido"
+	next "pelaje es tan"
 	next "agradable que"
 	page "quien lo toca no"
-	next "puede dejar de"
+	next "puede parar de"
 	next "acariciarlo.@"
 
 SECTION "ZubatPokedexEntry", ROMX
 ZubatPokedexEntry::
 	db "Murciélago@"
-	text "De día se junta"
-	next "con otros y cuelga"
-	next "del techo en"
-	page "edificios viejos y"
-	next "cuevas.@"
+	text "De día se reúne"
+	next "con otros y se"
+	next "cuelgan del techo"
+	page "de cuevas y"
+	next "edificios viejos.@"
 
 SECTION "GolbatPokedexEntry", ROMX
 GolbatPokedexEntry::
 	db "Murciélago@"
-	text "Por muy dura que"
-	next "sea la piel de su"
-	next "presa, la perfora"
-	page "con sus colmillos"
-	next "y se atiborra de"
-	next "sangre.@"
+	text "Por dura que sea"
+	next "la piel de su"
+	next "víctima, la"
+	page "perfora con los"
+	next "colmillos y se"
+	next "harta de sangre.@"
 
 SECTION "OddishPokedexEntry", ROMX
 OddishPokedexEntry::
-	db "Hierba@"
-	text "De día se mete"
-	next "bajo tierra para"
-	next "evitar el sol."
-	page "Crece al bañarse"
-	next "con la luz de la"
-	next "luna.@"
+	db "Hierbajo@"
+	text "De día huye del"
+	next "sol en el frío"
+	next "subsuelo. Para"
+	page "crecer, se baña a"
+	next "la luz de la luna.@"
 
 SECTION "GloomPokedexEntry", ROMX
 GloomPokedexEntry::
-	db "Hierba@"
-	text "El olor de su néc-"
-	next "tar y el polen de"
-	next "sus flores pueden"
-	page "provocar desmayos"
-	next "a quien los huela.@"
+	db "Hierbajo@"
+	text "El néctar que"
+	next "babea y el polen"
+	next "de sus pétalos"
+	page "huelen tan mal que"
+	next "el rival puede"
+	next "desmayarse.@"
 
 SECTION "VileplumePokedexEntry", ROMX
 VileplumePokedexEntry::
 	db "Flor@"
 	text "Al sacudir sus"
-	next "grandes pétalos,"
-	next "dispersa un polen"
-	page "tóxico que vuelve"
-	next "el aire de color"
-	next "amarillo.@"
+	next "grandes pétalos"
+	next "esparce un polen"
+	page "tóxico que tiñe el"
+	next "aire de amarillo.@"
 
 SECTION "ParasPokedexEntry", ROMX
 ParasPokedexEntry::
-	db "Hongos@"
-	text "El hongo cordyceps"
-	next "de su espalda le"
-	next "ordena extraer"
-	page "jugo de los"
+	db "Hongo@"
+	text "El tochukaso que"
+	next "crece en su lomo"
+	next "le ordena extraer"
+	page "el jugo de los"
 	next "troncos de los"
 	next "árboles.@"
 
 SECTION "ParasectPokedexEntry", ROMX
 ParasectPokedexEntry::
-	db "Hongos@"
-	text "Al quedarse sin"
-	next "nutrientes, los"
-	next "hongos de su lomo"
-	page "dejan esporas en"
-	next "huevos de insecto.@"
+	db "Hongo@"
+	text "Cuando ya no queda"
+	next "nada que sacarle"
+	next "al bicho, las"
+	page "setas de su lomo"
+	next "dejan esporas en"
+	next "su huevo.@"
 
 SECTION "VenonatPokedexEntry", ROMX
 VenonatPokedexEntry::
 	db "Insecto@"
-	text "Los insectos que"
+	text "Los bichitos que"
 	next "come solo salen de"
-	next "noche, así que"
-	page "duerme en el hueco"
-	next "de un árbol hasta"
-	next "que anochece.@"
+	next "noche. Hasta que"
+	page "oscurece, duerme"
+	next "en el hueco de un"
+	next "árbol.@"
 
 SECTION "VenomothPokedexEntry", ROMX
 VenomothPokedexEntry::
 	db "Polilla Ven@"
 	text "Las escamas que"
-	next "suelta paralizan a"
-	next "quien las toque,"
-	page "dejándolo incapaz"
-	next "de mantenerse en"
-	next "pie.@"
+	next "esparce paralizan"
+	next "a quien las toca,"
+	page "que ya no puede ni"
+	next "tenerse en pie.@"
 
 SECTION "DiglettPlainPokedexEntry", ROMX
 DiglettPlainPokedexEntry::
 	db "Topo@"
 	text "Excava bajo tierra"
-	next "y muerde raíces."
-	next "Solo asoma la"
-	page "cabeza cuando el"
-	next "sol no es muy"
-	next "intenso.@"
+	next "y roe raíces. Solo"
+	next "asoma la cabeza"
+	page "cuando el sol no"
+	next "brilla mucho.@"
 
 SECTION "DugtrioPlainPokedexEntry", ROMX
 DugtrioPlainPokedexEntry::
 	db "Topo@"
 	text "Sus tres cabezas"
-	next "se mueven de forma"
-	next "alterna para"
+	next "suben y bajan por"
+	next "separado para"
 	page "ablandar la tierra"
-	next "y cavar con más"
-	next "facilidad.@"
+	next "y poder excavar"
+	next "mejor.@"
 
 SECTION "MeowthPlainPokedexEntry", ROMX
 MeowthPlainPokedexEntry::
 	db "Gato Araña@"
-	text "Le encantan las"
-	next "cosas brillantes."
-	next "Si ve un objeto"
-	page "reluciente, la"
+	text "Le encanta todo lo"
+	next "que brilla. Al ver"
+	next "algo reluciente,"
+	page "también brilla la"
 	next "moneda de su"
-	next "frente brilla.@"
+	next "cabeza.@"
 
 SECTION "PersianPlainPokedexEntry", ROMX
 PersianPlainPokedexEntry::
-	db "Gato Eleg.@"
-	text "Tras su porte ágil"
-	next "y elegante oculta"
-	next "su lado salvaje."
-	page "Desgarra a sus"
-	next "presas por puro"
-	next "capricho.@"
+	db "Gato Fino@"
+	text "Tras su aspecto"
+	next "ágil y elegante"
+	next "esconde un lado"
+	page "salvaje: destroza"
+	next "a su presa por"
+	next "mero capricho.@"
 
 SECTION "PsyduckPokedexEntry", ROMX
 PsyduckPokedexEntry::
 	db "Pato@"
 	text "Solo puede usar"
-	next "su poder psíquico"
-	next "cuando sus"
-	page "neuronas dormidas"
-	next "despiertan por"
-	next "casualidad.@"
+	next "sus poderes"
+	next "psíquicos cuando a"
+	page "sus neuronas"
+	next "dormidas les da"
+	next "por despertarse.@"
 
 SECTION "GolduckPokedexEntry", ROMX
 GolduckPokedexEntry::
 	db "Pato@"
 	text "Nada con elegancia"
-	next "en los ríos y"
-	next "lagos tranquilos y"
-	page "de corriente lenta"
-	next "que tanto le"
-	next "gustan.@"
+	next "por los ríos y"
+	next "lagos de aguas"
+	page "tranquilas que"
+	next "tanto le gustan.@"
 
 SECTION "MankeyPokedexEntry", ROMX
 MankeyPokedexEntry::
 	db "Mono Cerdo@"
-	text "Vive en grupos en"
+	text "Vive en grupo en"
 	next "las copas de los"
 	next "árboles. Si pierde"
-	page "de vista a su"
-	next "manada, se enfada"
-	next "por la soledad.@"
+	page "de vista a los"
+	next "suyos, la soledad"
+	next "lo enfurece.@"
 
 SECTION "PrimeapePokedexEntry", ROMX
 PrimeapePokedexEntry::
 	db "Mono Cerdo@"
-	text "Golpeará a todo el"
-	next "que le haga rabiar"
-	next "aunque tenga que"
-	page "perseguirlo hasta"
-	next "el fin del"
-	next "mundo.@"
+	text "Le dará una paliza"
+	next "a quien lo haga"
+	next "enfadar, aunque"
+	page "tenga que"
+	next "perseguirlo hasta"
+	next "el fin del mundo.@"
 
 SECTION "GrowlithePokedexEntry", ROMX
 GrowlithePokedexEntry::
 	db "Perrito@"
-	text "Vigila su gran"
-	next "territorio. Ante"
-	next "un olor extraño,"
-	page "ruge con fuerza"
-	next "para expulsar al"
-	next "intruso.@"
+	text "Controla un gran"
+	next "territorio. Si"
+	next "detecta un olor"
+	page "extraño, ruge con"
+	next "fuerza para echar"
+	next "al intruso.@"
 
 SECTION "ArcaninePokedexEntry", ROMX
 ArcaninePokedexEntry::
-	db "Legendario@"
-	text "Un pergamino de"
-	next "dibujos antiguos"
-	next "muestra cómo la"
-	page "gente admiraba su"
-	next "correr por la"
-	next "pradera.@"
+	db "Leyenda@"
+	text "Un antiguo"
+	next "pergamino muestra"
+	next "a gente fascinada"
+	page "al verlo correr"
+	next "por las praderas.@"
 
 SECTION "PoliwagPokedexEntry", ROMX
 PoliwagPokedexEntry::
 	db "Renacuajo@"
-	text "Su espiral es la"
-	next "víscera visible a"
-	next "través de su piel."
-	page "Se aprecia mejor"
-	next "después de comer.@"
+	text "La espiral de su"
+	next "barriga son sus"
+	next "tripas, que se ven"
+	page "a través de la"
+	next "piel. Se nota más"
+	next "si ha comido.@"
 
 SECTION "PoliwhirlPokedexEntry", ROMX
 PoliwhirlPokedexEntry::
 	db "Renacuajo@"
-	text "Aunque camina"
-	next "muy bien, prefiere"
-	next "vivir bajo el"
-	page "agua, donde hay"
-	next "menos peligros.@"
+	text "Se le da bien"
+	next "caminar, pero"
+	next "prefiere vivir"
+	page "bajo el agua,"
+	next "donde corre menos"
+	next "peligro.@"
 
 SECTION "PoliwrathPokedexEntry", ROMX
 PoliwrathPokedexEntry::
 	db "Renacuajo@"
-	text "Usa sus fuertes"
-	next "extremidades"
-	next "para correr por"
-	page "la superficie del"
-	next "agua un instante.@"
+	text "Con sus fuertes"
+	next "brazos y piernas"
+	next "logra correr sobre"
+	page "el agua durante"
+	next "una fracción de"
+	next "segundo.@"
 
 SECTION "AbraPokedexEntry", ROMX
 AbraPokedexEntry::
 	db "Psi@"
-	text "Se autohipnotiza"
-	next "para escapar ante"
-	next "cualquier peligro,"
-	page "incluso estando"
+	text "Se hipnotiza a sí"
+	next "mismo para"
+	next "teletransportarse"
+	page "si nota algún"
+	next "peligro, incluso"
 	next "dormido.@"
 
 SECTION "KadabraPokedexEntry", ROMX
 KadabraPokedexEntry::
 	db "Psi@"
-	text "Al cerrar sus ojos"
-	next "emite el doble de"
-	next "partículas alfa"
-	page "desde la"
-	next "superficie de su"
-	next "cuerpo.@"
+	text "Cuando cierra los"
+	next "ojos, su cuerpo"
+	page "emite el doble de"
+	next "partículas alfa.@"
 
 SECTION "AlakazamPokedexEntry", ROMX
 AlakazamPokedexEntry::
 	db "Psi@"
 	text "Tiene un CI de"
-	next "5000. Calcula"
-	next "todo tipo de datos"
-	page "para ganar ventaja"
+	next "5000. Calcula un"
+	next "montón de cosas"
+	page "para tener ventaja"
 	next "en cada combate.@"
 
 SECTION "MachopPokedexEntry", ROMX
@@ -647,136 +639,135 @@ MachopPokedexEntry::
 	db "Superpoder@"
 	text "Se entrena"
 	next "levantando rocas"
-	next "en montañas. Puede"
-	page "alzar un Graveler"
-	next "con facilidad.@"
+	next "en la montaña."
+	page "Puede alzar hasta"
+	next "a un Graveler sin"
+	next "esfuerzo.@"
 
 SECTION "MachokePokedexEntry", ROMX
 MachokePokedexEntry::
 	db "Superpoder@"
-	text "Este duro #mon"
-	next "da siempre todo."
-	next "Sus músculos se"
-	page "vuelven más densos"
-	next "tras cada"
+	text "Es muy duro y"
+	next "nunca pierde la"
+	next "concentración. Sus"
+	page "músculos crecen"
+	next "después de cada"
 	next "combate.@"
 
 SECTION "MachampPokedexEntry", ROMX
 MachampPokedexEntry::
 	db "Superpoder@"
-	text "Con cuatro brazos"
-	next "que reaccionan más"
-	next "rápido de lo que"
-	page "piensa, asesta"
-	next "muchos puñetazos"
-	next "a la vez.@"
+	text "Sus cuatro brazos"
+	next "reaccionan antes"
+	next "de que piense, y"
+	page "así da muchos"
+	next "puñetazos a la"
+	next "vez.@"
 
 SECTION "BellsproutPokedexEntry", ROMX
 BellsproutPokedexEntry::
 	db "Flor@"
-	text "Si detecta algo"
-	next "que se mueve,"
-	next "lanza al instante"
-	page "su liana contra"
-	next "el objeto.@"
+	text "Si nota que algo"
+	next "se mueve,"
+	page "enseguida le lanza"
+	next "una de sus lianas.@"
 
 SECTION "WeepinbellPokedexEntry", ROMX
 WeepinbellPokedexEntry::
 	db "Matamoscas@"
-	text "Hambriento, mueve"
-	next "sus afiladas hojas"
-	next "para cortar en"
-	page "trozos lo que"
-	next "tenga cerca para"
-	next "comer.@"
+	text "Si tiene hambre,"
+	next "agita sus hojas,"
+	next "que cortan como"
+	page "navajas, y raja a"
+	next "quien pase por"
+	next "allí.@"
 
 SECTION "VictreebelPokedexEntry", ROMX
 VictreebelPokedexEntry::
 	db "Matamoscas@"
-	text "Cualquier objeto"
-	next "se disuelve del"
-	next "todo una vez"
-	page "ingerido en el"
-	next "cuerpo de este"
-	next "#mon.@"
+	text "Una vez dentro de"
+	next "su cuerpo, hasta"
+	next "el objeto más duro"
+	page "se derrite sin"
+	next "dejar rastro.@"
 
 SECTION "TentacoolPokedexEntry", ROMX
 TentacoolPokedexEntry::
 	db "Medusa@"
-	text "Al flotar entre"
-	next "las olas, usa sus"
-	next "tentáculos para"
-	page "envenenar todo"
-	next "lo que toca.@"
+	text "Mientras flota a"
+	next "merced de las"
+	next "olas, clava sus"
+	page "tentáculos tóxicos"
+	next "en todo lo que"
+	next "toca.@"
 
 SECTION "TentacruelPokedexEntry", ROMX
 TentacruelPokedexEntry::
 	db "Medusa@"
-	text "Al absorber agua"
-	next "sus 80 tentáculos,"
-	next "se estiran como"
-	page "una red para"
-	next "atrapar a sus"
-	next "presas.@"
+	text "Cuando sus 80"
+	next "tentáculos"
+	next "absorben agua, se"
+	page "extienden como una"
+	next "red para enredar a"
+	next "su presa.@"
 
 SECTION "GeodudePlainPokedexEntry", ROMX
 GeodudePlainPokedexEntry::
 	db "Roca@"
 	text "Orgullosos de sus"
-	next "cuerpos robustos,"
-	next "chocan entre sí"
-	page "para competir y"
-	next "probar cuál es el"
-	next "más duro.@"
+	next "robustos cuerpos,"
+	next "se chocan unos con"
+	page "otros para ver"
+	next "cuál es el más"
+	next "duro.@"
 
 SECTION "GravelerPlainPokedexEntry", ROMX
 GravelerPlainPokedexEntry::
 	db "Roca@"
-	text "Se desplaza"
-	next "rodando por los"
-	next "montes. Si coge"
-	page "velocidad, frena"
+	text "Viaja rodando por"
+	next "los caminos de"
+	next "montaña. Si va muy"
+	page "deprisa, frena"
 	next "chocando contra"
 	next "rocas enormes.@"
 
 SECTION "GolemPlainPokedexEntry", ROMX
 GolemPlainPokedexEntry::
 	db "Megatón@"
-	text "Su rocoso cuerpo"
+	text "Su cuerpo de roca"
 	next "es tan resistente"
-	next "que la dinamita"
-	page "más potente no"
-	next "puede ni hacerle"
-	next "un rasguño.@"
+	next "que ni la dinamita"
+	page "más potente"
+	next "consigue arañarlo.@"
 
 SECTION "PonytaPlainPokedexEntry", ROMX
 PonytaPlainPokedexEntry::
-	db "Caballo Fe.@"
-	text "Entrenar saltando"
-	next "por hierba que"
-	next "crece cada día lo"
-	page "ha convertido en"
-	next "un saltador"
-	next "excepcional.@"
+	db "Cab. Fuego@"
+	text "Se entrena"
+	next "saltando hierba"
+	next "que cada día crece"
+	page "más. Así ha"
+	next "llegado a ser un"
+	next "gran saltador.@"
 
 SECTION "RapidashPlainPokedexEntry", ROMX
 RapidashPlainPokedexEntry::
-	db "Caballo Fe.@"
-	text "Le chifla galopar."
-	next "Cuanto más rápido"
-	next "va, más largas son"
-	page "las llamas que"
-	next "ondean en su"
-	next "crin.@"
+	db "Cab. Fuego@"
+	text "Le apasiona"
+	next "galopar. Cuanto"
+	next "más corre, más"
+	page "largas se hacen"
+	next "las llamas que"
+	next "ondean en su crin.@"
 
 SECTION "SlowpokePlainPokedexEntry", ROMX
 SlowpokePlainPokedexEntry::
 	db "Atontado@"
-	text "Está siempre tan"
+	text "Siempre está tan"
 	next "distraído que no"
-	next "se inmuta si le"
-	page "muerden su"
-	next "sabrosa cola.@"
+	next "reacciona ni"
+	page "aunque le muerdan"
+	next "su sabrosa cola.@"
 
 SECTION "SlowbroPlainPokedexEntry", ROMX
 SlowbroPlainPokedexEntry::
@@ -785,546 +776,575 @@ if DEF(FAITHFUL)
 else
 	db "Ocupa@"
 endc
-	text "El Shellder de la"
+	text "El Shellder de su"
 	next "cola no se suelta"
-	next "por el delicioso"
-	page "sabor que emana"
-	next "de ella.@"
+	next "porque le encanta"
+	page "el delicioso sabor"
+	next "que rezuma.@"
 
 SECTION "MagnemitePokedexEntry", ROMX
 MagnemitePokedexEntry::
 	db "Imán@"
 	text "La electricidad"
 	next "que emiten las"
-	next "unidades de sus"
-	page "costados lo vuelve"
-	next "un imán potente.@"
+	next "piezas de sus"
+	page "costados lo"
+	next "convierte en un"
+	next "potente imán.@"
 
 SECTION "MagnetonPokedexEntry", ROMX
 MagnetonPokedexEntry::
 	db "Imán@"
-	text "Si juntan varios"
-	next "Magneton, su"
-	next "tormenta magnética"
-	page "altera las ondas"
-	next "de radio.@"
+	text "Cuando se juntan"
+	next "muchos Magneton,"
+	next "provocan una"
+	page "tormenta magnética"
+	next "que corta las"
+	next "ondas de radio.@"
 
 SECTION "FarfetchDPlainPokedexEntry", ROMX
 FarfetchDPlainPokedexEntry::
 	db "Pato Salv.@"
-	text "Para evitar su"
-	next "extinción, más"
-	next "gente se ha"
-	page "esforzado en"
-	next "criar a estos"
-	next "#mon.@"
+	text "Para evitar que se"
+	next "extingan, cada vez"
+	next "más gente se"
+	page "esfuerza en criar"
+	next "a estos #mon.@"
 
 SECTION "DoduoPokedexEntry", ROMX
 DoduoPokedexEntry::
 	db "Ave Gemela@"
-	text "Moviendo sus dos"
+	text "Para no perder el"
+	next "equilibrio al"
+	next "correr, sube y"
+	page "baja sus dos"
 	next "cabezas de forma"
-	next "alterna, se"
-	page "equilibra para"
-	next "correr con mayor"
-	next "estabilidad.@"
+	next "alterna.@"
 
 SECTION "DodrioPokedexEntry", ROMX
 DodrioPokedexEntry::
 	db "Ave Triple@"
-	text "Si un enemigo"
-	next "despista un solo"
-	next "segundo alguna de"
-	page "sus tres cabezas,"
-	next "recibirá un duro"
-	next "picotazo.@"
+	text "Si el rival pierde"
+	next "de vista una de"
+	next "sus tres cabezas,"
+	page "aunque sea un"
+	next "segundo, recibirá"
+	next "un picotazo.@"
 
 SECTION "SeelPokedexEntry", ROMX
 SeelPokedexEntry::
 	db "León Marino@"
 	text "Su pelaje azul"
 	next "claro lo protege"
-	next "frente al frío."
-	page "Le encantan los"
-	next "océanos llenos de"
+	next "del frío. Le"
+	page "encantan los mares"
+	next "repletos de"
 	next "icebergs.@"
 
 SECTION "DewgongPokedexEntry", ROMX
 DewgongPokedexEntry::
 	db "León Marino@"
-	text "Duerme bajo aguas"
-	next "poco profundas de"
-	next "día y busca comida"
-	page "de noche, cuando"
-	next "hace más frío.@"
+	text "De día duerme en"
+	next "aguas poco"
+	next "profundas y sale a"
+	page "buscar comida de"
+	next "noche, cuando hace"
+	next "frío.@"
 
 SECTION "GrimerPlainPokedexEntry", ROMX
 GrimerPlainPokedexEntry::
 	db "Lodo@"
-	text "Al unirse los"
-	next "cuerpos de dos de"
-	next "estos #mon, se"
-	page "crean nuevos"
+	text "Cuando se juntan"
+	next "los cuerpos de dos"
+	next "de estos #mon,"
+	page "se crean nuevos"
 	next "venenos.@"
 
 SECTION "MukPlainPokedexEntry", ROMX
 MukPlainPokedexEntry::
 	db "Lodo@"
-	text "Al moverse, rezuma"
-	next "un veneno tan"
-	next "fuerte que vuelve"
-	page "la tierra estéril"
-	next "durante tres"
-	next "años.@"
+	text "Al moverse va"
+	next "soltando un veneno"
+	next "tan fuerte que"
+	page "deja la tierra"
+	next "estéril durante"
+	next "tres años.@"
 
 SECTION "ShellderPokedexEntry", ROMX
 ShellderPokedexEntry::
 	db "Bivalvo@"
-	text "Al engancharse a"
-	next "un rival expone"
-	next "sus partes débiles"
-	page "por lo que solo"
-	next "usa este ataque en"
-	next "una emergencia.@"
+	text "Al aferrarse al"
+	next "rival deja a la"
+	next "vista su punto"
+	page "débil, así que"
+	next "solo lo hace como"
+	next "último recurso.@"
 
 SECTION "CloysterPokedexEntry", ROMX
 CloysterPokedexEntry::
 	db "Bivalvo@"
-	text "Ni un misil puede"
-	next "romper sus púas."
-	next "Son aún más duras"
-	page "que su propio"
-	next "caparazón.@"
+	text "Ni un misil"
+	next "rompería las púas"
+	next "con las que ataca."
+	page "Son todavía más"
+	next "duras que su"
+	next "concha.@"
 
 SECTION "GastlyPokedexEntry", ROMX
 GastlyPokedexEntry::
 	db "Gas@"
-	text "Rodea al rival con"
-	next "su cuerpo gaseoso"
-	next "y debilita a su"
-	page "presa al filtrarle"
-	next "veneno a través"
-	next "de la piel.@"
+	text "Envuelve al rival"
+	next "con su cuerpo de"
+	next "gas y lo debilita"
+	page "poco a poco,"
+	next "envenenando su"
+	next "piel.@"
 
 SECTION "HaunterPokedexEntry", ROMX
 HaunterPokedexEntry::
 	db "Gas@"
-	text "Se oculta en la"
-	next "oscuridad buscando"
-	next "quitar la vida al"
-	page "próximo ser vivo"
-	next "que pase cerca.@"
+	text "Se esconde en la"
+	next "oscuridad y planea"
+	next "quitarle la vida"
+	page "al próximo que"
+	next "pase cerca de él.@"
 
 SECTION "GengarPokedexEntry", ROMX
 GengarPokedexEntry::
 	db "Sombra@"
-	text "Oculto en las"
-	next "sombras de noche,"
-	next "absorbe el calor."
-	page "Su frío hace"
-	next "tiritar a las"
-	next "víctimas.@"
+	text "De noche se oculta"
+	next "en la sombra de la"
+	next "gente y le roba el"
+	page "calor. Sus"
+	next "víctimas tiritan"
+	next "de frío.@"
 
 SECTION "OnixPokedexEntry", ROMX
 OnixPokedexEntry::
 	db "Serp. Roca@"
-	text "Al cavar bajo"
-	next "tierra, absorbe"
-	next "muchos elementos"
-	page "duros que vuelven"
-	next "su cuerpo muy"
-	next "sólido.@"
+	text "Al excavar bajo"
+	next "tierra va"
+	next "absorbiendo"
+	page "objetos duros. Por"
+	next "eso tiene un"
+	next "cuerpo tan sólido.@"
 
 SECTION "DrowzeePokedexEntry", ROMX
 DrowzeePokedexEntry::
 	db "Hipnosis@"
-	text "Al mover la nariz,"
-	next "sabe dónde duerme"
-	next "alguien y lo que"
-	page "está soñando esa"
-	next "persona.@"
+	text "Cuando mueve la"
+	next "nariz, puede saber"
+	next "dónde hay alguien"
+	page "durmiendo y qué"
+	next "está soñando.@"
 
 SECTION "HypnoPokedexEntry", ROMX
 HypnoPokedexEntry::
 	db "Hipnosis@"
 	text "Cuanto más tiempo"
-	next "balancea su"
-	next "péndulo, más dura"
-	page "el efecto de su"
+	next "balancea el"
+	next "péndulo, más duran"
+	page "los efectos de su"
 	next "hipnosis.@"
 
 SECTION "KrabbyPokedexEntry", ROMX
 KrabbyPokedexEntry::
 	db "Cangrejo@"
-	text "Si no encuentra"
-	next "comida, absorbe"
-	next "nutrientes"
-	page "tragando un"
-	next "puñado de arena.@"
+	text "Si no consigue"
+	next "encontrar comida,"
+	next "absorbe nutrientes"
+	page "tragándose un"
+	next "bocado de arena.@"
 
 SECTION "KinglerPokedexEntry", ROMX
 KinglerPokedexEntry::
 	db "Tenaza@"
-	text "Su gran pinza es"
-	next "muy potente, pero"
-	next "fuera de combate"
-	page "solo le resulta"
-	next "un estorbo.@"
+	text "Su enorme pinza es"
+	next "muy poderosa, pero"
+	next "cuando no está"
+	page "luchando no hace"
+	next "más que"
+	next "estorbarle.@"
 
 SECTION "VoltorbPokedexEntry", ROMX
 VoltorbPokedexEntry::
 	db "Bola@"
-	text "Al estudiarlo, se"
+	text "Al estudiar a este"
+	next "#mon, se"
 	next "descubrió que sus"
-	next "componentes no"
-	page "existen en la"
+	page "componentes no"
+	next "existen en la"
 	next "naturaleza.@"
 
 SECTION "ElectrodePokedexEntry", ROMX
 ElectrodePokedexEntry::
 	db "Bola@"
 	text "Cuanta más energía"
-	next "carga, más rápido"
-	next "va, pero esto"
-	page "aumenta el riesgo"
-	next "de explotar.@"
+	next "acumula, más"
+	next "rápido se vuelve."
+	page "Pero también es"
+	next "más fácil que"
+	next "explote.@"
 
 SECTION "ExeggcutePokedexEntry", ROMX
 ExeggcutePokedexEntry::
 	db "Huevo@"
-	text "Si uno se separa"
+	text "Si uno se aleja"
 	next "del grupo, el lazo"
-	next "energético entre"
-	page "los seis hace que"
-	next "se reúnan al"
-	next "instante.@"
+	next "de energía que une"
+	page "a los seis los"
+	next "reúne al instante.@"
 
 SECTION "ExeggutorPlainPokedexEntry", ROMX
 ExeggutorPlainPokedexEntry::
 	db "Coco@"
-	text "Un buen entorno"
-	next "hace que le crez-"
-	next "can más cabezas."
-	page "La que se le cae"
-	next "se convierte en"
-	next "un Exeggcute.@"
+	text "En un buen entorno"
+	next "le crecen muchas"
+	next "cabezas. Si se le"
+	page "cae una, se"
+	next "convierte en un"
+	next "Exeggcute.@"
 
 SECTION "CubonePokedexEntry", ROMX
 CubonePokedexEntry::
 	db "Solitario@"
 	text "Perdió a su madre"
-	next "al nacer. Lleva su"
-	next "cráneo puesto y"
-	page "nunca muestra su"
-	next "cara real.@"
+	next "al nacer. Lleva"
+	next "puesto el cráneo"
+	page "de ella y nunca"
+	next "muestra su"
+	next "verdadero rostro.@"
 
 SECTION "MarowakPlainPokedexEntry", ROMX
 MarowakPlainPokedexEntry::
-	db "Huesudo@"
-	text "Hay un cementerio"
-	next "exclusivo para los"
-	next "Marowak, de donde"
-	page "obtienen todos sus"
-	next "huesos.@"
+	db "Apilahueso@"
+	text "En algún lugar del"
+	next "mundo hay un"
+	next "cementerio solo"
+	page "para Marowak. De"
+	next "sus tumbas saca"
+	next "los huesos.@"
 
 SECTION "HitmonleePokedexEntry", ROMX
 HitmonleePokedexEntry::
-	db "Pateador@"
-	text "Llamado el Maestro"
-	next "Pateador, usa sus"
-	next "piernas elásticas"
-	page "para dar todo"
-	next "tipo de patadas.@"
+	db "Patada@"
+	text "Lo llaman el"
+	next "Maestro de las"
+	next "Patadas. Con sus"
+	page "piernas elásticas"
+	next "domina todas las"
+	next "que existen.@"
 
 SECTION "HitmonchanPokedexEntry", ROMX
 HitmonchanPokedexEntry::
-	db "Púgil@"
-	text "Para dar más"
-	next "fuerza a sus"
-	next "puñetazos gira sus"
-	page "brazos justo antes"
-	next "del impacto.@"
+	db "Puñetazo@"
+	text "Para aumentar la"
+	next "fuerza de sus"
+	next "puñetazos, gira"
+	page "los brazos justo"
+	next "antes de golpear.@"
 
 SECTION "LickitungPokedexEntry", ROMX
 LickitungPokedexEntry::
-	db "Lamedor@"
+	db "Lametazo@"
 	text "Su lengua tiene"
-	next "nervios bien"
-	next "desarrollados,"
-	page "por lo que"
-	next "la mueve con"
-	next "destreza.@"
+	next "nervios muy"
+	next "desarrollados"
+	page "hasta la punta,"
+	next "así que la maneja"
+	next "con gran destreza.@"
 
 SECTION "KoffingPokedexEntry", ROMX
 KoffingPokedexEntry::
 	db "Gas Veneno@"
-	text "Si te acercas"
+	text "Si te acercas a él"
 	next "cuando expulsa gas"
-	next "tóxico, puedes ver"
-	page "el gas girando en"
-	next "su interior.@"
+	next "venenoso, verás"
+	page "cómo se arremolina"
+	next "el gas en su"
+	next "interior.@"
 
 SECTION "WeezingPlainPokedexEntry", ROMX
 WeezingPlainPokedexEntry::
 	db "Gas Veneno@"
-	text "Al inhalar gases"
-	next "tóxicos de basura,"
-	next "su cuerpo se"
-	page "hincha y su"
-	next "interior huele"
-	next "mucho peor.@"
+	text "Cuando inhala los"
+	next "gases tóxicos de"
+	next "la basura, se"
+	page "hincha y por"
+	next "dentro huele mucho"
+	next "peor.@"
 
 SECTION "RhyhornPokedexEntry", ROMX
 RhyhornPokedexEntry::
-	db "Picos@"
+	db "Clavos@"
 	text "Solo recuerda una"
-	next "cosa a la vez. Al"
-	next "empezar a correr,"
-	page "olvida por qué"
-	next "comenzó.@"
+	next "cosa a la vez. En"
+	next "cuanto echa a"
+	page "correr, se le"
+	next "olvida por qué lo"
+	next "hacía.@"
 
 SECTION "RhydonPokedexEntry", ROMX
 RhydonPokedexEntry::
 	db "Taladro@"
-	text "Girando un poco su"
-	next "cuerno taladro,"
-	next "puede romper un"
-	page "diamante en bruto"
-	next "fácilmente.@"
+	text "Le basta girar un"
+	next "poco su cuerno,"
+	next "que es como un"
+	page "taladro, para"
+	next "partir un diamante"
+	next "en bruto.@"
 
 SECTION "ChanseyPokedexEntry", ROMX
 ChanseyPokedexEntry::
 	db "Huevo@"
-	text "Intentan atraparlo"
-	next "por sus huevos"
-	next "tan nutritivos,"
-	page "pero raras veces"
-	next "se deja ver.@"
+	text "Muchos intentan"
+	next "atraparla por sus"
+	next "huevos, que son"
+	page "muy nutritivos,"
+	next "pero rara vez se"
+	next "deja ver.@"
 
 SECTION "TangelaPokedexEntry", ROMX
 TangelaPokedexEntry::
 	db "Enredadera@"
-	text "En combate agita"
-	next "las lianas de su"
-	next "cuerpo para"
-	page "incomodar al rival"
-	next "y distraerlo.@"
+	text "En pleno combate,"
+	next "mueve sin parar"
+	next "las lianas que"
+	page "cubren su cuerpo"
+	next "para molestar al"
+	next "rival.@"
 
 SECTION "KangaskhanPokedexEntry", ROMX
 KangaskhanPokedexEntry::
-	db "Padre@"
-	text "Para no aplastar"
-	next "a la cría que"
-	next "lleva en la bolsa,"
-	page "duerme siempre de"
-	next "pie.@"
+	db "Maternal@"
+	text "Siempre duerme de"
+	next "pie para no"
+	next "aplastar a la cría"
+	page "que lleva en su"
+	next "bolsa.@"
 
 SECTION "HorseaPokedexEntry", ROMX
 HorseaPokedexEntry::
 	db "Dragón@"
-	text "En un lugar"
-	next "seguro, se les ve"
-	next "jugar entrelazando"
-	page "sus colas con"
-	next "alegría.@"
+	text "Cuando están en un"
+	next "lugar seguro, se"
+	next "les puede ver"
+	page "jugando a enredar"
+	next "sus colas.@"
 
 SECTION "SeadraPokedexEntry", ROMX
 SeadraPokedexEntry::
 	db "Dragón@"
-	text "El macho cuida a"
-	next "las crías. Si se"
-	next "acercan, usa sus"
-	page "púas venenosas y"
-	next "aleja al"
-	next "intruso.@"
+	text "El macho cuida de"
+	next "las crías. Si"
+	next "alguien se acerca,"
+	page "lo ahuyenta con"
+	next "sus púas"
+	next "venenosas.@"
 
 SECTION "GoldeenPokedexEntry", ROMX
 GoldeenPokedexEntry::
 	db "Pez Color@"
-	text "En época de freza,"
-	next "nada con gran"
-	next "elegancia buscando"
-	page "a su pareja"
+	text "En época de"
+	next "desove, nadan con"
+	next "elegancia en busca"
+	page "de su pareja"
 	next "ideal.@"
 
 SECTION "SeakingPokedexEntry", ROMX
 SeakingPokedexEntry::
 	db "Pez Color@"
-	text "En el otoño, los"
-	next "machos patrullan"
-	next "sus nidos para"
-	page "proteger a sus"
-	next "crías.@"
+	text "Al llegar el"
+	next "otoño, los machos"
+	next "patrullan"
+	page "alrededor del nido"
+	next "para proteger a"
+	next "sus crías.@"
 
 SECTION "StaryuPokedexEntry", ROMX
 StaryuPokedexEntry::
 	db "Estrella@"
-	text "Si brillan las"
-	next "estrellas, sube a"
-	next "la superficie y"
-	page "el centro de su"
-	next "cuerpo parpadea.@"
+	text "Cuando titilan las"
+	next "estrellas, sube"
+	next "flotando desde el"
+	page "fondo del mar y su"
+	next "núcleo parpadea.@"
 
 SECTION "StarmiePokedexEntry", ROMX
 StarmiePokedexEntry::
 	db "Misterioso@"
-	text "Se dice que usa el"
-	next "núcleo multicolor"
-	next "de su cuerpo para"
-	page "enviar señales al"
-	next "espacio exterior.@"
+	text "Dicen que usa el"
+	next "núcleo de siete"
+	next "colores de su"
+	page "cuerpo para enviar"
+	next "ondas al espacio"
+	next "exterior.@"
 
 SECTION "MrMimePlainPokedexEntry", ROMX
 MrMimePlainPokedexEntry::
 	db "Barrera@"
-	text "Usa el extraño"
+	text "Usa el misterioso"
 	next "poder de sus dedos"
 	next "para solidificar"
-	page "el aire en una"
-	next "pared invisible.@"
+	page "el aire y crear"
+	next "una pared"
+	next "invisible.@"
 
 SECTION "ScytherPokedexEntry", ROMX
 ScytherPokedexEntry::
 	db "Mantis@"
-	text "Orgulloso de su"
-	next "velocidad, se"
-	next "mueve tan rápido"
-	page "que el rival no"
-	next "sabe qué lo ha"
-	next "derribado.@"
+	text "Está muy orgulloso"
+	next "de su velocidad."
+	next "Es tan rápido que"
+	page "el rival no sabe"
+	next "ni qué lo ha"
+	next "tumbado.@"
 
 SECTION "JynxPokedexEntry", ROMX
 JynxPokedexEntry::
 	db "Humanoide@"
-	text "Tiene varios tipos"
-	next "de llantos,"
-	next "y cada uno parece"
-	page "tener su propio"
+	text "Tiene varias"
+	next "formas distintas"
+	next "de llorar, y cada"
+	page "una parece tener"
+	next "su propio"
 	next "significado.@"
 
 SECTION "ElectabuzzPokedexEntry", ROMX
 ElectabuzzPokedexEntry::
 	db "Eléctrico@"
-	text "Al tocarse dos"
-	next "Electabuzz,"
-	next "controlan la"
-	page "corriente para"
-	next "comunicar lo que"
+	text "Cuando dos"
+	next "Electabuzz se"
+	next "tocan, controlan"
+	page "la corriente para"
+	next "comunicarse lo que"
 	next "sienten.@"
 
 SECTION "MagmarPokedexEntry", ROMX
 MagmarPokedexEntry::
 	db "Escupefuego@"
-	text "Se mueve más en"
+	text "Se mueve más por"
 	next "zonas calurosas."
-	next "Sana sus heridas"
-	page "sumergiéndose en"
-	next "lava.@"
+	page "Se cura solo"
+	next "metiendo la herida"
+	next "en lava.@"
 
 SECTION "PinsirPokedexEntry", ROMX
 PinsirPokedexEntry::
 	db "Escarabajo@"
-	text "Si la temperatura"
-	next "baja de noche,"
-	next "duerme oculto en"
-	page "árboles o raíces.@"
+	text "Si de noche baja"
+	next "la temperatura,"
+	next "duerme bien"
+	page "escondido en la"
+	next "copa de un árbol o"
+	next "entre raíces.@"
 
 SECTION "TaurosPlainPokedexEntry", ROMX
 TaurosPlainPokedexEntry::
-	db "Toro Salv.@"
+	db "Toro Bravo@"
 	text "Estos violentos"
-	next "#mon luchan"
-	next "dentro de la"
-	page "manada para probar"
-	next "su fuerza.@"
+	next "#mon luchan con"
+	next "otros miembros de"
+	page "su manada para"
+	next "demostrar su"
+	next "fuerza.@"
 
 SECTION "MagikarpPokedexEntry", ROMX
 MagikarpPokedexEntry::
 	db "Pez@"
-	text "Este débil #mon"
-	next "es arrastrado por"
-	next "los ríos cuando"
-	page "las corrientes son"
-	next "fuertes.@"
+	text "Este #mon,"
+	next "débil y patético,"
+	next "se deja arrastrar"
+	page "río abajo cuando"
+	next "la corriente es"
+	next "fuerte.@"
 
 SECTION "GyaradosPlainPokedexEntry", ROMX
 GyaradosPlainPokedexEntry::
-	db "Atroz@"
-	text "Aparece cuando hay"
-	next "conflictos en el"
-	next "mundo, quemando"
-	page "todo lugar por"
-	next "donde pasa.@"
+	db "Atrocidad@"
+	text "Aparece siempre"
+	next "que hay un"
+	next "conflicto en el"
+	page "mundo y arrasa con"
+	next "fuego todo lugar"
+	next "por el que pasa.@"
 
 SECTION "LaprasPokedexEntry", ROMX
 LaprasPokedexEntry::
 	db "Transporte@"
-	text "A este dócil"
+	text "A este bondadoso"
 	next "#mon le encanta"
-	next "llevar a gente"
-	page "a lomos de forma"
-	next "muy cómoda.@"
+	next "llevar gente en su"
+	page "lomo. Es una forma"
+	next "muy cómoda de"
+	next "viajar.@"
 
 SECTION "DittoPokedexEntry", ROMX
 DittoPokedexEntry::
 	db "Transform.@"
-	text "Al ver a otro"
-	next "Ditto, se moverá"
-	next "más rápido para"
-	page "copiar a su rival"
-	next "a la perfección.@"
+	text "Si se encuentra"
+	next "con otro Ditto, se"
+	next "mueve más rápido"
+	page "de lo normal para"
+	next "copiarlo a la"
+	next "perfección.@"
 
 SECTION "EeveePokedexEntry", ROMX
 EeveePokedexEntry::
 	db "Evolución@"
-	text "Su capacidad de"
-	next "evolucionar le"
-	next "permite adaptarse"
-	page "a cualquier"
-	next "entorno.@"
+	text "Como puede"
+	next "evolucionar de"
+	next "muchas formas, se"
+	page "adapta a la"
+	next "perfección a"
+	next "cualquier entorno.@"
 
 SECTION "VaporeonPokedexEntry", ROMX
 VaporeonPokedexEntry::
 	db "Burbuja@"
-	text "Usa las aletas de"
-	next "su cola para nadar"
-	next "y se camufla en"
-	page "el agua a la"
-	next "perfección.@"
+	text "Cuando nada con la"
+	next "aleta de la punta"
+	next "de su cola, se"
+	page "confunde por"
+	next "completo con el"
+	next "agua.@"
 
 SECTION "JolteonPokedexEntry", ROMX
 JolteonPokedexEntry::
-	db "Rayo@"
-	text "Los iones en su"
-	next "pelaje generan un"
+	db "Relámpago@"
+	text "Los iones"
+	next "negativos que se"
+	next "generan en su"
+	page "pelaje producen un"
 	next "chisporroteo"
-	page "constante.@"
+	next "constante.@"
 
 SECTION "FlareonPokedexEntry", ROMX
 FlareonPokedexEntry::
 	db "Llama@"
-	text "Una vez acumula"
+	text "Cuando ha"
+	next "acumulado"
 	next "suficiente calor,"
-	next "su cuerpo alcanza"
-	page "hasta los 1700"
+	page "su cuerpo puede"
+	next "alcanzar los 900"
 	next "grados.@"
 
 SECTION "PorygonPokedexEntry", ROMX
 PorygonPokedexEntry::
 	db "Virtual@"
-	text "Criatura creada"
-	next "tras muchos años"
-	next "de investigación."
-	page "Solo hace lo que"
-	next "está en su"
-	next "programa.@"
+	text "#mon"
+	next "artificial, fruto"
+	next "de largos"
+	page "estudios. Solo"
+	next "hace lo que está"
+	next "en su programa.@"
 
 SECTION "OmanytePokedexEntry", ROMX
 OmanytePokedexEntry::
 	db "Espiral@"
-	text "En la prehistoria,"
+	text "En la prehistoria"
 	next "nadaba por el"
-	next "fondo marino"
+	next "fondo del mar"
 	page "comiendo plancton."
 	next "A veces se hallan"
 	next "sus fósiles.@"
@@ -1332,117 +1352,127 @@ OmanytePokedexEntry::
 SECTION "OmastarPokedexEntry", ROMX
 OmastarPokedexEntry::
 	db "Espiral@"
-	text "Su pesado"
-	next "caparazón solo le"
-	next "dejaba atrapar"
-	page "comida cercana."
-	next "Quizás por eso"
-	next "se extinguió.@"
+	text "Su pesada concha"
+	next "solo le dejaba"
+	next "alcanzar la comida"
+	page "cercana. Quizá por"
+	next "eso se extinguió.@"
 
 SECTION "KabutoPokedexEntry", ROMX
 KabutoPokedexEntry::
 	db "Marisco@"
 	text "Hace 300 millones"
-	next "de años vivía en"
-	next "el fondo marino."
-	page "Tiene ojos"
-	next "brillantes en"
-	next "su lomo.@"
+	next "de años se"
+	next "ocultaba en el"
+	page "fondo del mar. Los"
+	next "ojos de su lomo"
+	next "brillan.@"
 
 SECTION "KabutopsPokedexEntry", ROMX
 KabutopsPokedexEntry::
 	db "Marisco@"
-	text "Nadaba rápido por"
-	next "el agua plegando"
-	next "sus afiladas"
-	page "guadañas.@"
+	text "Podía nadar muy"
+	next "deprisa porque"
+	next "plegaba sus"
+	page "guadañas, afiladas"
+	next "como cuchillas.@"
 
 SECTION "AerodactylPokedexEntry", ROMX
 AerodactylPokedexEntry::
 	db "Fósil@"
 	text "En la prehistoria,"
-	next "esta criatura"
-	next "volaba libre"
-	page "y sin temor por"
-	next "los cielos.@"
+	next "este #mon"
+	next "surcaba los cielos"
+	page "con total libertad"
+	next "y sin miedo a"
+	next "nada.@"
 
 SECTION "SnorlaxPokedexEntry", ROMX
 SnorlaxPokedexEntry::
-	db "Dormilón@"
-	text "Su estómago es"
+	db "Dormir@"
+	text "Tiene un estómago"
 	next "tan fuerte que no"
-	next "le afecta comer"
-	page "comida podrida o"
-	next "con moho.@"
+	next "le sienta mal ni"
+	page "la comida podrida"
+	next "o llena de moho.@"
 
 SECTION "ArticunoPlainPokedexEntry", ROMX
 ArticunoPlainPokedexEntry::
 	db "Congelar@"
-	text "Ave legendaria."
-	next "Al volar por el"
-	next "cielo, enfría el"
-	page "aire haciendo que"
+	text "#mon pájaro"
+	next "legendario. Cuando"
+	next "surca el cielo,"
+	page "enfría el aire y"
+	next "hace que caiga"
 	next "nieve.@"
 
 SECTION "ZapdosPlainPokedexEntry", ROMX
 ZapdosPlainPokedexEntry::
 	db "Eléctrico@"
-	text "Ave legendaria."
-	next "Dicen que sus"
-	next "aleteos provocan"
-	page "rayos y tormentas"
-	next "de verano.@"
+	text "#mon pájaro"
+	next "legendario. Dicen"
+	next "que los rayos de"
+	page "sus alas causan"
+	next "las tormentas de"
+	next "verano.@"
 
 SECTION "MoltresPlainPokedexEntry", ROMX
 MoltresPlainPokedexEntry::
 	db "Llama@"
-	text "Ave legendaria."
-	next "Se dice que emigra"
-	next "desde el sur"
-	page "junto con la"
+	text "#mon pájaro"
+	next "legendario. Dicen"
+	next "que emigra desde"
+	page "el sur a la vez"
+	next "que llega la"
 	next "primavera.@"
 
 SECTION "DratiniPokedexEntry", ROMX
 DratiniPokedexEntry::
 	db "Dragón@"
-	text "Muda la piel al"
-	next "crecer. Durante"
-	next "el proceso, se"
-	page "protege tras una"
-	next "cascada.@"
+	text "Al crecer va"
+	next "mudando la piel"
+	next "muchas veces."
+	page "Mientras tanto, se"
+	next "protege tras una"
+	next "rápida cascada.@"
 
 SECTION "DragonairPokedexEntry", ROMX
 DragonairPokedexEntry::
 	db "Dragón@"
-	text "El #mon divino."
+	text "Lo llaman el"
+	next "#mon divino."
 	next "Cuando todo su"
-	next "cuerpo se ilumina,"
-	page "el clima cambia.@"
+	page "cuerpo brilla un"
+	next "poco, el tiempo"
+	next "cambia.@"
 
 SECTION "DragonitePokedexEntry", ROMX
 DragonitePokedexEntry::
 	db "Dragón@"
-	text "Dicen que en el"
-	next "océano hay una"
-	next "isla donde se"
-	page "reúnen. Solo ellos"
-	next "viven allí.@"
+	text "Dicen que en algún"
+	next "lugar del océano"
+	next "hay una isla en la"
+	page "que se reúnen y"
+	next "donde solo viven"
+	next "ellos.@"
 
 SECTION "MewtwoPlainPokedexEntry", ROMX
 MewtwoPlainPokedexEntry::
 	db "Genético@"
 	text "Dicen que descansa"
-	next "en una cueva."
-	next "Fue creado solo"
-	page "para combatir.@"
+	next "en una cueva aún"
+	next "por descubrir. Lo"
+	page "crearon únicamente"
+	next "para luchar.@"
 
 SECTION "MewPokedexEntry", ROMX
 MewPokedexEntry::
 	db "N. Especie@"
-	text "Como aprende todo"
+	text "Como puede"
+	next "aprender cualquier"
 	next "ataque, investigan"
-	next "si es el ancestro"
-	page "de todos los"
+	page "si es el ancestro"
+	next "de todos los"
 	next "#mon.@"
 
 SECTION "ChikoritaPokedexEntry", ROMX
@@ -1452,1333 +1482,1568 @@ ChikoritaPokedexEntry::
 	next "el sol. Usa la"
 	next "hoja de su cabeza"
 	page "para buscar"
-	next "sitios cálidos.@"
+	next "lugares cálidos.@"
 
 SECTION "BayleefPokedexEntry", ROMX
 BayleefPokedexEntry::
 	db "Hoja@"
-	text "El aroma que sale"
-	next "de las hojas de su"
-	next "cuello llena de"
-	page "energía a quien"
-	next "lo huela.@"
+	text "El aroma que"
+	next "desprenden las"
+	next "hojas de su cuello"
+	page "llena de energía a"
+	next "quien lo huele.@"
 
 SECTION "MeganiumPokedexEntry", ROMX
 MeganiumPokedexEntry::
 	db "Hierba@"
-	text "Estar a su lado"
-	next "reconforta como si"
-	next "descansaras en un"
-	page "bosque lleno de"
-	next "sol.@"
+	text "Quien está a su"
+	next "lado se siente"
+	next "como nuevo, igual"
+	page "que si descansara"
+	next "en un bosque"
+	next "soleado.@"
 
 SECTION "CyndaquilPokedexEntry", ROMX
 CyndaquilPokedexEntry::
 	db "Ratón Fuego@"
 	text "El fuego de su"
-	next "lomo arde más al"
-	next "enfadarse. Sus"
-	page "llamas intimidan"
-	next "al rival.@"
+	next "lomo arde más si"
+	next "está enfadado. Sus"
+	page "llamaradas"
+	next "intimidan al"
+	next "enemigo.@"
 
 SECTION "QuilavaPokedexEntry", ROMX
 QuilavaPokedexEntry::
 	db "Volcán@"
 	text "Antes de luchar,"
-	next "da la espalda al"
-	next "rival para enseñar"
-	page "lo fiero que arde"
-	next "su fuego.@"
+	next "le da la espalda a"
+	next "su rival para que"
+	page "vea con qué"
+	next "ferocidad arde su"
+	next "fuego.@"
 
 SECTION "TyphlosionPlainPokedexEntry", ROMX
 TyphlosionPlainPokedexEntry::
 	db "Volcán@"
-	text "Si su calor hace"
-	next "vibrar el aire,"
-	next "indica que ya está"
-	page "listo para"
-	next "combatir.@"
+	text "Cuando el calor de"
+	next "su cuerpo hace"
+	next "vibrar el aire, es"
+	page "señal de que está"
+	next "listo para el"
+	next "combate.@"
 
 SECTION "TotodilePokedexEntry", ROMX
 TotodilePokedexEntry::
-	db "Gran Fauce@"
-	text "Muerde todo lo que"
-	next "se mueva. No le"
-	next "des la espalda."
-	page "@"
+	db "Fauces@"
+	text "Este bichejo tan"
+	next "bruto muerde todo"
+	next "lo que ve moverse."
+	page "No es buena idea"
+	next "darle la espalda.@"
 
 SECTION "CroconawPokedexEntry", ROMX
 CroconawPokedexEntry::
-	db "Gran Fauce@"
-	text "Sus colmillos van"
+	db "Fauces@"
+	text "La punta de sus"
+	next "colmillos mira"
 	next "hacia atrás. Si"
-	next "engancha a uno,"
-	page "este no podrá"
-	next "escapar.@"
+	page "los clava, su"
+	next "presa ya no tiene"
+	next "escapatoria.@"
 
 SECTION "FeraligatrPokedexEntry", ROMX
 FeraligatrPokedexEntry::
-	db "Gran Fauce@"
+	db "Fauces@"
 	text "Aunque es enorme,"
-	next "sus fuertes patas"
-	next "traseras le dejan"
-	page "moverse rápido"
-	next "en tierra.@"
+	next "sus poderosas"
+	next "patas traseras le"
+	page "permiten moverse"
+	next "deprisa incluso en"
+	next "tierra.@"
 
 SECTION "SentretPokedexEntry", ROMX
 SentretPokedexEntry::
-	db "Oteador@"
-	text "Al vigilar, avisa"
-	next "con chillidos y"
-	next "da golpes con la"
-	page "cola en el suelo.@"
+	db "Explorador@"
+	text "Cuando hace de"
+	next "vigía, avisa del"
+	next "peligro a los"
+	page "demás chillando y"
+	next "golpeando el suelo"
+	next "con la cola.@"
 
 SECTION "FurretPokedexEntry", ROMX
 FurretPokedexEntry::
 	db "Alargado@"
 	text "Vive en túneles"
-	next "estrechos. Si son"
-	next "muy profundos,"
-	page "parecen un"
-	next "laberinto.@"
+	next "estrechos, a la"
+	next "medida de su fino"
+	page "cuerpo. Cuanto más"
+	next "hondos, más"
+	next "laberínticos.@"
 
 SECTION "HoothootPokedexEntry", ROMX
 HoothootPokedexEntry::
 	db "Búho@"
-	text "Ulula a la misma"
-	next "hora cada día."
-	next "Lo usan como reloj"
-	page "@"
+	text "Empieza a ulular"
+	next "todos los días a"
+	next "la misma hora."
+	page "Algunos"
+	next "entrenadores lo"
+	next "usan como reloj.@"
 
 SECTION "NoctowlPokedexEntry", ROMX
 NoctowlPokedexEntry::
 	db "Búho@"
-	text "Sus plumas suaves"
-	next "no hacen ruido al"
-	next "volar. Se acerca"
-	page "a sus presas en"
-	next "silencio.@"
+	text "Sus suavísimas"
+	next "plumas no hacen"
+	next "ruido al volar. Se"
+	page "acerca a su presa"
+	next "sin que esta lo"
+	next "note.@"
 
 SECTION "LedybaPokedexEntry", ROMX
 LedybaPokedexEntry::
-	db "Cinco Est.@"
-	text "Es tímido y va en"
-	next "grupo. El líquido"
-	next "de sus patas"
-	page "delata su"
-	next "posición.@"
+	db "5 Estrellas@"
+	text "Es tímido y se"
+	next "junta con otros."
+	page "El líquido que"
+	next "segregan sus patas"
+	next "revela dónde está.@"
 
 SECTION "LedianPokedexEntry", ROMX
 LedianPokedexEntry::
-	db "Cinco Est.@"
-	text "Si hace calor de"
-	next "día, se enrosca en"
-	next "una hoja y se"
-	page "duerme.@"
+	db "5 Estrellas@"
+	text "De día, cuando"
+	next "hace calor, se"
+	next "acurruca dentro de"
+	page "una gran hoja y se"
+	next "queda dormido como"
+	next "un tronco.@"
 
 SECTION "SpinarakPokedexEntry", ROMX
 SpinarakPokedexEntry::
-	db "Escupedoble@"
-	text "Si cae una presa"
-	next "en su red, espera"
-	next "inmóvil hasta que"
-	page "anochece.@"
+	db "Escupesoga@"
+	text "Si una presa cae"
+	next "en su nido de"
+	next "hilos, espera"
+	page "inmóvil hasta que"
+	next "se hace de noche.@"
 
 SECTION "AriadosPokedexEntry", ROMX
 AriadosPokedexEntry::
-	db "PatasLargas@"
-	text "No hace un nido"
-	next "fijo, busca"
-	next "comida en cuanto"
-	page "anochece.@"
+	db "Pata Larga@"
+	text "En vez de hacer el"
+	next "nido en un sitio"
+	next "fijo, vaga en"
+	page "busca de comida"
+	next "cuando cae la"
+	next "noche.@"
 
 SECTION "CrobatPokedexEntry", ROMX
 CrobatPokedexEntry::
 	db "Murciélago@"
-	text "Buscando un vuelo"
-	next "más veloz y mudo,"
-	next "le crecieron alas"
-	page "en las patas"
+	text "De tanto buscar un"
+	next "vuelo más rápido y"
+	next "silencioso, le"
+	page "salieron alas en"
+	next "las patas"
 	next "traseras.@"
 
 SECTION "ChinchouPokedexEntry", ROMX
 ChinchouPokedexEntry::
-	db "Mero@"
-	text "Sus antenas portan"
-	next "cargas positivas"
-	next "y negativas."
-	page "@"
+	db "Rape@"
+	text "Por sus antenas,"
+	next "que antes eran una"
+	next "aleta, fluyen"
+	page "cargas positivas y"
+	next "negativas.@"
 
 SECTION "LanturnPokedexEntry", ROMX
 LanturnPokedexEntry::
 	db "Luz@"
-	text "Este #mon atrae"
-	next "a sus presas con"
-	next "la luz de su"
-	page "aleta dorsal.@"
+	text "Atrae a sus presas"
+	next "con la parte"
+	next "luminosa de su"
+	page "cuerpo, que antes"
+	next "era una aleta"
+	next "dorsal.@"
 
 SECTION "PichuPokedexEntry", ROMX
 PichuPokedexEntry::
-	db "RatónPeque@"
-	text "No sabe guardar"
-	next "electricidad. Un"
-	next "chispazo le hace"
-	page "soltar toda su"
-	next "energía.@"
+	db "Ratoncito@"
+	text "No se le da bien"
+	next "guardar"
+	next "electricidad. Con"
+	page "cualquier susto se"
+	next "le escapa una"
+	next "descarga.@"
 
 SECTION "CleffaPokedexEntry", ROMX
 CleffaPokedexEntry::
 	db "Estrella@"
-	text "Si cae un meteoro,"
-	next "seguro que habrá"
-	next "algún #mon de"
-	page "estos cerca de"
-	next "la zona.@"
+	text "Si se encuentra el"
+	next "lugar donde ha"
+	next "caído un"
+	page "meteorito, seguro"
+	next "que hay alguno por"
+	next "allí cerca.@"
 
 SECTION "IgglybuffPokedexEntry", ROMX
 IgglybuffPokedexEntry::
 	db "Globo@"
-	text "En vez de andar"
-	next "con sus patas,"
-	next "se mueve dando"
-	page "botes con su"
+	text "En vez de caminar"
+	next "con sus cortas"
+	next "patas, se mueve"
+	page "dando botes con su"
+	next "blando y tierno"
 	next "cuerpo.@"
 
 SECTION "TogepiPokedexEntry", ROMX
 TogepiPokedexEntry::
-	db "BolaPinchos@"
-	text "Trae buena suerte."
-	next "Dicen que su"
-	next "cascarón guarda"
-	page "felicidad.@"
+	db "Bolaclavos@"
+	text "Se le considera un"
+	next "símbolo de buena"
+	next "suerte. Dicen que"
+	page "su cascarón está"
+	next "lleno de"
+	next "felicidad.@"
 
 SECTION "TogeticPokedexEntry", ROMX
 TogeticPokedexEntry::
 	db "Felicidad@"
-	text "Casi no bate las"
-	next "alas, pero flota"
-	next "en el aire al"
-	page "seguir a su"
+	text "Aunque apenas bate"
+	next "las alas, se"
+	next "mantiene en el"
+	page "aire mientras"
+	next "acompaña a su"
 	next "entrenador.@"
 
 SECTION "NatuPokedexEntry", ROMX
 NatuPokedexEntry::
 	db "Pajarito@"
-	text "Escala muy bien"
-	next "los troncos para"
-	next "comer los brotes"
-	page "de los árboles.@"
+	text "Se le da de"
+	next "maravilla trepar"
+	next "por los troncos."
+	page "Le gusta comerse"
+	next "los brotes nuevos"
+	next "de los árboles.@"
 
 SECTION "XatuPokedexEntry", ROMX
 XatuPokedexEntry::
 	db "Místico@"
-	text "Al meditar con el"
-	next "alba, se pasa el"
-	next "día entero sin"
-	page "volverse a mover.@"
+	text "Si empieza a"
+	next "meditar al salir"
+	next "el sol, no volverá"
+	page "a moverse en todo"
+	next "el día.@"
 
 SECTION "MareepPokedexEntry", ROMX
 MareepPokedexEntry::
 	db "Lana@"
-	text "Guarda aire en su"
-	next "lana para estar"
-	next "fresco en verano y"
-	page "abrigado con el"
-	next "frío.@"
+	text "Guarda mucho aire"
+	next "en su suave lana."
+	page "Así está fresco en"
+	next "verano y calentito"
+	next "en invierno.@"
 
 SECTION "FlaaffyPokedexEntry", ROMX
 FlaaffyPokedexEntry::
 	db "Lana@"
-	text "Su piel de goma"
-	next "aislante le deja"
-	next "guardar mucha"
-	page "electricidad en la"
+	text "Su piel gomosa"
+	next "resiste la"
+	next "electricidad, así"
+	page "que puede acumular"
+	next "muchísima en la"
 	next "lana.@"
 
 SECTION "AmpharosPokedexEntry", ROMX
 AmpharosPokedexEntry::
 	db "Luz@"
-	text "De noche, la luz"
-	next "de su cola se ve"
-	next "desde muy lejos"
-	page "en el mar.@"
+	text "Cuando oscurece,"
+	next "la luz de su"
+	next "brillante cola se"
+	page "ve desde muy lejos"
+	next "en alta mar.@"
 
 SECTION "BellossomPokedexEntry", ROMX
 BellossomPokedexEntry::
 	db "Flor@"
-	text "Al bailar juntas,"
-	next "los pétalos rozan"
-	next "creando sonidos"
-	page "relajantes.@"
+	text "Cuando bailan"
+	next "juntas, sus"
+	next "pétalos se rozan y"
+	page "producen un sonido"
+	next "bonito y"
+	next "relajante.@"
 
 SECTION "MarillPokedexEntry", ROMX
 MarillPokedexEntry::
 	db "Ratón Agua@"
-	text "Su pelo repele el"
-	next "agua. No se moja"
-	next "ni en el agua.@"
-	page "@"
+	text "Su pelaje repele"
+	next "el agua, así que"
+	next "puede seguir seco"
+	page "aunque esté"
+	next "jugando en ella.@"
 
 SECTION "AzumarillPokedexEntry", ROMX
 AzumarillPokedexEntry::
-	db "ConejoAgua@"
-	text "Las burbujas de su"
-	next "tripa le sirven"
-	next "para camuflarse en"
-	page "el agua.@"
+	db "Conejo Agua@"
+	text "El dibujo de"
+	next "burbujas de su"
+	next "barriga le ayuda a"
+	page "camuflarse cuando"
+	next "está en el agua.@"
 
 SECTION "SudowoodoPokedexEntry", ROMX
 SudowoodoPokedexEntry::
 	db "Imitación@"
-	text "Si la rama tiembla"
-	next "sin viento, es un"
+	text "Si una rama se"
+	next "agita sin que haya"
+	next "viento, no es un"
+	page "árbol, sino un"
 	next "Sudowoodo. Huye de"
-	page "la lluvia.@"
+	next "la lluvia.@"
 
 SECTION "PolitoedPokedexEntry", ROMX
 PolitoedPokedexEntry::
 	db "Rana@"
-	text "Al croar hinchando"
-	next "la garganta,"
-	next "reúne a Poliwag y"
-	page "Poliwhirl de"
-	next "la zona.@"
+	text "Cuando hincha la"
+	next "garganta para"
+	next "croar una melodía,"
+	page "acuden los Poliwag"
+	next "y Poliwhirl"
+	next "cercanos.@"
 
 SECTION "HoppipPokedexEntry", ROMX
 HoppipPokedexEntry::
 	db "Algodón@"
-	text "Una suave brisa se"
-	next "lo lleva. Vuela"
-	next "hasta el pueblo"
-	page "vecino.@"
+	text "Se lo lleva hasta"
+	next "la brisa más"
+	next "suave. A veces"
+	page "llega flotando al"
+	next "pueblo de al lado.@"
 
 SECTION "SkiploomPokedexEntry", ROMX
 SkiploomPokedexEntry::
 	db "Algodón@"
-	text "Al llover, cierra"
-	next "su flor y se tapa"
-	next "bajo un árbol para"
-	page "no mojarse.@"
+	text "En cuanto llueve,"
+	next "cierra su flor y"
+	next "se esconde bajo un"
+	page "árbol para no"
+	next "mojarse.@"
 
 SECTION "JumpluffPokedexEntry", ROMX
 JumpluffPokedexEntry::
 	db "Algodón@"
-	text "Controla sus copos"
-	next "aun con viento"
-	next "fuerte para ir a"
-	page "donde quiera.@"
+	text "Hasta con el"
+	next "viento más feroz"
+	next "controla su pelusa"
+	page "para ir al lugar"
+	next "del mundo que"
+	next "quiera.@"
 
 SECTION "AipomPokedexEntry", ROMX
 AipomPokedexEntry::
-	db "Larga Cola@"
+	db "Cola Larga@"
 	text "Se cuelga de las"
-	next "ramas con la cola."
-	next "Usa el impulso"
-	page "para saltar de un"
-	next "árbol a otro.@"
+	next "ramas con la cola"
+	next "y aprovecha el"
+	page "impulso para"
+	next "columpiarse de una"
+	next "a otra.@"
 
 SECTION "SunkernPokedexEntry", ROMX
 SunkernPokedexEntry::
 	db "Semilla@"
 	text "Es muy débil. Su"
 	next "única defensa es"
-	next "agitar las hojas"
-	page "ante su agresor.@"
+	next "agitar sus hojas a"
+	page "la desesperada"
+	next "ante quien lo"
+	next "ataca.@"
 
 SECTION "SunfloraPokedexEntry", ROMX
 SunfloraPokedexEntry::
 	db "Sol@"
-	text "Al acercarse el"
-	next "calor, las hojas"
-	next "de su cara ganan"
-	page "un color más vivo.@"
+	text "Conforme se acerca"
+	next "el calor, los"
+	next "pétalos de su cara"
+	page "se vuelven más"
+	next "vivos y alegres.@"
 
 SECTION "YanmaPokedexEntry", ROMX
 YanmaPokedexEntry::
-	db "ClaroAla@"
-	text "Ve en todas las"
+	db "Ala Clara@"
+	text "Ve en todas"
 	next "direcciones sin"
-	next "mover los ojos,"
-	page "hallando comida"
-	next "al instante.@"
+	next "mover sus grandes"
+	page "ojos. Así detecta"
+	next "al instante"
+	next "enemigos y comida.@"
 
 SECTION "WooperPlainPokedexEntry", ROMX
 WooperPlainPokedexEntry::
 	db "Pez Agua@"
-	text "Una mucosa cubre"
-	next "su cuerpo. Tocarlo"
-	next "a mano descubierta"
-	page "causa un gran"
-	next "dolor.@"
+	text "Una mucosa le"
+	next "cubre todo el"
+	next "cuerpo. Tocarlo"
+	page "sin guantes"
+	next "produce un dolor"
+	next "punzante.@"
 
 SECTION "QuagsirePokedexEntry", ROMX
 QuagsirePokedexEntry::
 	db "Pez Agua@"
-	text "Su cuerpo es muy"
-	next "viscoso. Se da"
-	next "golpes en la"
-	page "cabeza al nadar,"
-	next "pero no le"
-	next "importa.@"
+	text "Siempre está"
+	next "pringoso. Al nadar"
+	next "se da cabezazos"
+	page "contra el lecho"
+	next "del río, pero le"
+	next "da igual.@"
 
 SECTION "EspeonPokedexEntry", ROMX
 EspeonPokedexEntry::
 	db "Sol@"
 	text "La punta de su"
-	next "cola tiembla al"
-	next "predecir el mov."
-	page "del rival.@"
+	next "cola bífida"
+	next "tiembla cuando"
+	page "está prediciendo"
+	next "lo que va a hacer"
+	next "su rival.@"
 
 SECTION "UmbreonPokedexEntry", ROMX
 UmbreonPokedexEntry::
 	db "Luz Lunar@"
-	text "Con luna llena o"
-	next "al alterarse, los"
-	next "anillos de su"
-	page "cuerpo brillan.@"
+	text "En noches de luna"
+	next "llena, o cuando se"
+	next "emociona, los"
+	page "anillos de su"
+	next "cuerpo brillan en"
+	next "amarillo.@"
 
 SECTION "MurkrowPokedexEntry", ROMX
 MurkrowPokedexEntry::
 	db "Oscuridad@"
-	text "Esconde cosas"
-	next "brillantes. Roba"
-	next "los tesoros con"
-	page "Meowth.@"
+	text "Esconde en secreto"
+	next "todo lo brillante"
+	next "que encuentra."
+	page "Meowth y él se"
+	next "roban los tesoros.@"
 
 SECTION "SlowkingPlainPokedexEntry", ROMX
 SlowkingPlainPokedexEntry::
 	db "Regio@"
-	text "Al bostezar,"
-	next "Shellder inyecta"
-	next "veneno. Esto lo"
-	page "hace más listo.@"
+	text "Cada vez que"
+	next "bosteza, Shellder"
+	next "le inyecta más"
+	page "veneno, y eso lo"
+	next "hace más"
+	next "inteligente.@"
 
 SECTION "MisdreavusPokedexEntry", ROMX
 MisdreavusPokedexEntry::
 	db "Chirrido@"
-	text "Asusta a la gente"
-	next "para ver su miedo."
-	next "Grita fuerte para"
-	page "ello.@"
+	text "Le encanta ver a"
+	next "la gente asustada."
+	next "Le da sustos"
+	page "chillando o"
+	next "apareciendo de"
+	next "repente.@"
 
 SECTION "UnownPokedexEntry", ROMX
 UnownPokedexEntry::
 	db "Símbolo@"
-	text "Al haber varios"
-	next "Unown, se dice que"
-	next "poseen bastantes"
-	page "habilidades.@"
+	text "Como hay distintos"
+	next "tipos de Unown, se"
+	next "dice que deben de"
+	page "tener habilidades"
+	next "muy variadas.@"
 
 SECTION "WobbuffetPokedexEntry", ROMX
 WobbuffetPokedexEntry::
 	db "Paciente@"
-	text "Para ocultar su"
-	next "cola negra, vive"
-	next "en cuevas y solo"
-	page "sale de noche.@"
+	text "Para que nadie vea"
+	next "su cola negra,"
+	next "vive en una cueva"
+	page "oscura y solo sale"
+	next "por la noche.@"
 
 SECTION "GirafarigPokedexEntry", ROMX
 GirafarigPokedexEntry::
-	db "CuelloLargo@"
-	text "En peligro, su"
-	next "cola usa poderes"
-	next "extraños para"
-	page "ahuyentar al"
+	db "Gran Cuello@"
+	text "En caso de"
+	next "peligro, usa los"
+	next "misteriosos"
+	page "poderes de su cola"
+	next "para ahuyentar al"
 	next "enemigo.@"
 
 SECTION "PinecoPokedexEntry", ROMX
 PinecoPokedexEntry::
-	db "BichoCorte@"
+	db "Larva@"
 	text "Escupe un líquido"
-	next "para pegar corteza"
-	next "a su cuerpo, que"
-	page "se endurece con"
+	next "para pegarse"
+	next "trozos de corteza"
+	page "al cuerpo. Se"
+	next "endurece al tocar"
 	next "el aire.@"
 
 SECTION "ForretressPokedexEntry", ROMX
 ForretressPokedexEntry::
-	db "BichoCorte@"
-	text "Cuelga de troncos"
-	next "anchos. Lanza"
-	next "trozos de concha"
-	page "si entra en"
-	next "acción.@"
+	db "Larva@"
+	text "Suele colgar de"
+	next "los troncos"
+	next "gruesos. Si hay"
+	page "jaleo, dispara"
+	next "trozos de su"
+	next "coraza.@"
 
 SECTION "DunsparcePokedexEntry", ROMX
 DunsparcePokedexEntry::
 	db "Serp.Tierra@"
-	text "Se oculta en las"
-	next "cuevas sin luz y"
-	next "se queda casi sin"
-	page "moverse.@"
+	text "Se esconde en lo"
+	next "más profundo de"
+	next "las cuevas, donde"
+	page "no llega la luz, y"
+	next "ahí apenas se"
+	next "mueve.@"
 
 SECTION "GligarPokedexEntry", ROMX
 GligarPokedexEntry::
-	db "EscorpiVol@"
-	text "Anida en riscos."
-	next "Planea y regresa"
-	next "a su nido dando"
-	page "saltos por el"
-	next "suelo.@"
+	db "Escorpiala@"
+	text "Hace su nido en"
+	next "precipicios."
+	page "Cuando deja de"
+	next "planear, vuelve a"
+	next "casa a saltitos.@"
 
 SECTION "SteelixPokedexEntry", ROMX
 SteelixPokedexEntry::
-	db "Serp.Hierro@"
-	text "Las partículas de"
-	next "metal de su cuerpo"
-	next "reflejan bien la"
-	page "luz.@"
+	db "Serp.Férrea@"
+	text "Las muchas"
+	next "partículas de"
+	next "metal que cubren"
+	page "su cuerpo reflejan"
+	next "muy bien la luz.@"
 
 SECTION "SnubbullPokedexEntry", ROMX
 SnubbullPokedexEntry::
 	db "Hada@"
 	text "En realidad es un"
 	next "#mon cobarde."
-	next "Gruñe para ocultar"
-	page "su miedo al"
-	next "rival.@"
+	page "Gruñe con ganas"
+	next "para que el rival"
+	next "no note su miedo.@"
 
 SECTION "GranbullPokedexEntry", ROMX
 GranbullPokedexEntry::
 	db "Hada@"
-	text "Asusta a casi todo"
-	next "#mon enseñando"
-	next "sus colmillos."
-	page "@"
+	text "Ahuyenta a casi"
+	next "cualquier #mon"
+	next "con solo abrir la"
+	page "boca y enseñar sus"
+	next "enormes colmillos.@"
 
 SECTION "QwilfishPokedexEntry", ROMX
 QwilfishPokedexEntry::
 	db "Globo@"
-	text "Ante un rival más"
-	next "grande, traga agua"
-	next "para igualar su"
-	page "tamaño.@"
+	text "Si se enfrenta a"
+	next "un rival más"
+	next "grande, traga toda"
+	page "el agua que puede"
+	next "hasta igualar su"
+	next "tamaño.@"
 
 SECTION "ScizorPokedexEntry", ROMX
 ScizorPokedexEntry::
-	db "Tijeras@"
-	text "Sus pinzas de"
-	next "acero destrozan"
-	next "todo objeto duro"
-	page "que atrapen.@"
+	db "Tenaza@"
+	text "Sus pinzas, que"
+	next "contienen acero,"
+	next "hacen añicos"
+	page "cualquier objeto"
+	next "duro que agarren.@"
 
 SECTION "ShucklePokedexEntry", ROMX
 ShucklePokedexEntry::
 	db "Moho@"
-	text "Su baba perfora"
-	next "rocas de su nido."
-	next "Con Bayas crea una"
-	page "bebida.@"
+	text "El líquido de sus"
+	next "dedos perfora la"
+	next "roca para anidar."
+	page "Con él y unas"
+	next "Bayas se hace una"
+	next "bebida.@"
 
 SECTION "HeracrossPokedexEntry", ROMX
 HeracrossPokedexEntry::
-	db "Unicornio@"
-	text "Con su gran poder,"
-	next "lanza cosas que"
-	next "pesan 100 veces"
-	page "más que él.@"
+	db "Cuerno@"
+	text "Tiene una fuerza"
+	next "hercúlea: lanza"
+	next "con facilidad"
+	page "cosas que pesan"
+	next "cien veces más que"
+	next "él.@"
 
 SECTION "SneaselPokedexEntry", ROMX
 SneaselPokedexEntry::
-	db "GarraAfilad@"
-	text "Muy astuto, este"
-	next "#mon acecha en"
-	next "la noche para"
-	page "atacar a su"
+	db "Garra Filo@"
+	text "Este astuto"
+	next "#mon se esconde"
+	next "al amparo de la"
+	page "oscuridad y espera"
+	next "para atacar a su"
 	next "presa.@"
 
 SECTION "TeddiursaPokedexEntry", ROMX
 TeddiursaPokedexEntry::
 	db "Osito@"
-	text "Lame miel siempre."
-	next "Sus patas saben"
-	next "dulces de tanta"
-	page "miel absorbida.@"
+	text "Siempre está"
+	next "lamiendo miel. Ha"
+	next "absorbido tanta"
+	page "que las palmas le"
+	next "saben dulces.@"
 
 SECTION "UrsaringPokedexEntry", ROMX
 UrsaringPokedexEntry::
-	db "Aletargado@"
-	text "Aunque es grande,"
-	next "es experto en"
-	next "trepar. Come y"
-	page "duerme en los"
+	db "Hibernante@"
+	text "Pese a su gran"
+	next "tamaño, trepa muy"
+	next "bien. Come y"
+	page "duerme en las"
+	next "copas de los"
 	next "árboles.@"
 
 SECTION "SlugmaPokedexEntry", ROMX
 SlugmaPokedexEntry::
 	db "Lava@"
 	text "Se agrupan en"
-	next "zonas muy cálidas."
-	next "Si se enfría, su"
-	page "piel se endurece.@"
+	next "zonas más cálidas"
+	next "de lo normal. Si"
+	page "se enfrían, la"
+	next "piel se les"
+	next "endurece.@"
 
 SECTION "MagcargoPokedexEntry", ROMX
 MagcargoPokedexEntry::
 	db "Lava@"
-	text "Su cuerpo arde"
-	next "como lava. Brotan"
-	next "llamas de su"
-	page "caparazón.@"
+	text "Su cuerpo quema"
+	next "como la lava y"
+	next "siempre humea. A"
+	page "veces le salen"
+	next "llamas del"
+	next "caparazón.@"
 
 SECTION "SwinubPokedexEntry", ROMX
 SwinubPokedexEntry::
 	db "Cerdo@"
-	text "Usa su hocico para"
-	next "buscar comida."
-	next "Cava sin problemas"
-	page "en hielo.@"
+	text "Escarba con el"
+	next "hocico para buscar"
+	next "comida. Lo tiene"
+	page "tan duro que ni el"
+	next "suelo helado se le"
+	next "resiste.@"
 
 SECTION "PiloswinePokedexEntry", ROMX
 PiloswinePokedexEntry::
-	db "Jabalí@"
-	text "Sus pezuñas le"
-	next "evitan resbalar"
-	next "en superficies de"
-	page "hielo.@"
+	db "Puerco@"
+	text "Tiene las patas"
+	next "cortas, pero sus"
+	next "toscas pezuñas"
+	page "evitan que resbale"
+	next "incluso en el"
+	next "hielo.@"
 
 SECTION "CorsolaPlainPokedexEntry", ROMX
 CorsolaPlainPokedexEntry::
 	db "Coral@"
-	text "Absorbe nutrientes"
-	next "del agua limpia."
-	next "No vive en aguas"
-	page "sucias.@"
+	text "Las puntas de su"
+	next "cabeza absorben"
+	next "nutrientes del"
+	page "agua limpia. No"
+	next "sobrevive en agua"
+	next "sucia.@"
 
 SECTION "RemoraidPokedexEntry", ROMX
 RemoraidPokedexEntry::
-	db "Chorro@"
-	text "Escupe agua para"
-	next "huir nadando hacia"
-	next "atrás muy rápido."
-	page "@"
+	db "Reactor@"
+	text "Para huir de un"
+	next "atacante, echa un"
+	next "chorro de agua por"
+	page "la boca y sale"
+	next "disparado hacia"
+	next "atrás.@"
 
 SECTION "OctilleryPokedexEntry", ROMX
 OctilleryPokedexEntry::
-	db "Chorro@"
-	text "Se mete en hoyos."
-	next "Roba los nidos de"
-	next "otros para poder"
-	page "dormir en ellos.@"
+	db "Reactor@"
+	text "Por instinto, se"
+	next "mete en los"
+	next "agujeros. A menudo"
+	page "roba la madriguera"
+	next "a otros para"
+	next "dormir.@"
 
 SECTION "DelibirdPokedexEntry", ROMX
 DelibirdPokedexEntry::
 	db "Reparto@"
-	text "Lleva su comida a"
-	next "todas partes. Si"
-	next "atacan, la lanza"
-	page "al rival.@"
+	text "Lleva siempre su"
+	next "comida encima,"
+	next "vaya donde vaya."
+	page "Si lo atacan, se"
+	next "la tira a su"
+	next "rival.@"
 
 SECTION "MantinePokedexEntry", ROMX
 MantinePokedexEntry::
 	db "Milano@"
-	text "Nada libre y come"
-	next "lo que entra en su"
-	next "boca. Su piel es"
-	page "rugosa.@"
+	text "Nada a sus anchas"
+	next "y se come todo lo"
+	next "que le entra en la"
+	page "boca. Tiene la"
+	next "piel muy áspera.@"
 
 SECTION "SkarmoryPokedexEntry", ROMX
 SkarmoryPokedexEntry::
-	db "Ave Coraza@"
-	text "Sus plumas caídas"
-	next "son afiladas. Se"
+	db "Coraza Ave@"
+	text "Las plumas que se"
+	next "le caen cortan"
+	next "mucho. Dicen que"
+	page "antiguamente se"
 	next "usaban como"
-	page "espadas.@"
+	next "espadas.@"
 
 SECTION "HoundourPokedexEntry", ROMX
 HoundourPokedexEntry::
 	db "Siniestro@"
-	text "Aúlla al alba para"
-	next "avisar de que es"
-	next "su territorio."
-	page "@"
+	text "Al amanecer, su"
+	next "siniestro aullido"
+	next "resuena para"
+	page "anunciar que ese"
+	next "es su territorio.@"
 SECTION "HoundoomPokedexEntry", ROMX
 HoundoomPokedexEntry::
 	db "Siniestro@"
-	text "Sus llamas huelen"
-	next "fuerte por las"
-	next "toxinas de su"
-	page "cuerpo.@"
+	text "Las llamas de su"
+	next "boca huelen fatal"
+	next "porque provienen"
+	page "de las toxinas que"
+	next "quema en su"
+	next "interior.@"
 
 SECTION "KingdraPokedexEntry", ROMX
 KingdraPokedexEntry::
 	db "Dragón@"
 	text "Acumula energía"
-	next "durmiendo en lo"
-	next "profundo del mar."
-	page "@"
+	next "durmiendo en el"
+	next "fondo del mar,"
+	page "donde ningún otro"
+	next "ser vivo"
+	next "sobreviviría.@"
 
 SECTION "PhanpyPokedexEntry", ROMX
 PhanpyPokedexEntry::
-	db "LargoHocico@"
-	text "Va a la orilla por"
-	next "la mañana y usa su"
-	next "trompa para"
-	page "ducharse.@"
+	db "Narizotas@"
+	text "Por la mañana,"
+	next "cuando no hay"
+	next "nadie, va a la"
+	page "orilla y se da una"
+	next "buena ducha con la"
+	next "trompa.@"
 
 SECTION "DonphanPokedexEntry", ROMX
 DonphanPokedexEntry::
 	db "Coraza@"
-	text "Tiene una piel tan"
-	next "dura que ningún"
-	next "ataque común le"
-	page "causará el menor"
-	next "rasguño.@"
+	text "Tiene la piel tan"
+	next "dura que un ataque"
+	next "normal no le"
+	page "dejaría ni una"
+	next "marca.@"
 
 SECTION "Porygon2PokedexEntry", ROMX
 Porygon2PokedexEntry::
 	db "Virtual@"
-	text "Evolucionó con"
-	next "tecnología nueva."
-	next "Tiene reacciones"
-	page "no programadas.@"
+	text "#mon artificial"
+	next "que evolucionó con"
+	next "la última"
+	page "tecnología. Puede"
+	next "tener reacciones"
+	next "no programadas.@"
 
 SECTION "StantlerPokedexEntry", ROMX
 StantlerPokedexEntry::
-	db "GranCuerno@"
-	text "Las bolas de sus"
-	next "cuernos caídos se"
-	next "muelen para hacer"
-	page "un polvo para"
-	next "dormir.@"
+	db "Gran Cuerno@"
+	text "Las bolas de los"
+	next "cuernos que se le"
+	next "caen se pueden"
+	page "moler para hacer"
+	next "un polvo que da"
+	next "sueño.@"
 
 SECTION "SmearglePokedexEntry", ROMX
 SmearglePokedexEntry::
 	db "Pintor@"
-	text "El líquido de su"
-	next "cola tiene un"
-	next "color único en el"
-	page "Smeargle.@"
+	text "El color del"
+	next "misterioso líquido"
+	next "que segrega su"
+	page "cola es distinto"
+	next "en cada Smeargle.@"
 
 SECTION "TyroguePokedexEntry", ROMX
 TyroguePokedexEntry::
 	db "Peleón@"
-	text "Reta a cualquiera"
-	next "para mejorar en"
-	next "combate."
-	page "@"
+	text "Para mejorar su"
+	next "forma de luchar,"
+	next "desafía a"
+	page "cualquiera. Es de"
+	next "lo más"
+	next "competitivo.@"
 
 SECTION "HitmontopPokedexEntry", ROMX
 HitmontopPokedexEntry::
-	db "Pino@"
-	text "Tras hacer el pino"
-	next "para despistar,"
-	next "ataca con patadas"
-	page "increíbles.@"
+	db "Boca Abajo@"
+	text "Primero hace el"
+	next "pino para"
+	next "descolocar al"
+	page "rival y luego luce"
+	next "sus vistosas"
+	next "patadas.@"
 
 SECTION "SmoochumPokedexEntry", ROMX
 SmoochumPokedexEntry::
 	db "Beso@"
-	text "Sus labios son muy"
-	next "sensibles. Los usa"
-	next "para examinar"
-	page "objetos.@"
+	text "Lo que antes"
+	next "desarrolla son los"
+	next "labios. Con ellos"
+	page "intenta averiguar"
+	next "qué son las cosas.@"
 
 SECTION "ElekidPokedexEntry", ROMX
 ElekidPokedexEntry::
 	db "Eléctrico@"
-	text "Le gustan los"
-	next "truenos. Sus astas"
-	next "brillan al cargar"
-	page "energía.@"
+	text "Le encantan los"
+	next "truenos fuertes."
+	next "Al cargar energía,"
+	page "saltan chispas"
+	next "azules entre sus"
+	next "cuernos.@"
 
 SECTION "MagbyPokedexEntry", ROMX
 MagbyPokedexEntry::
-	db "Ascua@"
-	text "Escupe fuego de"
-	next "1100 grados. Con"
-	next "muchos, habrá una"
-	page "erupción.@"
+	db "Ascuas@"
+	text "Escupe llamas de"
+	next "unos 600 grados."
+	next "Dicen que, si"
+	page "aparecen muchos,"
+	next "va a estallar un"
+	next "volcán.@"
 
 SECTION "MiltankPokedexEntry", ROMX
 MiltankPokedexEntry::
-	db "Vaca Leche@"
-	text "Para ordeñarla hay"
-	next "que tener ritmo al"
-	next "tirar de sus"
-	page "ubres.@"
+	db "Lechera@"
+	text "Para ordeñar a una"
+	next "Miltank hay que"
+	next "tener maña y tirar"
+	page "de las ubres con"
+	next "mucho ritmo.@"
 
 SECTION "BlisseyPokedexEntry", ROMX
 BlisseyPokedexEntry::
 	db "Felicidad@"
-	text "Probar sus huevos"
-	next "hace sonreír a"
-	next "cualquiera de"
-	page "alegría.@"
+	text "Un solo bocado a"
+	next "los deliciosos"
+	next "huevos de Blissey"
+	page "hará sonreír de"
+	next "alegría a todos.@"
 
 SECTION "RaikouPokedexEntry", ROMX
 RaikouPokedexEntry::
 	db "Trueno@"
-	text "Guarda energía y"
-	next "corre soltando"
-	next "descargas por el"
-	page "campo.@"
+	text "Este rudo #mon"
+	next "acumula energía en"
+	next "su cuerpo y"
+	page "recorre la tierra"
+	next "soltando"
+	next "descargas.@"
 
 SECTION "EnteiPokedexEntry", ROMX
 EnteiPokedexEntry::
 	db "Volcán@"
-	text "Corre por el campo"
-	next "escupiendo llamas"
-	next "más calientes que"
-	page "el magma.@"
+	text "Este robusto"
+	next "#mon recorre el"
+	next "mundo escupiendo"
+	page "llamas que queman"
+	next "más que el magma.@"
 
 SECTION "SuicunePokedexEntry", ROMX
 SuicunePokedexEntry::
 	db "Aurora@"
-	text "Recorre el mundo"
-	next "buscando aguas"
-	next "puras."
-	page "@"
+	text "Este #mon"
+	next "divino recorre el"
+	next "mundo como el"
+	page "viento, siempre en"
+	next "busca de aguas"
+	next "puras.@"
 
 SECTION "LarvitarPokedexEntry", ROMX
 LarvitarPokedexEntry::
 	db "Piel Roca@"
-	text "Nace bajo tierra."
-	next "Come tierra hasta"
-	next "hacer crisálida."
-	page "@"
+	text "Nace en lo más"
+	next "hondo de la"
+	next "tierra. Se come"
+	page "una montaña entera"
+	next "antes de hacerse"
+	next "crisálida.@"
 
 SECTION "PupitarPokedexEntry", ROMX
 PupitarPokedexEntry::
 	db "Caparazón@"
-	text "Se mueve incluso"
+	text "No para quieto ni"
 	next "siendo crisálida."
-	next "Tiene patas bajo"
-	page "concha.@"
+	page "Bajo su sólido"
+	next "caparazón ya tiene"
+	next "brazos y piernas.@"
 
 SECTION "TyranitarPokedexEntry", ROMX
 TyranitarPokedexEntry::
 	db "Coraza@"
-	text "Con una sola mano"
-	next "hace temblar"
-	next "la tierra y rotar"
-	page "montañas.@"
+	text "Con una sola de"
+	next "sus poderosas"
+	next "manos hace temblar"
+	page "la tierra y"
+	next "derrumba montañas.@"
 
 SECTION "LugiaPokedexEntry", ROMX
 LugiaPokedexEntry::
 	db "Buceo@"
-	text "Calma tempestades"
-	next "fieras. Aparece"
-	next "cuando empiezan."
-	page "@"
+	text "Tiene el increíble"
+	next "don de calmar las"
+	next "tempestades. Dicen"
+	page "que aparece al"
+	next "empezar una"
+	next "tormenta.@"
 
 SECTION "HoOhPokedexEntry", ROMX
 HoOhPokedexEntry::
 	db "Arcoíris@"
-	text "Se muestra ante"
+	text "Se aparece a los"
 	next "entrenadores de"
-	next "corazón puro.@"
-	page "@"
+	next "corazón puro,"
+	page "desplegando sus"
+	next "alas de color"
+	next "arcoíris.@"
 
 SECTION "CelebiPokedexEntry", ROMX
 CelebiPokedexEntry::
 	db "Viajetiempo@"
-	text "Guardián de los"
-	next "bosques. Aparece"
-	next "en bellos montes."
-	page "@"
+	text "Se le venera como"
+	next "guardián del"
+	next "bosque. Aparece"
+	page "allí donde haya"
+	next "bellos bosques.@"
 
 SECTION "AzurillPokedexEntry", ROMX
 AzurillPokedexEntry::
-	db "Lunares@"
-	text "Su cola guarda"
-	next "nutrientes. Juega"
-	next "dando botes"
-	page "sobre ella.@"
+	db "A Topos@"
+	text "Su cola está llena"
+	next "de los nutrientes"
+	next "que necesita para"
+	page "crecer. Juega"
+	next "dando botes sobre"
+	next "ella.@"
 
 SECTION "WynautPokedexEntry", ROMX
 WynautPokedexEntry::
-	db "Brillante@"
-	text "Van en manada y se"
-	next "empujan para"
-	next "fortalecerse."
-	page "@"
+	db "Radiante@"
+	text "Suele moverse en"
+	next "grupo. Se empujan"
+	next "y apretujan unos"
+	page "contra otros para"
+	next "fortalecer el"
+	next "espíritu.@"
 
 SECTION "AmbipomPokedexEntry", ROMX
 AmbipomPokedexEntry::
-	db "Cola Doble@"
-	text "Sus dos colas son"
-	next "tan hábiles que"
-	next "no usa las manos."
-	page "@"
+	db "Cola Larga@"
+	text "Su cola se dividió"
+	next "en dos, y ambas"
+	next "son tan hábiles"
+	page "que casi nunca usa"
+	next "las manos.@"
 
 SECTION "MismagiusPokedexEntry", ROMX
 MismagiusPokedexEntry::
 	db "Mágico@"
-	text "Sus gritos parecen"
-	next "conjuros. Algunos"
-	next "causan dolor."
-	page "@"
+	text "Sus gritos suenan"
+	next "como conjuros que"
+	next "atormentan al"
+	page "rival. Aparece"
+	next "donde menos te lo"
+	next "esperas.@"
 
 SECTION "HonchkrowPokedexEntry", ROMX
 HonchkrowPokedexEntry::
 	db "Gran Jefe@"
-	text "Es cruel. No"
-	next "perdona fallos a"
-	next "sus Murkrow."
-	page "@"
+	text "Es despiadado por"
+	next "naturaleza. Dicen"
+	next "que jamás perdona"
+	page "los errores de sus"
+	next "secuaces Murkrow.@"
 
 SECTION "BonslyPokedexEntry", ROMX
 BonslyPokedexEntry::
 	db "Bonsái@"
-	text "Prefiere lo seco."
-	next "Expulsa agua para"
-	next "regularse."
-	page "@"
+	text "Prefiere los"
+	next "ambientes secos."
+	next "Cuando regula su"
+	page "humedad, suelta"
+	next "agua y parece que"
+	next "llora.@"
 
 SECTION "MimeJrPokedexEntry", ROMX
 MimeJrPokedexEntry::
 	db "Mimo@"
-	text "Imita a los demás"
-	next "para entender sus"
-	next "sentimientos."
-	page "@"
+	text "Imita los gestos y"
+	next "movimientos de"
+	next "quienes ve para"
+	page "entender cómo se"
+	next "sienten los demás.@"
 
 SECTION "HappinyPokedexEntry", ROMX
 HappinyPokedexEntry::
-	db "Cascarón@"
-	text "Lleva una piedra"
-	next "en su bolsa para"
-	next "imitar un huevo."
-	page "@"
+	db "Casita@"
+	text "Lleva en su bolsa"
+	next "una piedra redonda"
+	next "con forma de huevo"
+	page "y se la regala a"
+	next "sus amigos.@"
 
 SECTION "MunchlaxPokedexEntry", ROMX
 MunchlaxPokedexEntry::
-	db "Glotón@"
-	text "Engulle comida sin"
-	next "masticar y olvida"
-	next "la que esconde"
-	page "en su pelaje.@"
+	db "Comilón@"
+	text "Se desespera tanto"
+	next "por engullir que"
+	next "se olvida de la"
+	page "comida que esconde"
+	next "bajo el pelaje.@"
 
 SECTION "MantykePokedexEntry", ROMX
 MantykePokedexEntry::
 	db "Milano@"
-	text "La gente va a ver"
-	next "cómo nada con los"
-	next "Remoraid."
-	page "@"
+	text "Hay excursiones"
+	next "para verlo"
+	next "juguetear y volar"
+	page "a ras de las olas"
+	next "junto a los"
+	next "Remoraid.@"
 
 SECTION "WeavilePokedexEntry", ROMX
 WeavilePokedexEntry::
 	db "Garra Filo@"
-	text "Vive en la nieve."
-	next "Marca árboles con"
-	next "sus garras."
-	page "@"
+	text "Vive en zonas"
+	next "nevadas. Graba"
+	next "dibujos en los"
+	page "árboles con las"
+	next "garras para avisar"
+	next "a otros.@"
 
 SECTION "MagnezonePokedexEntry", ROMX
 MagnezonePokedexEntry::
-	db "Imán@"
-	text "Evolucionó por un"
-	next "campo magnético."
-	next "Crea magnetismo."
-	page "@"
+	db "Magnético@"
+	text "Evolucionó al"
+	next "exponerse a un"
+	next "campo magnético"
+	page "especial. Sus tres"
+	next "unidades generan"
+	next "magnetismo.@"
 
 SECTION "LickilickyPokedexEntry", ROMX
 LickilickyPokedexEntry::
-	db "Lamedor@"
+	db "Lametazo@"
 	text "Su larga lengua"
-	next "siempre gotea."
-	next "Su saliva duerme a"
-	page "quien la toca.@"
+	next "siempre está"
+	next "empapada de babas."
+	page "Su saliva tiene un"
+	next "disolvente que"
+	next "entumece.@"
 
 SECTION "RhyperiorPokedexEntry", ROMX
 RhyperiorPokedexEntry::
 	db "Taladro@"
 	text "Dispara Geodude"
-	next "por las manos. Su"
-	next "coraza soporta"
-	page "lava.@"
+	next "por los agujeros"
+	next "de sus palmas. Su"
+	page "coraza aguanta"
+	next "erupciones"
+	next "volcánicas.@"
 
 SECTION "TangrowthPokedexEntry", ROMX
 TangrowthPokedexEntry::
 	db "Enredadera@"
-	text "Atrapa presas con"
-	next "sus lianas. Le"
-	next "vuelven a crecer."
-	page "@"
+	text "Alarga sus brazos"
+	next "de lianas para"
+	next "atrapar presas. Si"
+	page "otro #mon se"
+	next "los come, no le"
+	next "preocupa.@"
 
 SECTION "ElectivirePokedexEntry", ROMX
 ElectivirePokedexEntry::
 	db "Rayo@"
-	text "Toca al rival con"
-	next "sus dos colas y"
-	next "le descarga 20.000"
-	page "voltios de golpe.@"
+	text "Apoya las puntas"
+	next "de sus dos colas"
+	next "en el rival y le"
+	page "suelta más de"
+	next "20.000 voltios.@"
 
 SECTION "MagmortarPokedexEntry", ROMX
 MagmortarPokedexEntry::
 	db "Explosión@"
-	text "Muchas fábricas"
-	next "usan sus llamas"
-	next "para fundir"
-	page "metales.@"
+	text "Aún quedan"
+	next "bastantes fábricas"
+	next "que usan las"
+	page "llamas de"
+	next "Magmortar para"
+	next "trabajar el metal.@"
 
 SECTION "TogekissPokedexEntry", ROMX
 TogekissPokedexEntry::
 	db "Festejo@"
-	text "Trae dicha a quien"
-	next "respeta a otros y"
-	next "evita peleas."
-	page "@"
+	text "Colma de"
+	next "bendiciones a"
+	next "quienes respetan a"
+	page "los demás y evitan"
+	next "las peleas"
+	next "inútiles.@"
 
 SECTION "YanmegaPokedexEntry", ROMX
 YanmegaPokedexEntry::
-	db "Ogro@"
-	text "Su mandíbula es"
-	next "fuerte. Muerde"
-	next "al rival volando"
-	page "rápido.@"
+	db "Libélula@"
+	text "Tiene una fuerza"
+	next "increíble en la"
+	next "mandíbula. Muerde"
+	page "a sus rivales al"
+	next "pasar a toda"
+	next "velocidad.@"
 
 SECTION "LeafeonPokedexEntry", ROMX
 LeafeonPokedexEntry::
 	db "Verdor@"
-	text "Usa fotosíntesis."
-	next "Por eso el aire a"
-	next "su lado es puro."
-	page "@"
+	text "Hace la"
+	next "fotosíntesis, como"
+	next "las plantas. Por"
+	page "eso siempre lo"
+	next "rodea un aire"
+	next "puro.@"
 
 SECTION "GlaceonPokedexEntry", ROMX
 GlaceonPokedexEntry::
 	db "Nieve@"
-	text "Crea cristales de"
-	next "hielo bajando la"
-	next "temperatura."
-	page "@"
+	text "Baja la"
+	next "temperatura del"
+	next "aire que lo rodea"
+	page "y así forma"
+	next "pequeños cristales"
+	next "de hielo.@"
 
 SECTION "GliscorPokedexEntry", ROMX
 GliscorPokedexEntry::
-	db "EscorpiColm@"
-	text "Vuela sin ruido."
-	next "Atrapa presas con"
-	next "su cola y las"
-	page "muerde.@"
+	db "Colmicorpio@"
+	text "Vuela sin hacer"
+	next "ruido. Se lleva a"
+	next "su presa con su"
+	page "larga cola… Los"
+	next "colmillos hacen el"
+	next "resto.@"
 
 SECTION "MamoswinePokedexEntry", ROMX
 MamoswinePokedexEntry::
-	db "DobleColmi@"
-	text "Sus colmillos son"
-	next "de hielo puro. Su"
-	next "población mermó"
-	page "tras la era"
-	next "glacial.@"
+	db "2 Colmillos@"
+	text "Sus imponentes"
+	next "colmillos son de"
+	next "hielo. Al acabar"
+	page "la era glacial,"
+	next "quedaron muchos"
+	next "menos.@"
 
 SECTION "PorygonZPokedexEntry", ROMX
 PorygonZPokedexEntry::
 	db "Virtual@"
-	text "Se modificó su"
+	text "Cambiaron su"
 	next "programa para que"
-	next "pudiese viajar a"
-	page "otras"
-	next "dimensiones.@"
+	next "trabajara en otras"
+	page "dimensiones. No"
+	next "salió como"
+	next "esperaban.@"
 
 SECTION "SylveonPokedexEntry", ROMX
 SylveonPokedexEntry::
 	db "Vínculo@"
-	text "Emite ondas de sus"
-	next "cintas para calmar"
-	next "a sus rivales."
-	page "@"
+	text "Enrolla sus cintas"
+	next "en el brazo de su"
+	next "querido entrenador"
+	page "y camina a su"
+	next "lado.@"
 
 SECTION "PerrserkerPokedexEntry", ROMX
 PerrserkerPokedexEntry::
 	db "Vikingo@"
-	text "Sus garras fueron"
-	next "endureciéndose"
-	next "hasta convertirse"
-	page "en afiladas"
-	next "dagas.@"
+	text "Tras muchas"
+	next "batallas le"
+	next "salieron unas"
+	page "garras temibles"
+	next "que, al abrirse,"
+	next "forman dagas.@"
 
 SECTION "CursolaPokedexEntry", ROMX
 CursolaPokedexEntry::
 	db "Coral@"
-	text "Cuidado con su"
-	next "cuerpo. Te vuelves"
-	next "de piedra si lo"
-	page "tocas.@"
+	text "Ojo con el"
+	next "ectoplasma que"
+	next "envuelve su alma:"
+	page "si lo tocas, te"
+	next "quedarás tieso"
+	next "como una piedra.@"
 
 SECTION "SirfetchDPokedexEntry", ROMX
 SirfetchDPokedexEntry::
 	db "Pato Salv.@"
-	text "Tras parar golpes"
-	next "con su escudo,"
-	next "ataca con su"
-	page "puerro.@"
+	text "Primero desvía los"
+	next "ataques con su"
+	next "duro escudo de"
+	page "hojas y luego"
+	next "contraataca con su"
+	next "puerro afilado.@"
 
 SECTION "MrRimePokedexEntry", ROMX
 MrRimePokedexEntry::
-	db "Comediante@"
-	text "Baila claqué con"
-	next "gran maestría al"
-	next "ritmo que marca"
-	page "con su bastón de"
-	next "hielo.@"
+	db "Cómico@"
+	text "Es un maestro del"
+	next "claqué. Mueve su"
+	next "bastón de hielo al"
+	page "compás de sus"
+	next "gráciles pasos.@"
 
 SECTION "WyrdeerPokedexEntry", ROMX
 WyrdeerPokedexEntry::
-	db "GranCuerno@"
-	text "El pelo de su"
-	next "barba guarda calor"
-	next "para ropa de"
-	page "invierno.@"
+	db "Gran Cuerno@"
+	text "El pelo que suelta"
+	next "su barba conserva"
+	next "bien el calor. Es"
+	page "muy útil para"
+	next "hacer ropa de"
+	next "invierno.@"
 
 SECTION "KleavorPokedexEntry", ROMX
 KleavorPokedexEntry::
 	db "Hacha@"
-	text "Tala árboles con"
-	next "sus hachas y se"
+	text "#mon violento"
+	next "que tala árboles"
+	next "enormes con sus"
+	page "toscas hachas. Se"
 	next "protege con dura"
-	page "piedra.@"
+	next "piedra.@"
 
 SECTION "UrsalunaPokedexEntry", ROMX
 UrsalunaPokedexEntry::
 	db "Turba@"
-	text "Tiene un cuerpo"
-	next "fuerte y maneja"
-	next "la turba a su"
-	page "antojo.@"
+	text "Tiene un físico"
+	next "muy fornido y ha"
+	next "adquirido el poder"
+	page "de manejar la"
+	next "turba a su"
+	next "voluntad.@"
 
 SECTION "SneaslerPokedexEntry", ROMX
 SneaslerPokedexEntry::
-	db "Garra Libre@"
-	text "Su veneno letal le"
-	next "permite escalar"
-	next "muros de roca."
-	page "@"
+	db "Escalada@"
+	text "Tiene un veneno"
+	next "letal y un físico"
+	next "imponente."
+	page "Prefiere estar"
+	next "solo, así que no"
+	next "forma manadas.@"
 
 SECTION "OverqwilPokedexEntry", ROMX
 OverqwilPokedexEntry::
-	db "Multipincho@"
-	text "Sus púas le dan"
-	next "el apodo Demonio"
-	next "del Mar. Se nutre"
-	page "de veneno.@"
+	db "Espinoso@"
+	text "Sus púas y su"
+	next "carácter salvaje"
+	next "le dieron el apodo"
+	page "de Demonio del"
+	next "Mar. Se nutre de"
+	next "veneno.@"
 
 SECTION "DudunsparcePokedexEntry", ROMX
 DudunsparcePokedexEntry::
-	db "Tierra@"
-	text "Cava túneles con"
-	next "su cola barrena."
-	next "Es muy pacífico."
-	page "@"
+	db "Serp.Tierra@"
+	text "Hace su nido"
+	next "perforando la roca"
+	next "más honda con su"
+	page "dura cola. Puede"
+	next "medir más de diez"
+	next "kilómetros.@"
 
 SECTION "FarigirafPokedexEntry", ROMX
 FarigirafPokedexEntry::
-	db "CuelloLargo@"
-	text "Las ondas de su"
-	next "cabeza y cola se"
-	next "unieron, elevando"
-	page "su poder psíquico"
-	next "al máximo.@"
+	db "Gran Cuello@"
+	text "Las ondas"
+	next "cerebrales de su"
+	next "cabeza y su cola"
+	page "van a la par. Su"
+	next "poder psíquico es"
+	next "diez veces mayor.@"
 
 SECTION "ClodsirePokedexEntry", ROMX
 ClodsirePokedexEntry::
-	db "PezPinchos@"
-	text "Al ser atacado,"
-	next "saca púas de su"
-	next "cuerpo, aunque es"
-	page "una maniobra"
+	db "Pez Púas@"
+	text "Si lo atacan, se"
+	next "venga sacando unas"
+	next "gruesas púas de su"
+	page "cuerpo. Es una"
+	next "maniobra"
 	next "arriesgada.@"
 
 SECTION "AnnihilapePokedexEntry", ROMX
 AnnihilapePokedexEntry::
-	db "MonoFuria@"
+	db "Mono Furia@"
 	text "Su ira superó el"
-	next "límite y ganó un"
-	next "poder sin ataduras"
-	page "físicas.@"
+	next "punto crítico y"
+	next "obtuvo un poder"
+	page "que ya no está"
+	next "atado a su cuerpo"
+	next "físico.@"
 
 SECTION "GyaradosRedPokedexEntry", ROMX
 GyaradosRedPokedexEntry::
-	db "Atroz@"
-	text "Por su rápida"
-	next "evolución, este"
-	next "Gyarados mantuvo"
-	page "sus escamas"
-	next "rojas.@"
+	db "Atrocidad@"
+	text "Lo obligaron a"
+	next "evolucionar tan"
+	next "rápido que este"
+	page "Gyarados conservó"
+	next "las escamas rojas"
+	next "de Magikarp.@"
 
 SECTION "MewtwoArmoredPokedexEntry", ROMX
 MewtwoArmoredPokedexEntry::
 	db "Genético@"
-	text "Con su armadura,"
-	next "sus defensas y"
-	next "ataques psíquicos"
-	page "son imbatibles.@"
+	text "Su armadura"
+	next "refuerza sus"
+	next "defensas y sus"
+	page "ataques psíquicos."
+	next "El poder de Mewtwo"
+	next "es imparable.@"
 
 SECTION "RattataAlolanPokedexEntry", ROMX
 RattataAlolanPokedexEntry::
 	db "Ratón@"
-	text "Solo busca comida"
-	next "fresca. Ayuda a"
-	next "elegir los mejores"
-	page "ingredientes.@"
+	text "No le interesa"
+	next "nada que no esté"
+	next "fresco. Si lo"
+	page "llevas a la"
+	next "compra, te ayudará"
+	next "a elegir.@"
 
 SECTION "RaticateAlolanPokedexEntry", ROMX
 RaticateAlolanPokedexEntry::
 	db "Ratón@"
-	text "Sus Rattata le"
-	next "traen la comida."
-	next "Solo come lo más"
-	page "rico.@"
+	text "Manda a sus"
+	next "secuaces Rattata a"
+	next "por comida, y él"
+	page "solo se come lo"
+	next "más nutritivo y"
+	next "delicioso.@"
 
 SECTION "RaichuAlolanPokedexEntry", ROMX
 RaichuAlolanPokedexEntry::
 	db "Ratón@"
-	text "Al frotar sus"
+	text "Al frotarle las"
 	next "mejillas sale un"
-	next "olor dulce, pero"
-	page "da calambre.@"
+	next "dulce aroma. Eso"
+	page "sí, ¡también te"
+	next "llevarás un"
+	next "calambrazo!@"
 
 SECTION "SandshrewAlolanPokedexEntry", ROMX
 SandshrewAlolanPokedexEntry::
 	db "Ratón@"
-	text "Vive en la nieve."
-	next "Su coraza dura no"
-	next "le deja hacerse"
-	page "bola.@"
+	text "Vive en montañas"
+	next "nevadas. Su coraza"
+	next "de acero es tan"
+	page "dura que no puede"
+	next "hacerse una bola.@"
 
 SECTION "SandslashAlolanPokedexEntry", ROMX
 SandslashAlolanPokedexEntry::
 	db "Ratón@"
-	text "Suben montes para"
-	next "ver brillar sus"
-	next "púas de hielo con"
-	page "el alba.@"
+	text "Muchos suben a"
+	next "montañas nevadas"
+	next "para ver brillar"
+	page "sus púas de hielo"
+	next "con la luz del"
+	next "alba.@"
 
 SECTION "VulpixAlolanPokedexEntry", ROMX
 VulpixAlolanPokedexEntry::
 	db "Zorro@"
-	text "Al microscopio,"
-	next "en su pelo se ven"
-	next "saltar trozos de"
-	page "hielo.@"
+	text "Si miras sus rizos"
+	next "con un"
+	next "microscopio, verás"
+	page "cómo brotan de"
+	next "ellos partículas"
+	next "de hielo.@"
 
 SECTION "NinetalesAlolanPokedexEntry", ROMX
 NinetalesAlolanPokedexEntry::
 	db "Zorro@"
-	text "Guía a la gente"
-	next "monte abajo solo"
-	next "para que se vayan"
-	page "rápido.@"
+	text "Si guía a la gente"
+	next "hasta el pie de su"
+	next "montaña, es solo"
+	page "para que se largue"
+	next "cuanto antes.@"
 
 SECTION "DiglettAlolanPokedexEntry", ROMX
 DiglettAlolanPokedexEntry::
 	db "Topo@"
-	text "Por los metales de"
-	next "su hábitat, le"
-	next "brotaron bigotes"
-	page "de acero.@"
+	text "Vive en terrenos"
+	next "muy ricos en"
+	next "metales, y por eso"
+	page "le salieron"
+	next "bigotes de acero"
+	next "en la cabeza.@"
 
 SECTION "DugtrioAlolanPokedexEntry", ROMX
 DugtrioAlolanPokedexEntry::
 	db "Topo@"
-	text "Sus bigotes pesan,"
-	next "así que no corre,"
-	next "pero rompe la"
-	page "roca.@"
+	text "Sus bigotes de"
+	next "metal pesan mucho"
+	next "y no es muy"
+	page "rápido, pero puede"
+	next "perforar la roca"
+	next "madre.@"
 
 SECTION "MeowthAlolanPokedexEntry", ROMX
 MeowthAlolanPokedexEntry::
 	db "Gato Araña@"
-	text "Orgulloso y listo,"
-	next "es difícil de"
-	next "tratar, pero muy"
-	page "popular.@"
+	text "Es muy listo y"
+	next "orgulloso, y tiene"
+	next "fama de difícil."
+	page "En parte, por eso"
+	next "es tan popular.@"
 
 SECTION "GrimerAlolanPokedexEntry", ROMX
 GrimerAlolanPokedexEntry::
 	db "Lodo@"
-	text "Sus cristales son"
-	next "toxinas duras que"
-	next "apestan mucho."
-	page "@"
+	text "Trajeron a unos"
+	next "Grimer para acabar"
+	next "con un problema de"
+	page "basuras, y tomaron"
+	next "esta forma.@"
 
 SECTION "MukAlolanPokedexEntry", ROMX
 MukAlolanPokedexEntry::
 	db "Lodo@"
-	text "Sus colores vivos"
-	next "se deben a las"
-	next "toxinas que come."
-	page "@"
+	text "Sus colores se"
+	next "vuelven más vivos"
+	next "cuanto más devora"
+	page "su plato favorito:"
+	next "la basura.@"
 
 SECTION "ExeggutorAlolanPokedexEntry", ROMX
 ExeggutorAlolanPokedexEntry::
 	db "Coco@"
-	text "El sol de Alola"
-	next "despertó su poder."
-	next "Tiene otra cabeza."
-	page "@"
+	text "Usa su largo"
+	next "cuello como un"
+	next "látigo para"
+	page "golpear al rival."
+	next "Pero él también"
+	next "acaba mareado.@"
 
 SECTION "MarowakAlolanPokedexEntry", ROMX
 MarowakAlolanPokedexEntry::
 	db "Apilahueso@"
-	text "Prende su hueso y"
-	next "danza de noche por"
-	next "sus caídos."
-	page "@"
+	text "Prende fuego a su"
+	next "hueso y baila toda"
+	next "la noche para"
+	page "llorar a sus"
+	next "compañeros caídos.@"
 
 SECTION "MeowthGalarianPokedexEntry", ROMX
 MeowthGalarianPokedexEntry::
 	db "Gato Araña@"
-	text "Tienen monedas en"
-	next "la cabeza. Las más"
-	next "duras dan más"
-	page "respeto.@"
+	text "Estos osados"
+	next "#mon llevan"
+	next "monedas en la"
+	page "frente. Cuanto más"
+	next "duras son, más los"
+	next "respetan.@"
 
 SECTION "PersianAlolanPokedexEntry", ROMX
 PersianAlolanPokedexEntry::
 	db "Gato Fino@"
-	text "Su cara redonda es"
-	next "símbolo de lujo."
-	next "Ataca con astucia."
-	page "@"
+	text "Su pelaje es el"
+	next "más elegante."
+	next "Verlo ondear en"
+	page "pleno combate es"
+	next "todo un"
+	next "espectáculo.@"
 
 SECTION "GeodudeAlolanPokedexEntry", ROMX
 GeodudeAlolanPokedexEntry::
 	db "Roca@"
-	text "Su cuerpo despide"
-	next "magnetismo y atrae"
-	next "arena de hierro."
-	page "@"
+	text "Su cuerpo es una"
+	next "piedra magnética."
+	next "La arena de hierro"
+	page "se pega a sus"
+	next "zonas más"
+	next "imantadas.@"
 
 SECTION "GravelerAlolanPokedexEntry", ROMX
 GravelerAlolanPokedexEntry::
 	db "Roca@"
-	text "Tiene electricidad"
-	next "por comer piedras."
-	next "Se enfada rápido."
-	page "@"
+	text "Las piedras que"
+	next "tanto le gusta"
+	next "comer lo cargan de"
+	page "electricidad."
+	next "Tiene muy mal"
+	next "genio.@"
 
 SECTION "GolemAlolanPokedexEntry", ROMX
 GolemAlolanPokedexEntry::
 	db "Megatón@"
-	text "Dispara rocas con"
-	next "corriente. Rozar"
-	next "una adormece."
-	page "@"
+	text "Dispara rocas"
+	next "cargadas de"
+	next "electricidad. Con"
+	page "solo rozarte, te"
+	next "entumecen y te"
+	next "desmayas.@"
 
 SECTION "PonytaGalarianPokedexEntry", ROMX
 PonytaGalarianPokedexEntry::
-	db "ÚnicoCuerno@"
-	text "Lee el corazón con"
-	next "la mirada. Si nota"
-	next "maldad, se marcha"
-	page "a esconderse.@"
+	db "Unicornio@"
+	text "Te mira a los ojos"
+	next "y lee lo que hay"
+	next "en tu corazón. Si"
+	page "encuentra maldad,"
+	next "corre a"
+	next "esconderse.@"
 
 SECTION "RapidashGalarianPokedexEntry", ROMX
 RapidashGalarianPokedexEntry::
 	db "Unicornio@"
-	text "Su cuerno lanza"
-	next "energía psíquica"
-	next "que perfora metal."
-	page "@"
+	text "El ataque psíquico"
+	next "que lanza por el"
+	next "cuerno atraviesa"
+	page "hasta una gruesa"
+	next "plancha de metal.@"
 
 SECTION "SlowpokeGalarianPokedexEntry", ROMX
 SlowpokeGalarianPokedexEntry::
 	db "Atontado@"
-	text "Suele estar ido,"
-	next "pero a veces su"
-	next "mirada se afila."
-	page "@"
+	text "Suele estar en las"
+	next "nubes, pero a"
+	next "veces se le afila"
+	page "la mirada. Quizá"
+	next "sea por lo que"
+	next "come.@"
 
 SECTION "SlowbroGalarianPokedexEntry", ROMX
 SlowbroGalarianPokedexEntry::
@@ -2788,167 +3053,203 @@ if DEF(FAITHFUL)
 else
 	db "Ocupa@"
 endc
-	text "La mordedura del"
-	next "Shellder lo volvió"
-	next "de tipo Veneno."
-	page "@"
+	text "El mordisco de un"
+	next "Shellder causó en"
+	next "Slowbro una"
+	page "reacción química"
+	next "que lo volvió de"
+	next "tipo Veneno.@"
 
 SECTION "FarfetchDGalarianPokedexEntry", ROMX
 FarfetchDGalarianPokedexEntry::
-	db "Pato Salvaje@"
-	text "Son guerreros que"
-	next "blanden puerros"
-	next "duros como armas."
-	page "@"
+	db "Pato Salv.@"
+	text "Estos singulares"
+	next "Farfetch'd son"
+	next "valientes"
+	page "guerreros que"
+	next "luchan con puerros"
+	next "gruesos y duros.@"
 
 SECTION "WeezingGalarianPokedexEntry", ROMX
 WeezingGalarianPokedexEntry::
 	db "Gas Veneno@"
-	text "Consume aire sucio"
-	next "y expulsa aire"
-	next "limpio."
-	page "@"
+	text "Se alimenta de las"
+	next "partículas que"
+	next "contaminan el"
+	page "aire. En vez de"
+	next "caca, expulsa aire"
+	next "limpio.@"
 
 SECTION "MrMimeGalarianPokedexEntry", ROMX
 MrMimeGalarianPokedexEntry::
-	db "Barrera@"
-	text "Saca frío de sus"
-	next "pies y baila sobre"
-	next "suelo helado."
-	page "@"
+	db "Bailarín@"
+	text "Le sale frío de la"
+	next "planta de los"
+	next "pies. Baila claqué"
+	page "todo el día sobre"
+	next "el suelo helado.@"
 
 SECTION "ArticunoGalarianPokedexEntry", ROMX
 ArticunoGalarianPokedexEntry::
 	db "Cruel@"
-	text "Dispara rayos que"
-	next "inmovilizan al"
-	next "rival con hielo."
-	page "@"
+	text "Lo llaman Articuno"
+	next "porque sus rayos"
+	next "dejan al rival tan"
+	page "quieto como si lo"
+	next "hubieran"
+	next "congelado.@"
 
 SECTION "ZapdosGalarianPokedexEntry", ROMX
 ZapdosGalarianPokedexEntry::
-	db "Patas Fuertes@"
-	text "Corre veloz dando"
-	next "patadas capaces"
-	next "de partir rocas."
-	page "@"
+	db "Pata Fuerte@"
+	text "Cuando sus plumas"
+	next "se rozan, se oye"
+	next "un crepitar"
+	page "parecido al de la"
+	next "electricidad.@"
 
 SECTION "MoltresGalarianPokedexEntry", ROMX
 MoltresGalarianPokedexEntry::
 	db "Malvado@"
-	text "Su aura siniestra"
-	next "arde como fuego y"
-	next "agota al rival."
-	page "@"
+	text "Lo llaman Moltres"
+	next "por el aura"
+	next "siniestra que lo"
+	page "rodea, que arde"
+	next "como si fuera"
+	next "fuego.@"
 
 SECTION "SlowkingGalarianPokedexEntry", ROMX
 SlowkingGalarianPokedexEntry::
 	db "Chamán@"
-	text "El Shellder de su"
-	next "cabeza tomó el"
-	next "control total."
-	page "@"
+	text "Las toxinas y la"
+	next "impresión de"
+	next "evolucionar han"
+	page "hecho que Shellder"
+	next "controle a"
+	next "Slowking.@"
 
 SECTION "CorsolaGalarianPokedexEntry", ROMX
 CorsolaGalarianPokedexEntry::
 	db "Coral@"
-	text "El clima lo mató."
-	next "Roba la energía"
-	next "vital de otros."
-	page "@"
+	text "Un cambio"
+	next "climático"
+	next "repentino acabó"
+	page "con él. Absorbe la"
+	next "vida de otros con"
+	next "sus ramas.@"
 
 SECTION "GrowlitheHisuianPokedexEntry", ROMX
 GrowlitheHisuianPokedexEntry::
 	db "Explorador@"
-	text "Su pelaje denso y"
-	next "su cuerno pétreo"
-	next "lo protegen."
-	page "@"
+	text "Vigilan su"
+	next "territorio por"
+	next "parejas. Su pelaje"
+	page "contiene roca"
+	next "ígnea debido a los"
+	next "volcanes.@"
 
 SECTION "ArcanineHisuianPokedexEntry", ROMX
 ArcanineHisuianPokedexEntry::
-	db "Legendario@"
-	text "Es muy veloz al"
-	next "esquivar y marea a"
-	next "su rival."
-	page "@"
+	db "Leyenda@"
+	text "Pese a su"
+	next "corpulencia, hace"
+	next "mil fintas y marea"
+	page "al rival, que lo"
+	next "persigue mientras"
+	next "él danza.@"
 
 SECTION "VoltorbHisuianPokedexEntry", ROMX
 VoltorbHisuianPokedexEntry::
 	db "Esfera@"
-	text "Parece de madera."
-	next "Si se altera,"
-	next "suelta chispas."
-	page "@"
+	text "Cuando se"
+	next "emociona, descarga"
+	next "la electricidad de"
+	page "su barriga y luego"
+	next "se echa a reír.@"
 
 SECTION "ElectrodeHisuianPokedexEntry", ROMX
 ElectrodeHisuianPokedexEntry::
 	db "Esfera@"
-	text "Acumula tanta"
-	next "electricidad que"
-	next "estalla fácil."
-	page "@"
+	text "El tejido que lo"
+	next "recubre es,"
+	next "curiosamente, casi"
+	page "igual al de un"
+	next "Bonguri.@"
 
 SECTION "TyphlosionHisuianPokedexEntry", ROMX
 TyphlosionHisuianPokedexEntry::
-	db "Volcán@"
-	text "Guía almas con sus"
-	next "llamas fantasmales"
-	next "al más allá."
-	page "@"
+	db "Fuego Fatuo@"
+	text "Dicen que purifica"
+	next "con sus llamas a"
+	next "las almas perdidas"
+	page "y las guía hasta"
+	next "el más allá.@"
 
 SECTION "QwilfishHisuianPokedexEntry", ROMX
 QwilfishHisuianPokedexEntry::
 	db "Globo@"
-	text "Los pescadores lo"
-	next "odian porque"
-	next "pulveriza veneno."
-	page "@"
+	text "Los pescadores no"
+	next "lo soportan: echa"
+	next "veneno por las"
+	page "púas y lo pone"
+	next "todo perdido.@"
 
 SECTION "SneaselHisuianPokedexEntry", ROMX
 SneaselHisuianPokedexEntry::
 	db "Garra Filo@"
-	text "Sus garras curvas"
-	next "destilan un veneno"
-	next "que paraliza."
-	page "@"
+	text "Sus robustas"
+	next "garras son ideales"
+	next "para escalar."
+	page "Gotean un veneno"
+	next "que penetra en su"
+	next "presa.@"
 
 SECTION "WooperPaldeanPokedexEntry", ROMX
 WooperPaldeanPokedexEntry::
 	db "Pez Veneno@"
-	text "Vive en el barro."
-	next "Cubre su piel con"
-	next "un film venenoso."
-	page "@"
+	text "Van en fila, en"
+	next "grupos de tres o"
+	next "cuatro, y se"
+	page "ayudan a cruzar"
+	next "los peligrosos"
+	next "humedales.@"
 
 SECTION "TaurosPaldeanPokedexEntry", ROMX
 TaurosPaldeanPokedexEntry::
-	db "Toro Salv.@"
-	text "El tipo combate"
-	next "ataca puntos"
-	next "débiles con sus"
-	page "cuernos.@"
+	db "Toro Bravo@"
+	text "La “Variedad"
+	next "Combatiente” lucha"
+	next "de cerca. Golpea"
+	page "los puntos débiles"
+	next "con sus cortos"
+	next "cuernos.@"
 
 SECTION "TaurosPaldeanFirePokedexEntry", ROMX
 TaurosPaldeanFirePokedexEntry::
-	db "Toro Salv.@"
-	text "Sus cuernos arden"
-	next "a 1000 grados y"
-	next "producen grandes"
-	page "quemaduras.@"
+	db "Toro Bravo@"
+	text "Los cuernos de la"
+	next "“Variedad"
+	next "Ardiente” superan"
+	page "los 1000 grados."
+	next "Su cornada hiere y"
+	next "quema.@"
 
 SECTION "TaurosPaldeanWaterPokedexEntry", ROMX
 TaurosPaldeanWaterPokedexEntry::
 	db "Toro Bravo@"
-	text "Escupe agua por"
-	next "sus cuernos para"
-	next "nadar y flotar."
-	page "@"
+	text "La “Variedad"
+	next "Acuática” nada"
+	next "echando agua por"
+	page "los cuernos. Flota"
+	next "bien porque tiene"
+	next "mucha grasa.@"
 
 SECTION "UrsalunaBloodmoonPokedexEntry", ROMX
 UrsalunaBloodmoonPokedexEntry::
 	db "Turba@"
 	text "Ve en la oscuridad"
-	next "y se protege con"
-	next "barro duro como"
-	page "el hierro.@"
+	next "con el ojo"
+	next "izquierdo y se"
+	page "protege con un"
+	next "barro duro como el"
+	next "hierro.@"
