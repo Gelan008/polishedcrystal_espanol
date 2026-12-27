@@ -1,4 +1,4 @@
-# 🌟 Pokémon Polished Crystal — Traducción al Español (v3.2.x)
+# 🌟 Pokémon Polished Crystal — Traducción al Español (v3.3.0)
 
 Traducción al español completa de **Pokémon Polished Crystal**
 ---
@@ -17,9 +17,9 @@ He tenido planes vagos de hacer un juego de Pokémon durante años. Estoy muy im
 
 ## Descargar y Jugar
 
-La **versión oficial original** (en inglés) es la **v3.3.0**: **[descárgala aquí](https://github.com/Rangi42/polishedcrystal/releases/latest)**.
+**[Descarga aquí la traducción al español de la v3.3.0](https://github.com/Gelan008/polishedcrystal_espanol/releases/tag/v3.3.0-es)**. Está basada en la versión oficial 3.3.0 de Polished Crystal.
 
-**La traducción al español se está actualizando a la v3.3.0.** Mientras tanto, puedes descargar la última versión publicada de la traducción en la pestaña "releases": [v3.2.x](https://github.com/Gelan008/polishedcrystal_espanol/releases/tag/v3.2.x-es-v1.0).
+Si prefieres jugar en inglés, la versión original está en el [repositorio de Rangi42](https://github.com/Rangi42/polishedcrystal/releases/latest).
 
 **¿Vienes de una versión anterior?** Hay que convertir las partidas guardadas, incluso las de la [v3.2.3](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.2.3). Guarda junto a las escaleras de la segunda planta de un Centro Pokémon en tu juego antiguo, haz una copia de seguridad y usa el [Polished Crystal Save Patcher](https://fellowship-of-the-roms.github.io/polished-save-patcher/) sobre una copia. Esta herramienta está hecha para la versión original; no se ha comprobado con la versión en español.
 
