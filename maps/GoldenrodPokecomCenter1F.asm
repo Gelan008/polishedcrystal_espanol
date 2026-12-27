@@ -126,7 +126,7 @@ GoldenrodPokecenter1FPokefanF:
 	done
 
 GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
-	text "¡Uy, tu mochila"
+	text "¡Uy, tu Mochila"
 	line "pesa mucho!"
 
 	para "¡Ah! ¿No tendrás"

@@ -161,8 +161,8 @@ SproutTowerRivalOnlyCareAboutStrongText:
 	text "…"
 	line "…¡Bah!"
 
-	para "Que Anciano"
-	line "tan débil."
+	para "¡Qué anciano"
+	line "tan débil!"
 
 	para "Es lógico."
 
@@ -191,8 +191,9 @@ SageLiSeenText:
 	line "llegaras hasta"
 	cont "aquí!"
 
-	para "Torre Bellsprout"
-	line "es un templo de"
+	para "La Torre"
+	line "Bellsprout es un"
+	cont "templo de"
 	cont "entrenamiento."
 
 	para "Humanos y #mon"

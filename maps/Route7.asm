@@ -37,7 +37,7 @@ GenericTrainerBreederCarlene:
 	done
 
 .SeenText:
-	text "¡Crié a mi equipo"
+	text "¡Crie a mi equipo"
 	line "para cualquier"
 	cont "situación!"
 	done

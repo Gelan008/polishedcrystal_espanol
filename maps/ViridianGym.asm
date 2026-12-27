@@ -131,8 +131,8 @@ GenericTrainerCooltrainerfSalma:
 
 	text "¡Hay muchos"
 	line "Gimnasios por el"
-	cont "mundo, este es"
-	cont "mi favorito!"
+	cont "mundo, pero este"
+	cont "es mi favorito!"
 	done
 
 GenericTrainerCooltrainerfBonita:

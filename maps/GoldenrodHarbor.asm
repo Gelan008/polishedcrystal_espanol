@@ -373,12 +373,13 @@ GoldenrodHarborDollVendorText:
 
 GoldenrodHarborMagikarpDollText:
 	text "<PLAYER> compró"
-	line "Muñeco Magikarp."
+	line "el Muñeco"
+	cont "Magikarp."
 	done
 
 GoldenrodHarborMagikarpDollSentText:
-	text "Muñeco Magikarp"
-	line "fue enviado a casa"
+	text "El Muñeco Magikarp"
+	line "se envió a casa."
 	done
 
 GoldenrodHarborMarillDollText:
@@ -387,18 +388,20 @@ GoldenrodHarborMarillDollText:
 	done
 
 GoldenrodHarborMarillDollSentText:
-	text "Muñeco Marill"
-	line "fue enviado a casa"
+	text "El Muñeco Marill"
+	line "se envió a casa."
 	done
 
 GoldenrodHarborOctilleryDollText:
 	text "<PLAYER> compró"
-	line "Muñeco Octillery"
+	line "el Muñeco"
+	cont "Octillery."
 	done
 
 GoldenrodHarborOctilleryDollSentText:
-	text "Muñeco Octillery"
-	line "fue enviado a casa"
+	text "El Muñeco"
+	line "Octillery se envió"
+	cont "a casa."
 	done
 
 GoldenrodHarborNoMoneyText:
@@ -425,7 +428,7 @@ GoldenrodHarborMagnaPlantText:
 
 GoldenrodHarborMagnaPlantSentText:
 	text "La Planta Magna"
-	line "fue enviada a casa"
+	line "se envió a casa."
 	done
 
 GoldenrodHarborTropicPlantText:
@@ -435,7 +438,7 @@ GoldenrodHarborTropicPlantText:
 
 GoldenrodHarborTropicPlantSentText:
 	text "La Planta Trópico"
-	line "fue enviada a casa"
+	line "se envió a casa."
 	done
 
 GoldenrodHarborJumboPlantText:
@@ -445,11 +448,11 @@ GoldenrodHarborJumboPlantText:
 
 GoldenrodHarborJumboPlantSentText:
 	text "La Planta Gigante"
-	line "fue enviada a casa"
+	line "se envió a casa."
 	done
 
 GoldenrodHarborLass2Text:
-	text "Toda esta agua,"
+	text "Toda esta agua"
 	line "es totalmente…"
 
 	para "glu-glu,"

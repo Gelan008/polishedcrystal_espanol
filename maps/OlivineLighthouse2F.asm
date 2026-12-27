@@ -198,5 +198,5 @@ SailorHueyGiveProteinText:
 
 	para "En fin, toma esta"
 	line "medicina de la"
-	cont "otra vez"
+	cont "otra vez."
 	done

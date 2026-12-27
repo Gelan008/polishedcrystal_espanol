@@ -938,7 +938,7 @@ SECTION "_RocketRadioText9", ROMX
 _RocketRadioText9::
 	line ""
 	text_pause
-	text "¿Dónde está jefe?"
+	text "¿Y nuestro jefe?"
 	done
 
 SECTION "_RocketRadioText10", ROMX
@@ -1113,7 +1113,7 @@ _SavingRecordText::
 
 SECTION "_NoCoinsText", ROMX
 _NoCoinsText::
-	text "No tienes Fichas."
+	text "No tienes fichas."
 	prompt
 
 SECTION "_NoCoinCaseText", ROMX
@@ -1147,8 +1147,8 @@ _NPCTradeFanfareText::
 
 SECTION "_NPCTradeIntroText1", ROMX
 _NPCTradeIntroText1::
-	text "Colecciono #mon"
-	line "¿Tienes a"
+	text "Colecciono"
+	line "#mon. ¿Tienes a"
 	cont ""
 	text_ram wStringBuffer1
 	text "?"
@@ -2297,7 +2297,7 @@ _SweetHoneyNothingText::
 
 SECTION "_SquirtbottleNothingText", ROMX
 _SquirtbottleNothingText::
-	text "<PLAYER> echó agua"
+	text "<PLAYER> echó agua."
 
 	para "Pero no pasó"
 	line "nada…"
@@ -2805,7 +2805,7 @@ _PokecenterPlayersPCText::
 SECTION "_PokecenterOaksPCText", ROMX
 _PokecenterOaksPCText::
 	text "Se ha accedido al"
-	line "PC del Prof.Oak."
+	line "PC del Prof. Oak."
 
 	para "Sistema de Eval."
 	line "de la #dex."
@@ -2838,7 +2838,7 @@ _OakPCText3::
 	text " atrapados"
 
 	para "Evaluación del"
-	line "Prof.Oak:"
+	line "Prof. Oak:"
 	done
 
 SECTION "_OakRating01", ROMX
@@ -3004,7 +3004,7 @@ _OakRating19::
 SECTION "_OakPCText4", ROMX
 _OakPCText4::
 	text "La conexión al PC"
-	line "del Prof.Oak"
+	line "del Prof. Oak"
 	cont "se cerró."
 	done
 
@@ -3805,7 +3805,7 @@ _ClearAllSaveDataText::
 
 SECTION "ResetInitialOptionsText", ROMX
 ResetInitialOptionsText::
-	text "¿Reestablecer las"
+	text "¿Restablecer las"
 	line "opc. de inicio?"
 	done
 

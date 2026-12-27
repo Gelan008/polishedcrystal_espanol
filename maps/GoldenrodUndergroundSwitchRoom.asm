@@ -388,8 +388,8 @@ GruntM11BeatenText:
 GruntM25SeenText:
 	text "¡Jajaja!"
 
-	para "¿Liado con las"
-	line "puertas, verdad?"
+	para "Te lías con las"
+	line "puertas, ¿verdad?"
 
 	para "¡Te daré la pista"
 	line "si me ganas!"

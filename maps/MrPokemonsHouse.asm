@@ -378,7 +378,8 @@ MrPokemonText_SentToPC:
 MrPokemonText_PartyAndBoxFull:
 	text "¡No tienes sitio"
 	line "para esto, ni"
-	cont "siquiera en Caja!"
+	cont "siquiera en la"
+	cont "Caja!"
 	done
 
 MrPokemonText_Disappointed:

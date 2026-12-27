@@ -2957,7 +2957,7 @@ BillsPC_Release:
 
 .ReleasedEgg:
 	text "El Huevo se envió"
-	line "al Prof.Elm."
+	line "al Prof. Elm."
 	prompt
 
 .ReallyReleaseMon:
@@ -3445,7 +3445,8 @@ BillsPC_SwapStorage:
 	prompt
 
 .BoxIsFull:
-	text "La caja está llena"
+	text "Esta caja está"
+	line "llena."
 	prompt
 
 .IsHoldingMail:

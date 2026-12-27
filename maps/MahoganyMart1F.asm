@@ -197,8 +197,8 @@ MahoganyMart1FBlackBeltText_LanceEntered:
 	text "Urrgh…"
 
 	para "Los #mon dragón"
-	line "ese tipo son muy"
-	cont "duros…"
+	line "de ese tipo son"
+	cont "muy duros…"
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:

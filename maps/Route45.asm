@@ -542,8 +542,9 @@ CamperQuentinSeenText:
 	done
 
 CamperQuentinBeatenText:
-	text "¡En Torre Batalla"
-	line "yo era fuerte…!"
+	text "¡En la Torre"
+	line "Batalla yo era"
+	cont "fuerte…!"
 	done
 
 Route45SignText:

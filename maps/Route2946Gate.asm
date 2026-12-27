@@ -19,7 +19,7 @@ Route2946Gate_MapScriptHeader:
 
 Route29Route46GateOfficerText:
 	text "No puedes subir"
-	line "por los desniveles"
+	line "los desniveles."
 
 	para "Pero puedes saltar"
 	line "por ellos para"

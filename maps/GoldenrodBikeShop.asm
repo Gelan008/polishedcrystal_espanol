@@ -44,7 +44,7 @@ GoldenrodBikeShopClerkFirstRateBikesText:
 	text "¡Mis Bicis son de"
 	line "primera clase!"
 
-	para "¡Úsala en"
+	para "¡Úsalas en"
 	line "todas partes!"
 	done
 
@@ -72,9 +72,9 @@ GoldenrodBikeShopClerkAgreedText:
 	done
 
 GoldenrodBikeShopClerkRefusedText:
-	text "…Ay… Dónde quedó"
+	text "…Ay… ¿Dónde quedó"
 	line "la amabilidad de"
-	cont "la gente…"
+	cont "la gente?"
 	done
 
 GoldenrodBikeShopBicycleText:

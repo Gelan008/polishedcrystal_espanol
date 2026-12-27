@@ -221,7 +221,7 @@ VermilionPortAskBoardingText:
 
 VermilionPortAskTicketText:
 	text "¿Me permites ver"
-	line "tu S.S.Ticket?"
+	line "tu S.S. Ticket?"
 	done
 
 VermilionPortComeAgainText:
@@ -231,7 +231,7 @@ VermilionPortComeAgainText:
 
 VermilionPortSSTicketText:
 	text "¡<PLAYER> enseñó"
-	line "el S.S.Ticket!"
+	line "el S.S. Ticket!"
 
 	para "Es correcto."
 	line "¡Muchas gracias!"
@@ -239,7 +239,7 @@ VermilionPortSSTicketText:
 
 VermilionPortNoTicketText:
 	text "<PLAYER> buscó el"
-	line "S.S.Ticket…"
+	line "S.S. Ticket…"
 
 	para "…¡Pero no lo"
 	line "encuentra!"
@@ -247,7 +247,7 @@ VermilionPortNoTicketText:
 	para "¡Lo siento!"
 	line "Solo se permite"
 	cont "subir con un"
-	cont "S.S.Ticket."
+	cont "S.S. Ticket."
 	done
 
 VermilionPortSailMondayText:

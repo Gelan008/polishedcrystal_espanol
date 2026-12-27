@@ -167,11 +167,11 @@ Text_SafariZoneNorthTutorQuestion:
 
 SafariZoneNorthAreaSignText:
 	text "Zona Safari"
-	line "Área Norte"
+	line "Zona Norte"
 	done
 
 SafariZoneNorthRestHouseSignText:
-	text "Casa de Descanso"
+	text "Casa de Reposo"
 	done
 
 SafariZoneNorthTrainerTips1SignText:

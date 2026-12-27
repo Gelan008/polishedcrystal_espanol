@@ -38,7 +38,7 @@ BillsPC_ThemeNames:
 .Standard: db "Estándar@"
 .Pro:      db "Pro@"
 .Mobile:   db "Móvil@"
-.Classic:  db "Clasico@"
+.Classic:  db "Clásico@"
 .Bliss:    db "Bliss@"
 .Contrast: db "Contraste@"
 .Nature:   db "Naturaleza@"

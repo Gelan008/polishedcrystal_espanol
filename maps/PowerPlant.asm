@@ -327,5 +327,6 @@ PowerPlantForestText:
 
 	para "¿Tendrán que ver"
 	line "las turbinas de la"
-	cont "Central Eléctrica?"
+	cont "Central de"
+	cont "Energía?"
 	done

@@ -30,6 +30,6 @@ Route12Gate2FBinoculars2:
 	text "¡Has mirado por"
 	line "los prismáticos!"
 
-	para "¡Es la Torre de"
+	para "¡Es la Torre"
 	line "Radio!"
 	done

@@ -553,8 +553,8 @@ RadioTower2FBuenaOfferNumberAgainText:
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
-	text "<PLAYER> registró"
-	line "el número de Buena"
+	text "<PLAYER> guardó el"
+	line "número de Buena."
 	done
 
 RadioTower2FBuenaCallMeText:

@@ -33,7 +33,8 @@ GenericTrainerHikerJim:
 	generictrainer HIKER, JIM, EVENT_BEAT_HIKER_JIM, HikerJimSeenText, HikerJimBeatenText
 
 	text "¡El polen me hace"
-	line "estornudar!¡Achís!"
+	line "estornudar!"
+	cont "¡Achís!"
 	done
 
 GenericTrainerPokefanmRobert:

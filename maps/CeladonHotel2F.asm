@@ -22,7 +22,7 @@ CeladonHotel2F_MapScriptHeader:
 CeladonHotel2FTeacherText:
 	text "¡Hago una visita"
 	line "sorpresa para ver"
-	cont "a mi hijo a la"
+	cont "a mi hijo en la"
 	cont "universidad!"
 
 	para "Espero que no se"

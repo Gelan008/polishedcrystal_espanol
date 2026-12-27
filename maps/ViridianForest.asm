@@ -137,8 +137,8 @@ BugManiacEllisBeatenText:
 BugManiacAbnerSeenText:
 	text "Muchos prefieren"
 	line "#mon bicho"
-	cont "duros antes que"
-	cont "blandos y viscosos"
+	cont "duros, no blandos"
+	cont "ni viscosos."
 	done
 
 BugManiacAbnerBeatenText:

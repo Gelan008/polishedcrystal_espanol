@@ -218,7 +218,7 @@ BellchimeTrailValerieScript:
 	done
 
 .RewardText:
-	text "Valeria: Sí... fue"
+	text "Valeria: Sí… fue"
 	line "un buen combate."
 
 	para "Te recompensaré"

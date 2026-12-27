@@ -65,7 +65,7 @@ ItemNames::
 	li "Zinc"
 	li "Caramel Raro"
 	li "Más PP"
-	li "Max. PP"
+	li "Max PP"
 
 	li "Agua Fresca"
 	li "Refresco"
@@ -127,7 +127,7 @@ endc
 
 	li "Repelente"
 	li "Super Repel"
-	li "Max. Repel"
+	li "Max Repel"
 
 	li "Cuerda Huida"
 	li "Poké Muñeco"
@@ -188,7 +188,7 @@ endc
 	li "Gafas de Sol"
 	li "PlumaFeérica"
 
-	li "Gen loco"
+	li "Gen Loco"
 	li "Polvo Brillo"
 	li "Garra Rápida"
 	li "Roca del Rey"
@@ -293,7 +293,7 @@ endc
 	li "Hoja Plata"
 	li "Hoja Oro"
 	li "Hoja Menta"
-	li "ChapPlateada"
+	li "Chapa Plata"
 
 	li "Pepita"
 	li "Maxipepita"

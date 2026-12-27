@@ -18,7 +18,7 @@ SaffronMart_MapScriptHeader:
 
 SaffronMartCooltrainerMText:
 	text "Hay una gran Torre"
-	line "de Radio en Pueblo"
+	line "Radio en Pueblo"
 	cont "Lavanda."
 	done
 

@@ -56,14 +56,14 @@ NewGamePlus:
 	jr _NewGame_FinishSetup
 
 .text
-	text "¡Nueva Partida +"
+	text "¡Nueva Partida+"
 	line "conservará todo tu"
 	cont "dinero, Puntos de"
 	cont "Batalla y #mon"
 	cont "del PC anterior!"
 
 	para "¿Quieres iniciar"
-	line "Nueva Partida +?"
+	line "Nueva Partida+?"
 	done
 
 NewGame:

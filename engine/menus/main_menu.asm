@@ -36,8 +36,8 @@ MainMenu:
 
 .Strings:
 	db "Continuar@"
-	db "Nuevo Juego@"
-	db "Nuevo Juego+@"
+	db "Nueva Partida@"
+	db "Nueva Partida+@"
 	db "Opciones@"
 	db "Reproductor@"
 

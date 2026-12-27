@@ -109,7 +109,8 @@ Route19BeachHouseVictorScript:
 	para "Hallé a Puka en la"
 	line "orilla hace años y"
 	cont "desde entonces"
-	cont "estamos muy unidos"
+	cont "estamos muy"
+	cont "unidos."
 	done
 
 .NoBattleText:

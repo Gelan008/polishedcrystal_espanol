@@ -154,9 +154,9 @@ LanceScript:
 	end
 
 .SeenText:
-	text "Lance: Te estaba"
+	text "Lance: ¡Te estaba"
 	line "esperando,"
-	cont "¡<PLAYER>!"
+	cont "<PLAYER>!"
 
 	para "Sabía que con tu"
 	line "gran talento"
@@ -275,7 +275,7 @@ LanceScript:
 
 	para "Se nota que amas"
 	line "y confías en tus"
-	cont "#mon con locura"
+	cont "#mon de veras."
 
 	para "El poder de tu"
 	line "equipo lo muestra."

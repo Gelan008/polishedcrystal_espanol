@@ -263,7 +263,7 @@ BurnedTower1FEusineIntroText:
 	line "un #mon llamado"
 	cont "Suicune."
 
-	para "¿Y tú eres...?"
+	para "¿Y tú eres…?"
 
 	para "¿<PLAYER>? ¡Mucho"
 	line "gusto en"

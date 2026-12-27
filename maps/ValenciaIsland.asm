@@ -50,7 +50,7 @@ ValenciaIslandYoungsterScript:
 	done
 
 .Text2:
-	text "Tendrás tu encanto"
+	text "Tienes tu encanto,"
 	line "¡pero la Profesora"
 	cont "Ivy es un bombón!"
 	done

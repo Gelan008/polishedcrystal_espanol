@@ -713,7 +713,7 @@ GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
 
 	para "Soy el mayor y el"
 	line "mejor de los Her-"
-	cont "-manos Peluqueros."
+	cont "manos Peluqueros."
 
 	para "Puedo peinar a tu"
 	line "#mon por 500¥."
@@ -760,7 +760,7 @@ GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
 	text "¡Vale! ¡Lo dejaré"
-	line "súper guay!"
+	line "superguay!"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAllDoneText:

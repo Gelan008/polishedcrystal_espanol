@@ -251,7 +251,7 @@ SeagallopFerryOrangeTicketQuestionText:
 
 SeagallopFerryMysticTicketQuestionText:
 	text "¡Oh! ¡Es un"
-	line "TicketMístic!"
+	line "Ticket Místico!"
 	cont "¡Qué rareza!"
 
 	para "Te llevaremos a"

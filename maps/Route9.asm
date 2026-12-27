@@ -64,9 +64,9 @@ GenericTrainerHikerTim:
 GenericTrainerHikerSidney:
 	generictrainer HIKER, SIDNEY, EVENT_BEAT_HIKER_SIDNEY, HikerSidneySeenText, HikerSidneyBeatenText
 
-	text "La Central Energía"
-	line "está cruzando el"
-	cont "río."
+	text "La Central de"
+	line "Energía está al"
+	cont "cruzar el río."
 	done
 
 CamperDeanSeenText:

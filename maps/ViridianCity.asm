@@ -244,7 +244,7 @@ ViridianCityTrainerTips2Text:
 
 TrainerHouseSignText:
 	text "Casa del"
-	line ""
+	line "Entrenador"
 
 	para "El club donde se"
 	line "baten los mejores"

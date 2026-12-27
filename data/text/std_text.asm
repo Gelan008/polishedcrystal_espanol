@@ -87,7 +87,7 @@ NurseTrainerStarText:
 
 	para "¿Quier…?"
 
-	para "¡Es... esa Ficha"
+	para "¡Es… esa Ficha"
 	line "de Entrenador!"
 
 	para "¡Es preciosa! ¡Y"
@@ -169,7 +169,7 @@ MagazineBookshelfText:
 	line "Amigos #mon,"
 
 	para "manual #mon,"
-	line "arte #mon.."
+	line "arte #mon…"
 	done
 
 TeamRocketOathText:

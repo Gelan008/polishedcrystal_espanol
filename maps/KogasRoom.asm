@@ -99,7 +99,7 @@ KogaScript:
 	line "técnicas ninja!"
 
 	para "Los #mon no son"
-	line "solo fuerza bruta"
+	line "solo fuerza bruta."
 	cont "¡Ya lo verás!"
 	done
 

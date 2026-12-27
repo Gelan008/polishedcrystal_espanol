@@ -120,7 +120,7 @@ FastShip1FSailor2Script:
 	iftrue_jumptextfaceplayer FastShip1FSailor2Text
 	jumpthistextfaceplayer
 
-	text "Éste es tu"
+	text "Este es tu"
 	line "camarote."
 
 	para "Si tus #mon"
@@ -213,7 +213,7 @@ FastShip1FSailor1Text_ToOlivine:
 
 
 FastShip1FSailor2Text:
-	text "Éste es tu"
+	text "Este es tu"
 	line "camarote."
 
 	para "Si tus #mon"

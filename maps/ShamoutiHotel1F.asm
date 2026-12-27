@@ -109,7 +109,7 @@ ShamoutiHotel1FCooltrainermText:
 ShamoutiHotel1FLadyText:
 	text "¿Alguna vez has"
 	line "pescado una Chapa"
-	cont "Plateada?"
+	cont "Plata?"
 
 	para "En Alola, de donde"
 	line "vengo, un hombre"

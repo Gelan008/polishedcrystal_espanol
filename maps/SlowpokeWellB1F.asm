@@ -202,9 +202,9 @@ GruntM2SeenText:
 	line "Colas Slowpoke?"
 
 	para "¡Si te hiciéramos"
-	line "caso, arruinamos"
-	cont "la reputación del"
-	cont "Team Rocket!"
+	line "caso, la fama del"
+	cont "Team Rocket se"
+	cont "arruinaría!"
 	done
 
 GruntM2BeatenText:
@@ -216,8 +216,8 @@ GruntF1SeenText:
 	text "¿Dejar de robar"
 	line "Colas Slowpoke?"
 
-	para "¡Intenta vencer a"
-	line "todos nosotros!"
+	para "¡Intenta vencernos"
+	line "a todos!"
 	done
 
 GruntF1BeatenText:

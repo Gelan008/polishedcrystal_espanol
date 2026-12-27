@@ -58,7 +58,7 @@ PharmacistGiveSecretpotionText:
 
 	para "¡Entendido!"
 
-	para "¡Esto debería de"
+	para "¡Esto debería"
 	line "funcionar!"
 	done
 

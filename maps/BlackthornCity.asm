@@ -201,7 +201,7 @@ BlackthornDragonTamer1Script:
 
 	para "Nunca escuché"
 	line "que perdiera con"
-	cont "nadie que no sea"
+	cont "nadie que no fuera"
 	cont "su primo Lance."
 	done
 

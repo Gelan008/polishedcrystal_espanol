@@ -77,7 +77,7 @@ CherrygrovePokeCenter1FGentlemanText:
 CherrygrovePokeCenter1FLadyText:
 	text "Las revistas"
 	line "#mon tienen"
-	cont "historias geniales"
+	cont "grandes historias."
 
 	para "Vengo aquí a leer"
 	line "las últimas,"

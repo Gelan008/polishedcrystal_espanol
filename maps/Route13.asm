@@ -195,7 +195,7 @@ GenericTrainerCoupleTimandsue2:
 .SeenText:
 	text "Sue: Tomarse el"
 	line "amor a broma suele"
-	cont "doler"
+	cont "doler."
 	done
 
 .BeatenText:

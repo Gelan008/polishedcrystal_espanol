@@ -303,13 +303,13 @@ Route30SignText:
 
 MrPokemonsHouseDirectionsSignText:
 	text "Casa del"
-	line "Sr.#mon:"
+	line "Sr. #mon:"
 	cont "¡Todo recto!"
 	done
 
 MrPokemonsHouseSignText:
 	text "Casa del"
-	line "Sr.#mon"
+	line "Sr. #mon"
 	done
 
 BerryMastersHouseSignText:

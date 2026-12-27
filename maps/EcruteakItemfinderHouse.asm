@@ -33,7 +33,8 @@ EcruteakItemfinderGuy:
 ItemfinderExplanationText:
 	text "Hay objetos en el"
 	line "suelo que no se"
-	cont "ven a simple vista"
+	cont "ven a primera"
+	cont "vista."
 
 	para "El Buscaobjetos"
 	line "te avisa si hay un"

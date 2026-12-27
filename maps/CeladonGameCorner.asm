@@ -191,7 +191,7 @@ CeladonGameCornerRichBoyTobin:
 
 	para "¡Será mejor que no"
 	line "te metas con el"
-	cont "Team Valor!"
+	cont "Equipo Valor!"
 	done
 
 .BeatenText:
@@ -250,7 +250,7 @@ CeladonGameCornerReceptionistText:
 	text "¡Bienvenido!"
 
 	para "Puedes cambiar tus"
-	line "monedas por"
+	line "fichas por"
 	cont "fabulosos premios"
 	cont "en la puerta de al"
 	cont "lado."
@@ -284,7 +284,7 @@ CeladonGameCornerFishingGuruText:
 CeladonGameCornerFisherText1:
 	text "¡Gajajaja!"
 
-	para "¡Las monedas no"
+	para "¡Las fichas no"
 	line "paran de salir!"
 
 	para "¿Hm? ¿Qué, chico?"
@@ -308,7 +308,7 @@ CeladonGameCornerFisherNoCoinCaseText:
 
 	para "¿Cómo se supone"
 	line "que voy a darte"
-	cont "monedas, chico?"
+	cont "fichas, chico?"
 	done
 
 CeladonGameCornerFisherFullCoinCaseText:
@@ -321,7 +321,7 @@ CeladonGameCornerFisherFullCoinCaseText:
 
 CeladonGameCornerReceived18CoinsText:
 	text "¡<PLAYER> recibió"
-	line "18 Monedas!"
+	line "18 fichas!"
 	done
 
 FisherOfferText:
@@ -331,7 +331,7 @@ FisherOfferText:
 
 	para "¡Ya sé! Te dejaré"
 	line "jugar por 50"
-	cont "monedas."
+	cont "fichas."
 
 	para "¿Qué te parece?"
 	done
@@ -353,7 +353,7 @@ CeladonGymGuyText:
 	line "a las tragaperras?"
 
 	para "Intento conseguir"
-	line "monedas para un"
+	line "fichas para un"
 	cont "#mon de premio."
 
 	para "Pero aún no tengo"

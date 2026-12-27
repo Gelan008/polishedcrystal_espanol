@@ -243,7 +243,7 @@ CeruleanBikeShopSignText:
 	text "Los creadores del"
 	line "boom de las Bicis"
 
-	para "Bicis Milagro"
+	para "Marabicicletas"
 	done
 
 CeruleanPoliceSignText:

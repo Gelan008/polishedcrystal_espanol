@@ -1351,8 +1351,8 @@ MoveScreenLoop:
 	db WHIRLPOOL, HM_WHIRLPOOL ; just in case there are wild-less whirlpools
 
 .MustSaveFirst:
-	text "Por favor guarda"
-	line "la partida primero"
+	text "Por favor, guarda"
+	line "antes la partida."
 	prompt
 
 GetForgottenMoves::

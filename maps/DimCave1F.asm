@@ -43,7 +43,8 @@ GenericTrainerScientistDexter:
 	generictrainer SCIENTIST, DEXTER, EVENT_BEAT_SCIENTIST_DEXTER, .SeenText, .BeatenText
 
 	text "Trabajo en la"
-	line "Central Energía."
+	line "Central de"
+	cont "Energía."
 
 	para "¡Usamos la cascada"
 	line "de esta cueva"

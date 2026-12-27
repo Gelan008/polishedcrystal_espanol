@@ -7,7 +7,7 @@ Pokedex_AreaTypeLists:
 	li "Surfeando"
 	li "Caña Vieja"
 	li "Caña Buena"
-	li "Súper Caña"
+	li "Supercaña"
 	li "G. Cabeza"
 if DEF(FAITHFUL)
 	li "Golpe Roca"

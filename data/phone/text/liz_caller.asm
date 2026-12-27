@@ -115,7 +115,7 @@ LizSurfPikachuGossipText:
 
 	para "¡No doy con el"
 	line "Pikachu Surf!"
-	cont "¡Es súper raro!"
+	cont "¡Es superraro!"
 
 	para "Podrías presumir"
 	line "mucho si tuvieras"

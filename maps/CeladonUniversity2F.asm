@@ -150,7 +150,7 @@ CeladonUniversity2FLassText:
 
 CeladonUniversity2FYoungster2Text:
 	text "El Prof. Westwood"
-	line "es algo excéntrico"
+	line "es un excéntrico."
 
 	para "A veces pide"
 	line "disculpas a los"

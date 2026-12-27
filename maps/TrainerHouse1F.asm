@@ -65,7 +65,7 @@ TrainerHouse1FCooltrainerMText:
 	line "más cercana a la"
 	cont "Meseta Añil."
 
-	para "¡Se le conoce como"
+	para "¡Se la conoce como"
 	line "la puerta a la"
 	cont "Meseta Añil!"
 

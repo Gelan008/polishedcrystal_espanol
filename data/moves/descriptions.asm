@@ -367,8 +367,8 @@ PoisonStingDescription:
 SludgeBombDescription:
 PoisonJabDescription:
 GunkShotDescription:
-	text "Un ataque que pue-"
-	next "-de env. al rival"
+	text "Un ataque que"
+	next "puede envenenar."
 	done
 
 EmberDescription:
@@ -449,7 +449,7 @@ PlayRoughDescription:
 RockSmashDescription:
 if !DEF(FAITHFUL)
 	text "Elimina Reflejo y"
-	next "Pantalla de Luz."
+	next "Pantalla Luz."
 	done
 endc
 CrunchDescription:
@@ -738,23 +738,23 @@ FalseSwipeDescription:
 
 SolarBeamDescription:
 	text "1er turno: Carga"
-	next "2 turno: Ataca"
+	next "Después: Ataca"
 	done
 
 FlyDescription:
 	text "1er turno: Vuela"
-	next "2 turno: Ataca"
+	next "Después: Ataca"
 	done
 
 HyperBeamDescription:
 GigaImpactDescription:
 	text "1er turno: Ataca"
-	next "2 turno: Descansa"
+	next "Después: Descansa"
 	done
 
 DigDescription:
 	text "1er turno: Cava"
-	next "2 turno: Ataca"
+	next "Después: Ataca"
 	done
 
 AcrobaticsDescription:
@@ -850,13 +850,13 @@ IceShardDescription:
 	done
 
 MachPunchDescription:
-	text "Puñetazo veloz que"
-	next "siempre va 1."
+	text "Puñetazo veloz"
+	next "que ataca primero."
 	done
 
 BulletPunchDescription:
 	text "Fuerte puñetazo"
-	next "que siempre va 1."
+	next "que ataca primero."
 	done
 
 ExtremespeedDescription:
@@ -876,7 +876,7 @@ PeckDescription:
 
 VineWhipDescription:
 	text "Azota al rival"
-	next "con finas delgas."
+	next "con finas lianas."
 	done
 
 DragonClawDescription:
@@ -932,7 +932,7 @@ SuckerPunchDescription:
 	done
 
 DazzlingleamDescription:
-	text "Deslumbrador con"
+	text "Deslumbra con"
 	next "un destello brutal"
 	done
 
@@ -963,7 +963,7 @@ HydroPumpDescription:
 
 DrillPeckDescription:
 	text "Potente picotazo"
-	next "en giratorio."
+	next "giratorio."
 	done
 
 StrengthDescription:
@@ -1107,8 +1107,8 @@ SeedBombDescription:
 	done
 
 ProtectDescription:
-	text "Evita ataques ese"
-	next "turno puede fallar"
+	text "Evita el ataque."
+	next "Puede fallar."
 	done
 
 BellyDrumDescription:

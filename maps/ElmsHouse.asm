@@ -27,8 +27,9 @@ ElmsWifeText:
 	line "bien."
 
 	para "Cuando investiga a"
-	line "los #mon ¡hasta"
-	cont "se le pasa comer!"
+	line "los #mon,"
+	cont "¡hasta olvida"
+	cont "comer!"
 	done
 
 ElmsSonText:

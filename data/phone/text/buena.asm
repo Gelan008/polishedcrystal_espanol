@@ -130,7 +130,7 @@ BuenaPhoneReceptionistText:
 BuenaPhoneLuckyNumberShowText:
 	text "Dime, <PLAYER>."
 	line "¿Has ganado en el"
-	cont "Núm de la Suerte?"
+	cont "Núm. de la Suerte?"
 
 	para "Reed se queja de"
 	line "que nunca gana,"
@@ -296,7 +296,7 @@ BuenaPhoneStarterPokemonText:
 
 	para "He visto a muchos,"
 	line "pero nunca atrapé"
-	cont "a ninguno #mon."
+	cont "a ningún #mon."
 
 	para "¿Sabías que el"
 	line "primer #mon que"
@@ -367,7 +367,8 @@ BuenaPhoneGoingShoppingText:
 BuenaPhoneFavoriteSlotMachineAnswerText:
 	text "Iré al Casino de"
 	line "Trigal mañana."
-	cont "Hace mucho no voy."
+	cont "¡Hace mucho que no"
+	cont "voy!"
 
 	para "Tengo una máquina"
 	line "favorita que da"

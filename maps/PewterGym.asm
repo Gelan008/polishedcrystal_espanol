@@ -147,7 +147,7 @@ BrockFightDoneText:
 	cont "rivales fuertes"
 	cont "como tú."
 
-	para "Ya lo verás ¡Yo"
+	para "¡Ya lo verás! ¡Yo"
 	line "también me haré"
 	cont "mucho más fuerte!"
 	done

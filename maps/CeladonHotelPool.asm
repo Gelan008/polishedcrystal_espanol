@@ -39,7 +39,7 @@ CeladonHotelPoolSwimmerMScript:
 	text "Para nadar"
 	line "despacito de"
 	cont "espaldas, no" 
-	cont "necesito mis gafas"
+	cont "necesito gafas."
 
 	para "Puedes"
 	line "quedártelas."

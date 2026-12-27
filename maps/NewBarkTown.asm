@@ -292,7 +292,7 @@ Text_TellMomIfLeaving:
 Text_CallMomOnGear:
 	text "Llama a tu madre"
 	line "por el #gear y"
-	cont "dile qué tal te va"
+	cont "dile cómo te va."
 	done
 
 Text_ElmDiscoveredNewMon:
@@ -325,7 +325,8 @@ Text_LyraIntro:
 	cont "durmiendo."
 
 	para "Sabes que a veces"
-	line "ayudo al Prof.Elm,"
+	line "ayudo al"
+	cont "Prof. Elm,"
 	cont "¿verdad?"
 
 	para "Empezará un nuevo"

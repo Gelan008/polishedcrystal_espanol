@@ -491,7 +491,7 @@ FullRestoreDesc:
 
 ReviveDesc:
 	text "Revive un #mon"
-	next "la mitad de PS."
+	next "con mitad de PS."
 	done
 
 MaxReviveDesc:
@@ -1201,42 +1201,42 @@ ToxicOrbDesc:
 	done
 
 BlackSludgeDesc:
-	text "Restaura PS a los"
-	next "tipo Veneno(Equip)"
+	text "Cura PS al tipo"
+	next "Veneno. (Equipar)"
 	done
 
 MachoBraceDesc:
-	text "Duplica EVS,"
+	text "Duplica EVs,"
 	next "pero reduce Vel."
 	done
 
 PowerWeightDesc:
-	text "Sube EVS PS,"
+	text "Sube EVs PS,"
 	next "pero reduce Vel."
 	done
 
 PowerBracerDesc:
-	text "Sube EVS Ataque,"
+	text "Sube EVs Ataque,"
 	next "pero reduce Vel."
 	done
 
 PowerBeltDesc:
-	text "Sube EVS Def.,"
+	text "Sube EVs Def.,"
 	next "pero reduce Vel."
 	done
 
 PowerLensDesc:
-	text "Sube EVS At.Esp,"
+	text "Sube EVs At.Esp,"
 	next "pero reduce Vel."
 	done
 
 PowerBandDesc:
-	text "Sube EVS DefEsp,"
+	text "Sube EVs DefEsp,"
 	next "pero reduce Vel."
 	done
 
 PowerAnkletDesc:
-	text "Sube EVS Vel.,"
+	text "Sube EVs Vel.,"
 	next "pero reduce Vel."
 	done
 
@@ -1336,7 +1336,7 @@ PearlDesc:
 	done
 
 BigPearlDesc:
-	text "Perla grande"
+	text "Perla grande."
 	next "Se vende cara."
 	done
 
@@ -1351,7 +1351,7 @@ StardustDesc:
 	done
 
 StarPieceDesc:
-	text "Trozo gema roja."
+	text "Trozo de gema."
 	next "Se vende muy caro."
 	done
 
@@ -1547,8 +1547,8 @@ CoinCaseDesc:
 	done
 
 ItemfinderDesc:
-	text "Busca objetos invi"
-	next "sibles en la zona."
+	text "Busca los objetos"
+	next "ocultos cercanos."
 	done
 
 MysteryEggDesc:
@@ -1641,8 +1641,8 @@ MysticTicketDesc:
 	done
 
 OldSeaMapDesc:
-	text "Carta marina desva"
-	next "necida de una isla"
+	text "Carta marina vieja"
+	next "de cierta isla."
 	done
 
 HarshLureDesc:
@@ -1710,6 +1710,6 @@ ExpCandySDesc:
 ExpCandyMDesc:
 ExpCandyLDesc:
 ExpCandyXLDesc:
-	text "Caramelo otorga"
+	text "Caramelo que da"
 	next "Puntos Exp."
 	done

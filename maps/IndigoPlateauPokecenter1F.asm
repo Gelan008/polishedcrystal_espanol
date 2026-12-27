@@ -331,7 +331,8 @@ PokemonJournalGiovanniScript:
 	para "la policía halló"
 	line "que su Líder,"
 	cont "Giovanni, era el"
-	cont "Jefe Team Rocket."
+	cont "jefe del Team"
+	cont "Rocket."
 	done
 
 IndigoPlateauYellowScript:
@@ -409,7 +410,7 @@ IndigoPlateauYellowScript:
 	done
 
 .QuestionText:
-	text "Amarillo: <PLAYER>"
+	text "Amarillo: <PLAYER>,"
 	line "¿puedes hacerme"
 	cont "un favor?"
 

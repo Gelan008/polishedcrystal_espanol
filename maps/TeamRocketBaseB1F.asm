@@ -712,8 +712,9 @@ CameraGrunt2BeatenText:
 	line "en las estatuas"
 	cont "#mon."
 
-	para "Saldremos hasta"
-	line "que apagues el"
+	para "No pararemos de"
+	line "salir hasta que"
+	cont "apagues el"
 	cont "interruptor."
 	done
 
@@ -731,8 +732,9 @@ RocketScientistJedBeatenText:
 	done
 
 GruntM16SeenText:
-	text "Je, je ¿Te sientes"
-	line "con suerte?"
+	text "Je, je. ¿Te"
+	line "sientes con"
+	cont "suerte?"
 
 	para "Adelante, da otro"
 	line "paso."

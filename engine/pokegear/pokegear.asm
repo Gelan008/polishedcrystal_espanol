@@ -1169,7 +1169,7 @@ OaksPkmnTalkName:     db "La Hora Oak@"
 PokemonMusicName:     db "Música #mon@"
 LuckyChannelName:     db "Canal Suerte@"
 UnknownStationName:   db "?????@"
-PlacesAndPeopleName:  db "Lugares & Gente@"
+PlacesAndPeopleName:  db "Lugares y Gente@"
 LetsAllSingName:      db "¡Cantemos!@"
 PokeFluteStationName: db "# Flauta@"
 

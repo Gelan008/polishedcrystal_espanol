@@ -174,7 +174,7 @@ RocketHideoutB4FMeetLeadersScript:
 
 .SparkIntro3Text:
 	text "Un momento, ¿quién"
-	line "es ése?"
+	line "es ese?"
 	done
 
 .CandelaIntro3Text:

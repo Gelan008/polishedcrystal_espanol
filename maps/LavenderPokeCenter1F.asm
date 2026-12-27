@@ -51,7 +51,7 @@ LavenderPokeCenter1FYoungsterScript:
 	done
 
 .NoMachinePartText:
-	text "Si la Central"
+	text "Si la Central de"
 	line "Energía no va,"
 	cont "el Magnetotrén no"
 	cont "podrá funcionar."
@@ -61,10 +61,11 @@ LavenderPokeCenter1FYoungsterScript:
 	done
 
 .NoExorcismText:
-	text "La Central Energía"
-	line "funciona bien,"
-	cont "pero la Torre"
-	cont "Radio no emite."
+	text "La Central de"
+	line "Energía funciona"
+	cont "bien, pero la"
+	cont "Torre Radio no"
+	cont "emite."
 
 	para "¿Qué ocurrirá"
 	line "allí dentro?"
@@ -76,7 +77,7 @@ LavenderPokeCenter1FGentlemanText:
 	cont "Túnel Roca."
 
 	para "Crúzalo para ir a"
-	line "la Central"
+	line "la Central de"
 	cont "Energía."
 	done
 

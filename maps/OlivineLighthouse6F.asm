@@ -182,8 +182,8 @@ JasmineCureAmphyText:
 
 PlayerHandedSecretpotionText:
 	text "¡<PLAYER> entregó"
-	line "la PociónSecreta a"
-	cont "Yasmina!"
+	line "la Poción Secreta"
+	cont "a Yasmina!"
 	done
 
 JasmineDontBeOffendedText:

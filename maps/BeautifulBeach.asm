@@ -42,7 +42,7 @@ GenericTrainerAromaLadyBryony:
 	generictrainer AROMA_LADY, BRYONY, EVENT_BEAT_AROMA_LADY_BRYONY, .SeenText, .BeatenText
 
 	text "Siempre me"
-	line "invigorizan los"
+	line "revitalizan los"
 	cont "aromas de aquí."
 	done
 
@@ -141,7 +141,7 @@ TrainerSwimmerfRachel:
 
 	text "Podría pasarme"
 	line "todo el día en"
-	cont "este agua."
+	cont "esta agua."
 	done
 
 .SeenText:

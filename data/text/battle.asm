@@ -371,7 +371,7 @@ SentSomeToMomText:
 	line ""
 	text_decimal wBattleReward, 3, 6
 	text "¥!"
-	cont "Envió parte a mamá"
+	cont "Envió algo a mamá."
 	prompt
 
 SentHalfToMomText:
@@ -886,8 +886,7 @@ CriticalHitText:
 	prompt
 
 ExtremelyEffectiveText:
-	text "¡Es súper"
-	line "efectivo!"
+	text "¡Es superefectivo!"
 	prompt
 
 SuperEffectiveText:
@@ -1366,9 +1365,9 @@ IdentifiedText:
 	prompt
 
 StartPerishSongText:
-	text "Los #mon que"
-	line "oigan el canto"
-	cont "mueren en 3 turnos"
+	text "¡Quien oiga el"
+	line "canto caerá en"
+	cont "3 turnos!"
 	prompt
 
 StartPerishBodyText:
@@ -1383,7 +1382,7 @@ SandstormBrewedText:
 	prompt
 
 HailStartedText:
-	text "Empezó a granizar"
+	text "Empezó a granizar."
 	prompt
 
 BracedItselfText:
@@ -1799,8 +1798,8 @@ MistyFinalPkmnText:
 	prompt
 
 LtSurgeFinalPkmnText:
-	text "Esto no ha acabado"
-	line "¡Solo acaba"
+	text "¡Esto no termina"
+	line "aquí! ¡Solo acaba"
 	cont "de empezar!"
 	prompt
 
@@ -1884,9 +1883,9 @@ Rival2_2FinalPkmnText:
 	prompt
 
 Lyra1_1FinalPkmnText:
-	text "¿Nunca has tenido"
-	line "un combate #mon"
-	cont "antes, verdad?"
+	text "Nunca has tenido"
+	line "un combate antes,"
+	cont "¿verdad?"
 
 	para "Podría explicarlo,"
 	line "pero aprenderás"
@@ -1928,7 +1927,7 @@ Proton1FinalPkmnText:
 Proton2FinalPkmnText:
 	text "Vayamos donde"
 	line "vayamos, siempre"
-	cont "hay quien se queje"
+	cont "alguien se queja."
 	prompt
 
 Petrel1FinalPkmnText:
@@ -2075,7 +2074,8 @@ AnabelFinalPkmnText:
 
 DarachFinalPkmnText:
 	text "¡Mi último"
-	line "bastión!¡Adelante!"
+	line "bastión!"
+	cont "¡Adelante!"
 	prompt
 
 CaitlinFinalPkmnText:

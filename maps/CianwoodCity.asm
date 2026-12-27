@@ -334,7 +334,7 @@ CianwoodCliffEdgeGateSignText:
 	done
 
 CianwoodMoveManiacSignText:
-	text "El Maniaco de los"
+	text "El Maníaco de los"
 	line "Mov. delante"
 	done
 

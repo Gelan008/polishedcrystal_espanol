@@ -241,7 +241,7 @@ YellowForestTutorSeedBombScript:
 
 	text "Vaya, no tienes"
 	line "ninguna Hoja"
-	cont "Plateada."
+	cont "Plata."
 	done
 
 .TeachMove
@@ -403,7 +403,7 @@ YellowForestYellowGreetingText:
 	cont "serán tus amigos!"
 
 	para "Noto que cuidas"
-	line "bien a tus #mon"
+	line "bien a los tuyos."
 
 	para "¡Veamos qué pueden"
 	line "hacer tus amigos!"
@@ -472,6 +472,6 @@ YellowForestSuperNerdText:
 
 YellowForestSurfPikachuDollText:
 	text "<PLAYER> encontró"
-	line "Muñeco Pikachu"
+	line "el Muñeco Pikachu"
 	cont "Surfista."
 	done

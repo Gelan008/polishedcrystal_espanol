@@ -97,9 +97,9 @@ AnthonyWasntPayingAttentionText:
 	done
 
 AnthonyReminderText:
-	text "¡Hola! ¿No te"
-	line "has olvidado del"
-	cont "combate, verdad?"
+	text "¡Hola! No te has"
+	line "olvidado del"
+	cont "combate, ¿verdad?"
 
 	para "¡Te espero en"
 	line ""

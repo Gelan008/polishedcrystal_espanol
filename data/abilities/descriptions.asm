@@ -537,7 +537,7 @@ DrySkinDescription:
 	done
 
 DownloadDescription:
-	text "Ajusta crac. según"
+	text "Ajusta stats según"
 	next "defensa del rival."
 	done
 
@@ -582,7 +582,7 @@ SniperDescription:
 	done
 
 MagicGuardDescription:
-	text "Solo recibe daño"
+	text "Solo le dañan los"
 	next "ataques directos."
 	done
 
@@ -773,7 +773,7 @@ AnalyticDescription:
 
 ImposterDescription:
 	text "Se transforma en"
-	next "en el rival."
+	next "el rival."
 	done
 
 InfiltratorDescription:

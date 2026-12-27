@@ -299,7 +299,7 @@ AzaleaTownAdvancedTipsSignText:
 	cont "rival,"
 
 	para "pero el estilo"
-	line "Fijo no!"
+	line "Mantener no!"
 	done
 
 AzaleaTownGrampsScript:

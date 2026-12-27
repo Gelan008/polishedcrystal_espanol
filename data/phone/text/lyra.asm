@@ -102,8 +102,9 @@ LyraPhoneSpecialText_YellowForest:
 	cont "allí. ¡Qué miedo!"
 
 	para "Tú ya te has"
-	line "enfrentado a ellos"
-	cont "¿verdad, <PLAYER>?"
+	line "enfrentado a"
+	cont "ellos, ¿verdad,"
+	cont "<PLAYER>?"
 
 	para "¡Qué valiente!"
 	line "¡Mucho ánimo con"

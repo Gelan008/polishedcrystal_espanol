@@ -89,9 +89,9 @@ Route34IlexForestGateTeacherText:
 	text "¡Hola! ¿Completas"
 	line "una #dex?"
 
-	para "Debe ser difícil"
-	line "atrapar a tantos"
-	cont "#mon."
+	para "Debe de ser"
+	line "difícil atrapar a"
+	cont "tantos #mon."
 
 	para "¡Toma, quédate con"
 	line "esta MT!"

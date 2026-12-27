@@ -4,7 +4,7 @@ ReenaAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Oh. Hola, <PLAYER>"
+	para "Oh. Hola, <PLAYER>."
 	line "¿Qué pasa?"
 	done
 
@@ -14,8 +14,8 @@ ReenaAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Oh. Hola, <PLAYER>"
-	line "¿qué pasa?"
+	para "Oh. Hola, <PLAYER>."
+	line "¿Qué pasa?"
 	done
 
 ReenaAnswerPhoneNiteText:
@@ -24,8 +24,8 @@ ReenaAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "…"
 
-	para "Oh. Hola, <PLAYER>"
-	line "¿qué pasa?"
+	para "Oh. Hola, <PLAYER>."
+	line "¿Qué pasa?"
 	done
 
 ReenaGreetText:

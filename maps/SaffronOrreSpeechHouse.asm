@@ -20,7 +20,8 @@ SaffronOrreSpeechHouseSilphEmployeeText:
 	line "para cerrar el"
 	cont "corazón de los"
 	cont "#mon y hacer"
-	cont "que ataquen gente."
+	cont "que ataquen a la"
+	cont "gente."
 
 	para "¡¿Cómo pueden"
 	line "hacerles algo tan"

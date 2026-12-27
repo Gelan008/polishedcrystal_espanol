@@ -290,7 +290,7 @@ _BTGreetingM18Text:
 	done
 
 _BTLossM18Text:
-	text "Debí de habérmelo"
+	text "Debí habérmelo"
 	line "imaginado."
 
 	para "Parece que no hay"

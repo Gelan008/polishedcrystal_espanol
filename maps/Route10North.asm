@@ -337,7 +337,7 @@ RockTunnelSignText:
 	done
 
 PowerPlantSignText:
-	text "Central Energía"
+	text "Central de Energía"
 	line "de Kanto"
 	done
 

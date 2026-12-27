@@ -256,7 +256,7 @@ CeladonUniversityLibrary2FBookshelf14Text:
 
 CeladonUniversityLibrary2FBookshelf15Text:
 	text "Es un libro sobre"
-	line "un temible #mon"
+	line "un fiero #mon."
 
 	para "El título reza en"
 	line "letras gigantes:"

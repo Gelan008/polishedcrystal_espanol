@@ -47,7 +47,7 @@ TrainerClassNames::
 	li "Oficial"          ; OFFICERM
 	li "Oficial"          ; OFFICERF
 	li "Enfermera"        ; NURSE
-	li "#Maniaco"        ; POKEMANIAC
+	li "#maníaco"        ; POKEMANIAC
 	li "Cosplayer"        ; COSPLAYER
 	li "Megafriki"       ; SUPER_NERD
 	li "Chica"            ; LASS
@@ -142,7 +142,7 @@ TrainerClassNames::
 	li "Vocalista"        ; PIERS
 	li "Empleado"         ; LARRY
 	li "Surfista"         ; VICTOR
-	li "#Maniac"          ; BILL_T
+	li "#maníaco"         ; BILL_T
 	li "Entre."           ; YELLOW
 	li "Ex-Líder"         ; WALKER
 	li "Estudiante"       ; IMAKUNI

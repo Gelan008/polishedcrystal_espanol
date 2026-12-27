@@ -182,8 +182,9 @@ BoughtYellowCarpetText:
 	done
 
 YellowCarpetSentText:
-	text "Alfombra Amarilla"
-	line "fue a casa."
+	text "La Alfombra"
+	line "Amarilla fue a"
+	cont "casa."
 	done
 
 BoughtGreenCarpetText:

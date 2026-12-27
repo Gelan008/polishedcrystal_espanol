@@ -563,8 +563,8 @@ DragonShrineRisingBadgeExplanationText:
 	text "La Medalla Dragón"
 	line "permite a tus"
 	cont "#mon usar"
-	cont "Cascada para"
-	cont "remontarlas."
+	cont "Cascada para subir"
+	cont "por ellas."
 
 	para "Además, todos los"
 	line "#mon te verán"

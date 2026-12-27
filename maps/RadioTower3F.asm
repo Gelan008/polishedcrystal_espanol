@@ -63,7 +63,8 @@ RadioTower3FCooltrainerFScript:
 	line "Rocket se encerró."
 
 	para "Pero el Director"
-	line "puede abrirla."
+	line "puede abrir la"
+	cont "puerta."
 
 	para "Está arriba, en el"
 	line "cuarto piso."

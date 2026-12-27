@@ -157,7 +157,7 @@ WarmBeachLadyText:
 	text "Esas islas que se"
 	line "ven a lo lejos son"
 	cont "los templos del"
-	cont "Fuego, Hielo y"
+	cont "Fuego, el Hielo y"
 	cont "el Rayo."
 
 	para "Eso dice la guía,"

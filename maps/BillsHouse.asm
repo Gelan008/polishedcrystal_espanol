@@ -35,7 +35,7 @@ PokemonJournalBillScript:
 
 	para "Por lo visto, el"
 	line "primer #mon que"
-	cont "atrapó fue un Abra"
+	cont "atrapó fue Abra."
 	done
 
 BillsHousePCText:

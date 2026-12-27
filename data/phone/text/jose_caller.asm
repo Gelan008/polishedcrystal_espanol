@@ -3,7 +3,7 @@ JoseMonsStickHasADeliciousAromaText:
 	line ""
 	text_ram wStringBuffer4
 	text " huele"
-	cont "súper bien."
+	cont "superbién."
 
 	para "¡Ese olor me abre"
 	line "el apetito!"

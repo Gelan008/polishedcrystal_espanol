@@ -180,8 +180,8 @@ IvysLabHopeScript:
 	jumpthistextfaceplayer
 
 	text "Hope: La Prof. Ivy"
-	line "cuida de los"
-	cont "#mon de la isla"
+	line "cuida de todos los"
+	cont "#mon de aquí."
 
 	para "Ahora mismo está"
 	line "atendiendo a un"

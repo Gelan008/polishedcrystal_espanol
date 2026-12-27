@@ -257,7 +257,7 @@ OakLabCatchCharmText:
 	text "Llevar el Amuleto"
 	line "Captura aumentará"
 	cont "las opciones de"
-	cont "captura crítica"
+	cont "captura crítica."
 
 	para "¡Lanzas la #"
 	line "Ball al punto"
@@ -318,7 +318,7 @@ OakMightBeReadyText:
 
 	para "Puede que ya"
 	line "estés a punto para"
-	cont "subir al Mnt."
+	cont "subir al Monte"
 	cont "Plateado."
 	done
 
@@ -438,14 +438,15 @@ OaksAssistant1Text:
 	cont "radio de Kanto."
 
 	para "Es una pena… Me"
-	line "gustaría oírlo."
+	line "gustaría oírla."
 	done
 
 OaksAssistant2Text:
 	text "Gracias a tu labor"
 	line "con la #dex,"
 	cont "los estudios de"
-	cont "Oak viento en popa"
+	cont "Oak van viento en"
+	cont "popa."
 	done
 
 OaksAssistant3Text:
@@ -473,8 +474,8 @@ OaksLabPCText:
 
 	para "…"
 
-	para "Prof. Oak"
-	line "¿Cómo van sus"
+	para "Prof. Oak,"
+	line "¿cómo van sus"
 	cont "investigaciones?"
 
 	para "Yo sigo trabajando"
@@ -496,7 +497,7 @@ ProfOakEeveeDollTradeText:
 	line "Peluche de Eevee?"
 
 	para "Te lo cambio por"
-	line "una Piedra Eterna."
+	line "una Piedraeterna."
 	done
 
 NoEverstoneText:

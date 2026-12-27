@@ -31,8 +31,8 @@ RedsMom:
 	line "y no sé dónde está"
 	cont "ni qué hace."
 
-	para "Dicen que no saber"
-	line "de alguien son"
+	para "Dicen que si no"
+	line "hay noticias, son"
 	cont "buenas noticias,"
 
 	para "¡pero me preocupo"

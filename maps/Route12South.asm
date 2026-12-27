@@ -76,7 +76,8 @@ GenericTrainerFisherBarney:
 
 	para "Por eso hubo tanto"
 	line "jaleo al fallar la"
-	cont "Central Energía."
+	cont "Central de"
+	cont "Energía."
 	done
 
 FisherBarneySeenText:

@@ -184,11 +184,11 @@ VioletPokeCenter1FGentlemanText:
 VioletPokeCenter1FSageText:
 	text "Algunos Bellsprout"
 	line "llevan encima"
-	cont "Hojas Doradas."
+	cont "Hojas Oro."
 
 	para "Y algunos Oddish"
 	line "llevan encima"
-	cont "Hojas Plateadas."
+	cont "Hojas Plata."
 
 	para "Cierto tipo de"
 	line "persona las valora"

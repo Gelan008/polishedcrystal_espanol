@@ -209,8 +209,8 @@ SailorStanlySeenText:
 	done
 
 SailorStanlyBeatenText:
-	text "¡Perdón! ¡Es toda"
-	line "mía la culpa!"
+	text "¡Perdón! ¡La culpa"
+	line "es toda mía!"
 	done
 
 SailorStanlyAfterBattleText:

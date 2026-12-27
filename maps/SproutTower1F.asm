@@ -84,8 +84,9 @@ SproutTower1FSage1Text:
 	done
 
 SproutTower1FSage2Text:
-	text "Torre Bellsprout"
-	line "se construyó para"
+	text "La Torre"
+	line "Bellsprout se"
+	cont "construyó para"
 	cont "el entrenamiento"
 	cont "de los #mon."
 	done

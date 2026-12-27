@@ -399,8 +399,8 @@ BugCatchingContestant4BStillCompetingText:
 	line "yo me doy por"
 	cont "satisfecho,"
 
-	para "porque atrapé el"
-	line "#mon que quería"
+	para "porque atrapé al"
+	line "#mon deseado."
 	done
 
 

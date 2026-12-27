@@ -322,9 +322,9 @@ Route35NationalParkGateOfficer1AskToUseFirstMonText:
 
 Route35NationalParkGateOfficer1WellHoldYourMonText:
 	text "Bien, cuidaremos"
-	line "de tus otros #"
-	cont "mientras estés"
-	cont "compitiendo."
+	line "de tus otros"
+	cont "#mon mientras"
+	cont "estés compitiendo."
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
@@ -356,7 +356,7 @@ Route35NationalParkGateOfficer1FirstMonCantBattleText:
 
 	para "Cámbialo por el"
 	line "#mon que vayas"
-	cont "usar y regresa."
+	cont "a usar y regresa."
 	done
 
 Route35NationalParkGateOfficer1MakeRoomText:
@@ -366,8 +366,9 @@ Route35NationalParkGateOfficer1MakeRoomText:
 	cont "PC están llenos."
 
 	para "No tienes sitio"
-	line "para el # que"
-	cont "vayas a capturar."
+	line "para el #mon"
+	cont "que vayas a"
+	cont "capturar."
 
 	para "Haz sitio en tu"
 	line "equipo o Caja PC"
@@ -381,8 +382,8 @@ Route35NationalParkGateOfficer1EggAsFirstMonText:
 	cont "tu equipo."
 
 	para "Cámbialo por el"
-	line "# que vayas a"
-	cont "usar y regresa."
+	line "#mon que vayas"
+	cont "a usar y regresa."
 	done
 
 Route35NationalParkGateOfficer1WantToFinishText:
@@ -446,8 +447,8 @@ Route35NationalParkGatePokefanFText:
 	cont "Nacional con"
 	cont "sus entrenadores,"
 
-	para "¡y todos son súper"
-	line "monos!"
+	para "¡y todos son"
+	line "supermonos!"
 
 	para "¡Sí, los #mon"
 	line "bicho también!"

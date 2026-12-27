@@ -37,9 +37,10 @@ Route35_MapScriptHeader:
 GenericTrainerBreederTheresa:
 	generictrainer BREEDER, THERESA, EVENT_BEAT_BREEDER_THERESA, BreederTheresaSeenText, BreederTheresaBeatenText
 
-	text "Peino a mis #"
-	line "en Trigal y los"
-	cont "bendigo en Iris."
+	text "Peino a mis"
+	line "#mon en Trigal"
+	cont "y los bendigo en"
+	cont "Iris."
 	cont "¡Son muy felices!"
 	done
 

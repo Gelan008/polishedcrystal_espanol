@@ -13,7 +13,7 @@ ToddAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "."
 
-	para "Tú debes ser"
+	para "Tú debes de ser"
 	line "<PLAYER>."
 	done
 

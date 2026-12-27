@@ -24,7 +24,8 @@ Route7SaffronGuardScript:
 
 	text "¿Te enteraste del"
 	line "accidente de la"
-	cont "Central Energía?"
+	cont "Central de"
+	cont "Energía?"
 
 	para "Está al este,"
 	line "cerca de Pueblo"

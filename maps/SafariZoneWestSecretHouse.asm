@@ -65,7 +65,7 @@ SafariZoneWestSecretHouseFlanneryScript:
 
 	para "Vengo de Hoenn,"
 	line "adoro el calor y"
-	cont "las aguas termales"
+	cont "las termas."
 
 	para "¡La Zona Safari me"
 	line "hace sentir como"

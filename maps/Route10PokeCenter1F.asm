@@ -32,8 +32,8 @@ PokemonJournalAgathaScript:
 	para "De jóvenes, Agatha"
 	line "y el Prof. Oak"
 	cont "rivalizaban por el"
-	cont "título al mejor"
-	cont "entrenador"
+	cont "título de mejor"
+	cont "entrenador."
 	done
 
 Route10PokeCenter1FGymGuyScript:
@@ -42,7 +42,7 @@ Route10PokeCenter1FGymGuyScript:
 	jumpthistextfaceplayer
 
 	text "El Director de la"
-	line "Central Energía"
+	line "Central de Energía"
 	cont "busca a alguien"
 	cont "fuerte."
 
@@ -76,6 +76,6 @@ Route10PokeCenter1FCooltrainerfText:
 	line "verás el techo de"
 	cont "un gran edificio."
 
-	para "Es la Central"
+	para "Es la Central de"
 	line "Energía."
 	done

@@ -158,7 +158,7 @@ MahoganyTownGrampsText_ClearedRocketHideout:
 MahoganyTownFisherText:
 	text "Ya que has venido"
 	line "desde tan lejos,"
-	cont "tómate un descanso"
+	cont "descansa un poco."
 
 	para "Deberías subir al"
 	line "norte a conocer el"

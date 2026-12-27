@@ -164,7 +164,7 @@ VioletCitySpinningEarl_MovementData:
 
 Text_EarlAsksIfYouBeatFalkner:
 	text "¡Hola!"
-	line "¿entrenador ser?"
+	line "¿Entrenador ser?"
 
 	para "¿A Líder Gimnasio,"
 	line "tú ganar hiciste?"

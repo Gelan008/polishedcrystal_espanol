@@ -32,7 +32,7 @@ Route6SaffronGuardScript:
 
 	para "No tiene corriente"
 	line "por un problema en"
-	cont "la Central"
+	cont "la Central de"
 	cont "Energía."
 	done
 

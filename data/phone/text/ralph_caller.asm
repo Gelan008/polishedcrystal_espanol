@@ -48,7 +48,7 @@ RalphBattleRematchText:
 	para "¡Bien, entonces lo"
 	line "harás!"
 
-	para "Para ser un crio,"
+	para "Para ser un crío,"
 	line "eres muy majo."
 
 	para "¡El lugar es"

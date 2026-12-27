@@ -44,8 +44,9 @@ TullyGreetDayText:
 	text_ram wStringBuffer3
 	text " al habla…"
 
-	para "¡Qué día perfecto"
-	line "para pescar!"
+	para "¡Qué día tan"
+	line "perfecto para"
+	cont "pescar!"
 	done
 
 TullyGreetNiteText:

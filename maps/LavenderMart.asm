@@ -21,7 +21,7 @@ LavenderMartPokefanMText:
 	line "muy necesario al"
 	cont "explorar cuevas."
 
-	para "Me gusta explorar"
+	para "Me gusta explorar."
 	line "¡Me quedan muchas"
 	cont "por ver todavía!"
 	done

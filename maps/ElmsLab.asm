@@ -344,7 +344,7 @@ ElmsLabHealingMachine:
 	iftruefwd .CanHeal
 	jumpthisopenedtext
 
-	text "¿Para que servirá?"
+	text "¿Para qué servirá?"
 	done
 
 .CanHeal:
@@ -952,7 +952,7 @@ endc
 	done
 
 ElmText_Accepted:
-	text "¡Gracias <PLAYER>!"
+	text "¡Gracias, <PLAYER>!"
 
 	para "¡Nos sirve de"
 	line "gran ayuda!"
@@ -1106,9 +1106,9 @@ ElmDescribesMrPokemonText:
 	done
 
 ElmPokeBallText:
-	text "Contiene un #"
-	line "mon capturado por"
-	cont "el Prof. Elm."
+	text "Contiene un"
+	line "#mon capturado"
+	cont "por el Prof. Elm."
 	done
 
 
@@ -1119,7 +1119,7 @@ ElmsLabHealingMachineText2:
 
 ElmAfterTheftText1:
 	text "Elm: <PLAYER>,"
-	line "esto es terrible"
+	line "esto es terrible."
 
 	para "Ah, sí, ¿cuál fue"
 	line "el gran"
@@ -1229,7 +1229,7 @@ ElmWaitingEggHatchText:
 
 
 ShowElmTogepiText1:
-	text "Elm: ¡Oh <PLAYER>!"
+	text "Elm: ¡Oh, <PLAYER>!"
 	line "¡Ese #mon es de"
 	cont "ese Huevo!"
 	done
@@ -1254,7 +1254,7 @@ ShowElmTogepiText3:
 	done
 
 ElmGiveOddSouvenirText1:
-	text "¡Gracias <PLAYER>!"
+	text "¡Gracias, <PLAYER>!"
 	line "¡Nos ayudas a"
 	cont "resolver misterios"
 	cont "sobre los #mon!"
@@ -1265,7 +1265,8 @@ ElmGiveOddSouvenirText1:
 
 ElmGiveOddSouvenirText2:
 	text "Esa rareza me la"
-	line "dio el Sr. #mon"
+	line "dio el"
+	cont "Sr. #mon."
 
 	para "Me dijo que es un"
 	line "recuerdo de su"
@@ -1304,14 +1305,14 @@ AideText_ThiefReturnedMon:
 	line "el #mon del"
 	cont "Profesor…"
 
-	para "¡...vino a"
+	para "¡…vino a"
 	line "devolverlo!"
 
 	para "Pero el Prof. Elm"
 	line "le dijo…"
 
-	para "Parece que al #"
-	line "mon le gustas"
+	para "Parece que al"
+	line "#mon le gustas"
 	cont "mucho."
 
 	para "Los #mon dan lo"
@@ -1509,8 +1510,8 @@ AideText_TheftTestimony:
 	line "ruido afuera…"
 
 	para "Al ir a mirar,"
-	line "alguien se había"
-	cont "llevado un #mon"
+	line "alguien había"
+	cont "robado un #mon."
 
 	para "¡Qué maldad!"
 

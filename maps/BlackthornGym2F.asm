@@ -76,7 +76,7 @@ GenericTrainerCooltrainermCody:
 
 .SeenText:
 	text "Tampoco es que"
-	line "todos usemos de"
+	line "todos usemos el"
 	cont "tipo Dragón."
 	done
 

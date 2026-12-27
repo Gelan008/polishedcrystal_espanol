@@ -452,8 +452,8 @@ GoldenrodGameCornerCooltrainerFText:
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "Le enseñé Rayo"
-	line "Hielo a mi #mon"
+	text "Mi #mon ya sabe"
+	line "Rayo Hielo."
 
 	para "Costó juntar todas"
 	line "las fichas, pero"

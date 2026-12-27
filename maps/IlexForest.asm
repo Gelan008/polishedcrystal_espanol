@@ -996,7 +996,7 @@ IlexForestTrainerTips:
 
 	para "Con una MO en la"
 	line "Mochila y un"
-	cont "#mon compatible"
+	cont "#mon adecuado,"
 
 	para "¡podrás usarla"
 	line "fuera del combate!"
@@ -1096,8 +1096,9 @@ Text_IlexForestLyraWorried:
 	line "aquí y no te vi…"
 
 	para "¡Pensé que te"
-	line "quedarías en el"
-	cont "pasado siempre!"
+	line "quedarías para"
+	cont "siempre en el"
+	cont "pasado!"
 
 	para "…"
 
@@ -1107,9 +1108,9 @@ Text_IlexForestLyraWorried:
 	done
 
 Text_IlexForestLyraArmorSuit:
-	text "Lira: ¿Qué extraña"
-	line "aventura has"
-	cont "vivido verdad?"
+	text "Lira: ¡Qué"
+	line "aventura más"
+	cont "extraña! ¿Verdad?"
 
 	para "Se te cayó esta"
 	line "cosa cuando Celebi"

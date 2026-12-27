@@ -58,7 +58,8 @@ LavRadioTower1FGentlemanScript:
 
 	para "No emitimos nada"
 	line "desde que cerró la"
-	cont "Central Energía."
+	cont "Central de"
+	cont "Energía."
 
 	para "¡Todo mi trabajo"
 	line "no valdrá nada si"
@@ -72,7 +73,8 @@ LavRadioTower1FGentlemanScript:
 	line "<PLAYER>?"
 
 	para "¡Salvaste la"
-	line "Central Energía!"
+	line "Central de"
+	cont "Energía!"
 
 	para "Gracias a ti no he"
 	line "perdido mi empleo."

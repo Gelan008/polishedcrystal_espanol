@@ -432,7 +432,7 @@ CinnabarLabGiovanniAfterText:
 	para "¡Fue creado para"
 	line "servirme a mí!"
 
-	para "¡No debería de ser"
+	para "¡No debería ser"
 	line "tan inútil!"
 	done
 

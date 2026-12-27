@@ -108,7 +108,7 @@ CinnabarVolcanoMoltres:
 	end
 
 MoltresText:
-	text "Gyaoo!"
+	text "¡Gyaoo!"
 	done
 
 CinnabarVolcanoB2FLawrenceSpeechText:

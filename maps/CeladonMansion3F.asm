@@ -127,7 +127,7 @@ GameFreakGameDesignerText:
 
 	para "Completar la"
 	line "#dex es"
-	cont "difícil, ¡Pero no"
+	cont "difícil, ¡pero no"
 	cont "te rindas!"
 	done
 

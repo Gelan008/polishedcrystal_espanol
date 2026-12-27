@@ -105,7 +105,7 @@ CeladonPrizeRoom_notenoughcoins:
 
 	text "No tienes"
 	line "suficientes"
-	cont "monedas."
+	cont "fichas."
 	done
 
 CeladonPrizeRoom_TMMenuDataHeader:
@@ -208,7 +208,7 @@ CeladonGameCornerPokemonVendor:
 CeladonGameCornerPrizeRoomGentlemanText:
 	text "Quería un Porygon,"
 	line "pero me faltaron"
-	cont "100 monedas…"
+	cont "100 fichas…"
 	done
 
 CeladonGameCornerPrizeRoomPharmacistText:
@@ -227,7 +227,7 @@ CeladonPrizeRoom_PrizeVendorIntroText:
 	text "¡Bienvenido!"
 
 	para "¡Cambiamos tus"
-	line "monedas por"
+	line "fichas por"
 	cont "fabulosos premios!"
 	done
 
@@ -266,12 +266,12 @@ CeladonPrizeRoom_NotEnoughRoomText:
 	line "sitio para él."
 
 	para "Te devolveré tus"
-	line "monedas."
+	line "fichas."
 	done
 
 CeladonPrizeRoom_ComeAgainText:
 	text "Oh. ¡Vuelve cuando"
-	line "tengas monedas!"
+	line "tengas fichas!"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:

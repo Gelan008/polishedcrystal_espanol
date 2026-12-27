@@ -296,8 +296,9 @@ CooltrainermGavenAfterText:
 
 CooltrainerfJoyceSeenText:
 	text "Si llegaste tan"
-	line "lejos, debes ser"
-	cont "fuerte. ¡A luchar!"
+	line "lejos, debes de"
+	cont "ser fuerte. ¡A"
+	cont "luchar!"
 	done
 
 CooltrainerfJoyceBeatenText:

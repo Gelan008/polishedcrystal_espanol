@@ -21,7 +21,7 @@ SafariZoneWestRestHouse_MapScriptHeader:
 SafariZoneWestRestHouseTamerText:
 	text "Ya nadie cuida de"
 	line "estas Casas de"
-	cont "Descanso,"
+	cont "Reposo,"
 
 	para "así que me pongo"
 	line "al día con los"

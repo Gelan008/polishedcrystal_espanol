@@ -572,7 +572,7 @@ PicnickerTiffanyWantsPicnicText:
 
 
 BreederJodySeenText:
-	text "¡Crié a mis"
+	text "¡Crie a mis"
 	line "#mon para"
 	cont "que supieran"
 	cont "movimientos"

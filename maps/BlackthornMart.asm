@@ -19,7 +19,7 @@ BlackthornMart_MapScriptHeader:
 
 BlackthornMartCooltrainermText:
 	text "No puedes comprar"
-	line "Max. Revivir,"
+	line "Max Revivir,"
 	cont "pero cura del todo"
 	cont "a los #mon"
 	cont "debilitados."
@@ -32,7 +32,7 @@ BlackthornMartCooltrainermText:
 	done
 
 BlackthornMartBlackbeltText:
-	text "Máx Repel aleja a"
+	text "Max Repel aleja a"
 	line "los #mon"
 	cont "débiles de ti."
 

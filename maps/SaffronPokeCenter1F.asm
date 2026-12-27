@@ -45,7 +45,8 @@ SaffronPokeCenter1FFisherScript:
 
 	para "Había revuelo"
 	line "cerca de la"
-	cont "Central Energía."
+	cont "Central de"
+	cont "Energía."
 	done
 
 .Text2:

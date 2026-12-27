@@ -39,7 +39,7 @@ ProfOaksAide2Script:
 	jumpthisopenedtext
 
 	text "Ese Cordón Unión"
-	line "les da los #mon"
+	line "da a los #mon"
 	cont "una sensación de"
 	cont "conexión que los"
 	cont "hace evolucionar."

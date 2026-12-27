@@ -159,9 +159,9 @@ TrainerSwimmermMalcolm:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "¿A que visitas"
-	line "muchos Gimnasios"
-	cont "#mon, a que si?"
+	text "Visitas muchos"
+	line "Gimnasios #mon,"
+	cont "¿a que sí?"
 	done
 
 .SeenText:
@@ -225,8 +225,9 @@ GenericTrainerBeautyVeronica:
 	text "¡Trátame mal y te"
 	line "mandaré a paseo!"
 
-	para "Debe ser por eso"
-	line "que estoy soltera."
+	para "Debe de ser por"
+	line "eso que estoy"
+	cont "soltera."
 	cont "…¡Jaja!"
 	done
 

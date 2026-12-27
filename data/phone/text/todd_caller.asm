@@ -35,7 +35,7 @@ ToddLostAMonText:
 	done
 
 ToddBattleRematchText:
-	text "Debes ser mucho"
+	text "Debes de ser mucho"
 	line "mejor ahora, ¿eh?"
 
 	para "¿Qué tal si me lo"

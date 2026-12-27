@@ -59,13 +59,13 @@ BrentHangUpText:
 BrentFatherGossipText:
 	text "¿Sabías que el"
 	line "padre de Bill es"
-	cont "un #Maniaco?"
+	cont "un #maníaco?"
 	done
 
 BrentGrandpaGossipText:
 	text "¿Sabías que el"
 	line "abuelo de Bill no"
-	cont "es un #Maniaco?"
+	cont "es un #maníaco?"
 	done
 
 BrentGoldenrodGossipText:

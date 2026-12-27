@@ -63,7 +63,7 @@ VictoryRoadGateOfficerText:
 
 VictoryRoadGateLeftBlackBeltText:
 	text "Este camino lleva"
-	line "al Mt. Plateado."
+	line "al Monte Plateado."
 
 	para "Allí verás #mon"
 	line "tan fuertes que"
@@ -71,8 +71,8 @@ VictoryRoadGateLeftBlackBeltText:
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "¿Vas a la Liga"
-	line "#mon, verdad?"
+	text "Vas a la Liga"
+	line "#mon, ¿verdad?"
 
 	para "El Alto Mando es"
 	line "muy fuerte, ¡y ya"

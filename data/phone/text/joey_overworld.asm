@@ -39,7 +39,7 @@ JoeyPhoneFullText:
 
 JoeyTopPercentageText: ; TODO: use this text from HGSS
 	text "Oye, ¿recuerdas a"
-	line "mi súper genial"
+	line "mi supergenial"
 	cont ""
 	text_ram wStringBuffer4
 	text "?"

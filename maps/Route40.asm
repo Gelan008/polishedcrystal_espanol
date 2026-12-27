@@ -255,7 +255,7 @@ SwimmerfPaulaBeatenText:
 
 Route40BeachGirlText:
 	text "Acabo de comer en"
-	line "el Bar de Olivo,"
+	line "el Café Olivo,"
 
 	para "así que descanso"
 	line "antes de nadar."

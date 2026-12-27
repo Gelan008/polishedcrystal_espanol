@@ -87,7 +87,7 @@ TrainerCooltrainermFinch:
 	line "como yo en Johto."
 
 	para "¡Harías bien en"
-	line "desafiarlos!"
+	line "desafiarlas!"
 	done
 
 .IntroText:

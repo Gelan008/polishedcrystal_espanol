@@ -42,8 +42,8 @@ InitialOptionDescriptions:
 	line "Especiales según"
 	cont "el movimiento."
 
-	para "Introducido en"
-	line "4 Generación."
+	para "Introducido en la"
+	line "cuarta generación."
 	prompt
 
 .EVs:
@@ -82,8 +82,8 @@ InitialOptionDescriptions:
 	line "ventajas si tu"
 	cont "amistad es alta."
 
-	para "Introducido en"
-	line "6 Generación."
+	para "Introducido en la"
+	line "sexta generación."
 	prompt
 
 .RTC:

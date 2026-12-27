@@ -129,7 +129,7 @@ CinnabarVolcano1FBuckScript:
 	para "¡Seguro que este"
 	line "volcán también!"
 
-	para "Por eso estoy aquí"
+	para "Por eso he venido."
 
 	para "Así que, <PLAYER>,"
 	line "¿echamos un duelo?"

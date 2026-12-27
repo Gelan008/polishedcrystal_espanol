@@ -174,8 +174,8 @@ RuinsOfAlphResearchCenterScientist1Script:
 	line "de hace unos"
 	cont "1500 años."
 
-	para "Nadie sabe el por"
-	line "qué ni quién las"
+	para "Nadie sabe por qué"
+	line "ni quién las"
 	cont "construyó."
 	done
 
@@ -474,7 +474,7 @@ RuinsOfAlphResearchCenterScientist2Text_RadioWaves:
 	para "Los dibujos raros"
 	line "aparecieron al"
 	cont "abrir el Centro"
-	cont "#com."
+	cont "#Com."
 
 	para "¡Las ondas de"
 	line "radio deben de"

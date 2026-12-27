@@ -389,8 +389,8 @@ Route42LyraWhirlpoolText:
 
 FisherTully1SeenText:
 	text "Te mostraré el"
-	line "poder de los"
-	cont "#mon que pesqué"
+	line "poder de mis"
+	cont "#mon pescados."
 	done
 
 FisherTully1BeatenText:

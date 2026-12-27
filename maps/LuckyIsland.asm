@@ -117,7 +117,8 @@ GenericTrainerArtistReina:
 	done
 
 .BeatenText:
-	text "¡Pincel resbaló!"
+	text "¡Se me resbaló el"
+	line "pincel!"
 	done
 
 GenericTrainerArtistAlina:

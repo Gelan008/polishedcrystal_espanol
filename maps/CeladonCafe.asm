@@ -198,13 +198,13 @@ MayleneText3:
 	text "Empiezo a sentirme"
 	line "llena…"
 
-	para "Um, para descansar"
+	para "Um, para bajarlo,"
 	line "¿quieres luchar"
 	cont "conmigo?"
 	done
 
 MayleneRefusedText:
-	text "Ays... Vale."
+	text "Ays… Vale."
 	done
 
 MayleneSeenText:

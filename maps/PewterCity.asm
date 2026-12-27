@@ -185,7 +185,7 @@ PewterCityGrampsText:
 	cont "a entrenarme."
 
 	para "Te pareces mucho"
-	line "a mi de joven."
+	line "a mí de joven."
 
 	para "Toma. Quiero darte"
 	line "este objeto que"

@@ -98,7 +98,7 @@ Route4TutorIronHeadScript:
 
 	text "¡Tu #mon ha"
 	line "aprendido a usar"
-	cont "Cabeza de Hierro!"
+	cont "Cabezahierro!"
 	done
 
 Route4SuperNerd2Script:
@@ -161,7 +161,7 @@ LassJenniferBeatenText:
 	done
 
 Bird_keeperHankSeenText:
-	text "Estoy entrenando"
+	text "Estoy entrenando."
 	line "¿Luchamos?"
 	done
 
@@ -214,8 +214,8 @@ Route4SuperNerd2Text:
 Text_Route4TutorIronHead:
 	text "Si me das una Hoja"
 	line "Plata, ¡enseñaré a"
-	cont "tu #mon Cabeza"
-	cont "de Hierro!"
+	cont "tu #mon"
+	cont "Cabezahierro!"
 	done
 
 Text_Route4TutorAquaTail:
@@ -232,8 +232,8 @@ Text_Route4TutorsNoSilverLeaf:
 	done
 
 Text_Route4Tutor1Question:
-	text "¿Le enseño Cabeza"
-	line "de Hierro a tu"
+	text "¿Le enseño"
+	line "Cabezahierro a tu"
 	cont "#mon?"
 	done
 

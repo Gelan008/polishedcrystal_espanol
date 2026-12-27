@@ -477,7 +477,7 @@ BillsMomText_AfterEcruteak:
 	cont "#maníaco en"
 	cont "sus tiempos."
 
-	para "Bill debe haber"
+	para "Bill debe de haber"
 	line "salido a su padre."
 
 	para "Pero ahora él no"

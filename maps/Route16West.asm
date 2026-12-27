@@ -105,9 +105,9 @@ GenericTrainerCooltrainerfSera:
 GenericTrainerBeautyNicole:
 	generictrainer BEAUTY, BEAUTY_NICOLE, EVENT_BEAT_BEAUTY_NICOLE, .SeenText, .BeatenText
 
-	text "¡Los #mon monos"
+	text "Los #mon monos"
 	line "también pueden ser"
-	cont "fuertes, sabes!"
+	cont "fuertes, ¿sabes?"
 	done
 
 .SeenText:

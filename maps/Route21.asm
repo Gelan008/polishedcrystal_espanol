@@ -119,7 +119,7 @@ GenericTrainerSwimmermDuane:
 
 .BeatenText:
 	text "Mis #mon y yo"
-	line "no tenemos fuerzas"
+	line "estamos exhaustos."
 	done
 
 GenericTrainerSwimmermSeth:

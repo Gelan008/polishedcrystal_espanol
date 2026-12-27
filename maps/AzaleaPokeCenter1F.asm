@@ -60,7 +60,7 @@ AzaleaPokeCenter1FCooltrainermScript:
 
 	para "También se llevan"
 	line "bien con Agatha,"
-	cont "ex miembro del"
+	cont "exmiembro del"
 	cont "Alto Mando."
 	done
 

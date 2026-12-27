@@ -196,7 +196,7 @@ CatchingTutorialIntroText:
 
 	para "¡Puedes atrapar"
 	line "#mon salvajes"
-	cont "con las # Ball!"
+	cont "con # Balls!"
 
 	para "¡Sígueme y te"
 	line "enseño cómo!"
@@ -257,7 +257,7 @@ Route29FisherText:
 Text_WaitingForMorning:
 	text "Estoy esperando un"
 	line "#mon que solo"
-	cont "aparecen por la"
+	cont "aparece por la"
 	cont "mañana."
 	done
 

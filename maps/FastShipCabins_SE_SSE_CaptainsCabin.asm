@@ -135,8 +135,8 @@ GenericTrainerPokefanmColin:
 GenericTrainerTwinsMegandpeg1:
 	generictrainer TWINS, MEGANDPEG1, EVENT_BEAT_TWINS_MEG_AND_PEG, TwinsMegandpeg1SeenText, TwinsMegandpeg1BeatenText
 
-	text "¡Llamarnos bebé es"
-	line "muy grosero!"
+	text "¡Llamarnos bebés"
+	line "es muy grosero!"
 	done
 
 GenericTrainerTwinsMegandpeg2:

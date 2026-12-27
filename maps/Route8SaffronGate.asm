@@ -20,6 +20,6 @@ Route8SaffronGateOfficerText:
 	text "¿Has estado en"
 	line "Pueblo Lavanda?"
 
-	para "Hay una Torre de"
+	para "Hay una Torre"
 	line "Radio muy alta."
 	done

@@ -141,7 +141,7 @@ CeladonUniversityCafeteriaCoreyScript:
 	done
 
 CeladonUni_NoRoomText:
-	text "No puedes llevarlo"
+	text "¡No tienes sitio!"
 	done
 
 CeladonUniversityCafeteriaCooltrainerfText:

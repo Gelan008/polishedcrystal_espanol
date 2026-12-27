@@ -325,7 +325,8 @@ NationalParkTeacher1Text:
 	cont "maestra siempre."
 
 	para "Debes de ser un"
-	line "entrenador #mon"
+	line "entrenador"
+	cont "#mon."
 
 	para "¡Por esforzarte"
 	line "tanto, quiero que"
@@ -491,8 +492,8 @@ OfficermKeithAfterText:
 	done
 
 OfficermKeithDaytimeText:
-	text "¿Disfrutando del"
-	line "parque, eh?"
+	text "Disfrutas del"
+	line "parque, ¿eh?"
 
 	para "¡Lleva siempre un"
 	line "#mon contigo si"
@@ -522,5 +523,5 @@ NationalParkTrainerTipsText:
 	para "Los #mon son"
 	line "más felices con"
 	cont "cortes de pelo,"
-	cont "fotos, etc…"
+	cont "fotos, etc."
 	done

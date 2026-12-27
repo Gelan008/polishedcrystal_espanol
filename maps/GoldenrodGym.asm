@@ -55,7 +55,7 @@ GoldenrodGymWhitneyScript:
 	para "¡Buuuuaaaah!"
 
 	para "…Snif, hip…"
-	line "¡...Eres malo!"
+	line "¡…Eres malo!"
 	done
 
 .StoppedCrying:
@@ -210,7 +210,7 @@ WhitneyBeforeText:
 WhitneyShouldntBeSoSeriousText:
 	text "Snif…"
 
-	para "¡...Buuuuaaaah!"
+	para "¡…Buuuuaaaah!"
 	line "¡Eres malo!"
 
 	para "¡No deberías"
@@ -316,7 +316,7 @@ BeautyVictoriaSeenText:
 	done
 
 BeautyVictoriaBeatenText:
-	text "Veamos... Uy,"
+	text "Veamos… Uy,"
 	line "¿ya se acabó?"
 	done
 

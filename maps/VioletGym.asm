@@ -185,9 +185,9 @@ FalknerZephyrBadgeText:
 	done
 
 FalknerFightDoneText:
-	text "Hay Gimnasios"
+	text "Hay más Gimnasios"
 	line "#mon en otras"
-	cont "ciudades y pueblos"
+	cont "ciudades."
 
 	para "Deberías poner a"
 	line "prueba tu talento"

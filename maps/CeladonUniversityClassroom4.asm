@@ -69,8 +69,9 @@ CeladonUniversityClassroom4RaymondScript:
 	jumpopenedtext .FinalText
 
 .IntroText1:
-	text "¡Hola! Soy Raymond"
-	line "Llámame Ray."
+	text "¡Hola! Soy"
+	line "Raymond. Llámame"
+	cont "Ray."
 
 	para "¡Soy uno de los"
 	line "cuatro mejores de"
@@ -87,8 +88,9 @@ CeladonUniversityClassroom4RaymondScript:
 	done
 
 .IntroText2:
-	text "¡Hola! Soy Raymond"
-	line "Llámame Ray."
+	text "¡Hola! Soy"
+	line "Raymond. Llámame"
+	cont "Ray."
 
 	para "¡Soy de los"
 	line "Cuatro de Azulona!"
@@ -227,7 +229,7 @@ CeladonUniversityClassroom4Rich_boyScript:
 	line "con Cáps. Hab."
 	cont "pone un Huevo,"
 	cont "la cría podría"
-	cont "tenerla"
+	cont "tenerla."
 	done
 
 CeladonUniversityClassroom4BlackboardText:

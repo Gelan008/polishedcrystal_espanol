@@ -119,10 +119,10 @@ BattleTowerOutsideAnabelScript:
 	end
 
 .ChallengeText:
-	text "Saludos... Mi"
+	text "Saludos… Mi"
 	line "nombre es Destra."
 
-	para "¿...Eres <PLAYER>?"
+	para "¿…Eres <PLAYER>?"
 	line "He oído varios"
 	cont "rumores sobre ti…"
 

@@ -15,7 +15,7 @@ NonTrainerCallerNames:
 	done
 .bill:
 	text  "Bill:"
-	next1 "   #Maniaco"
+	next1 "   #maníaco"
 	done
 .elm:
 	text  "Prof.Elm:"

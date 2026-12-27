@@ -132,8 +132,8 @@ BattleTower2FRileyScript:
 
 		para "Esa mirada tuya…"
 		line "Supongo que estás"
-		cont "¿listo para un"
-		cont "combate?"
+		cont "listo para luchar,"
+		cont "¿verdad?"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
@@ -261,7 +261,7 @@ BattleTower2FMarleyScript:
 	setflag ENGINE_MARLEY_DONE_TODAY
 	writethistext
 		text "…Vale. Yo…"
-		line "¡no perderé...!"
+		line "¡no perderé…!"
 		done
 	waitbutton
 	closetext
@@ -309,17 +309,17 @@ BattleTower2FMiraScript:
 	faceplayer
 	opentext
 	writethistext
-		text "¡<PLAYER>! ¡Mira"
+		text "¡<PLAYER>! ¡Maiza"
 		line "es más fuerte!"
 
 		para "¡Por favor!"
-		line "¡Combate con Mira!"
+		line "¡Lucha con Maiza!"
 		done
 	yesorno
 	iffalse_jumpopenedtext .RefuseText
 	setflag ENGINE_MIRA_DONE_TODAY
 	writethistext
-		text "¡Mira te"
+		text "¡Maiza te"
 		line "demostrará que ya"
 		cont "no se pierde,"
 		cont "<PLAYER>!"
@@ -348,12 +348,12 @@ BattleTower2FMiraScript:
 	line "hiciste tan"
 	cont "fuerte."
 
-	para "¡Mira empieza"
+	para "¡Maiza empieza"
 	line "a entenderlo!"
 	done
 
 .BeatenText:
-	text "Mira se pregunta"
+	text "Maiza se pregunta"
 	line "si podrá llegar"
 
 	para "muy lejos en la"
@@ -361,7 +361,7 @@ BattleTower2FMiraScript:
 	done
 
 .RefuseText:
-	text "Mira está un poco"
+	text "Maiza está un poco"
 	line "triste…"
 	done
 

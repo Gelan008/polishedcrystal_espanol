@@ -21,8 +21,8 @@ AzaleaMart_MapScriptHeader:
 AzaleaMartCooltrainermText:
 	text "Aquí no hay"
 	line "Super Balls. Las"
-	cont "# Balls"
-	cont "tendrán que bastar"
+	cont "# Balls tendrán"
+	cont "que bastar."
 
 	para "Ojalá César me"
 	line "hiciera algunas"
@@ -33,7 +33,7 @@ AzaleaMartBugCatcherText:
 	text "Una Super Ball es"
 	line "mejor para"
 	cont "atrapar #mon"
-	cont "que una # Ball"
+	cont "que una # Ball."
 
 	para "Pero a veces las"
 	line "de César pueden"

@@ -58,9 +58,10 @@ CeladonGymErikaScript:
 	line "movimiento que"
 	cont "absorbe la mitad"
 	cont "del daño para"
-	cont "curar a tu #mon"
+	cont "curar a tu"
+	cont "#mon."
 
-	para "Por favor, úsala"
+	para "Por favor, úsalo"
 	line "si es de tu"
 	cont "agrado…"
 	done

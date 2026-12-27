@@ -76,8 +76,8 @@ RadioTower1FLuckyNumberManScript:
 	ifequalfwd 1, .FifthPlace
 	jumpthisopenedtext
 
-	text "Vaya, no coincide"
-	line "ninguno de tus IDs"
+	text "Vaya, ninguno de"
+	line "tus IDs coincide."
 	done
 
 .FirstPlace:
@@ -129,7 +129,7 @@ RadioTower1FLuckyNumberManScript:
 RadioTower1FLuckyNumberManComeAgainText:
 	text "Vuelve mañana"
 	line "para el próximo"
-	cont "Num. de la Suerte."
+	cont "Núm. de la Suerte."
 	done
 
 RadioTower1FRadioCardWomanScript:
@@ -250,7 +250,7 @@ RadioTower1FReceptionistNoToursText:
 RadioTower1FLuckyNumberManAskToPlayText:
 	text "Hola, ¿vienes por"
 	line "el Concurso del"
-	cont "Num. de la Suerte?"
+	cont "Núm. de la Suerte?"
 	done
 
 IntroduceFelicityText:
@@ -308,7 +308,7 @@ WonThirdPlaceText:
 	line "3 últimos números!"
 
 	para "¡Tercer premio:"
-	line "un Máx. PP!"
+	line "un Max PP!"
 	done
 
 WonFourthPlaceText:

@@ -298,7 +298,8 @@ SageKojiAfterBattleSpeechText:
 	cont "alma sincera."
 
 	para "Por favor, entra"
-	line "a Torre Hojalata."
+	line "en la Torre"
+	cont "Hojalata."
 
 	para "Suicune te pondrá"
 	line "a prueba."

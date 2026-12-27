@@ -585,7 +585,8 @@ RocketBaseBossDontMeddleText:
 	line "ausencia de"
 	cont "Giovanni, ¡verás"
 	cont "lo que es meterse"
-	cont "con Team Rocket!"
+	cont "con el Team"
+	cont "Rocket!"
 	done
 
 RocketBaseBossWinText:
@@ -633,7 +634,7 @@ RocketBaseLancePostBattleText:
 
 	para "Pero me preocupa"
 	line "el chico con el"
-	cont "he luchado antes…"
+	cont "que he luchado…"
 	done
 
 RocketBaseLancePowerOffText:
@@ -666,7 +667,7 @@ RockerBaseLanceElectrodeFaintText:
 
 	para "Los #mon no"
 	line "tienen culpa, me"
-	cont "da pena por ellos."
+	cont "dan mucha pena."
 
 	para "¡<PLAYER>, vamos a"
 	line "repartirnos el"

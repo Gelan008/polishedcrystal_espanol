@@ -58,8 +58,9 @@ GenericTrainerSwimmerfLori:
 
 SwimmerfLoriSeenText:
 	text "¡Tienes muchas"
-	line "Medallas!¡Tengamos"
-	cont "un buen combate!"
+	line "Medallas!"
+	cont "¡Tengamos un buen"
+	cont "combate!"
 	done
 
 SwimmerfLoriBeatenText: ; text > text

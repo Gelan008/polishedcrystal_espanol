@@ -168,7 +168,7 @@ SwimmermHaroldBeatenText: ; text > text
 
 CosplayerBrookeSeenText:
 	text "¡Disfrazarse es"
-	line "súper divertido!"
+	line "superdivertido!"
 	done
 
 CosplayerBrookeBeatenText:

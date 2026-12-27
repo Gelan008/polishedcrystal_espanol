@@ -41,7 +41,7 @@ CeladonDeptStoreRoofGameboyKid2Script:
 	para "Soy malísima en"
 	line "las tragaperras y"
 	cont "no podía reunir"
-	cont "tantas monedas…"
+	cont "tantas fichas…"
 
 	para "¡Lo intercambiaré"
 	line "con Mejora para"

@@ -474,7 +474,7 @@ Route34RichBoyIrvingScript:
 
 .IntroText:
 	text "No me hace falta"
-	line "apostar Fichas."
+	line "apostar fichas."
 
 	para "¡Soy rico, así que"
 	line "compré #mon al"

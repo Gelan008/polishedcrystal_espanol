@@ -176,7 +176,7 @@ Route24RocketAfterBattleText:
 	line "meterla yo."
 
 	para "Buscar en centro"
-	line "agua en Gimnasio"
+	line "agua en Gimnasio."
 
 	para "¡Pero tú no"
 	line "olvidar a mí!"

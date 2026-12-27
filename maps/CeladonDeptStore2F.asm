@@ -26,9 +26,9 @@ CeladonDeptStore2FPokefanMText:
 	para "Mi hijo me animó a"
 	line "serlo."
 
-	para "Me impresiona la"
-	line "variedad de"
-	cont "objetos tan útiles"
+	para "¡Qué variedad de"
+	line "objetos tan útiles"
+	cont "hay aquí!"
 	done
 
 CeladonDeptStore2FYoungsterText:

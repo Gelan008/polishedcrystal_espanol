@@ -169,7 +169,7 @@ EusinesHouseGrampsScript:
 
 ReceivedAbraDollText:
 	text "<PLAYER> recibió"
-	line "Muñeco Abra."
+	line "el Muñeco Abra."
 	done
 
 AbraDollSentHomeText:
@@ -222,15 +222,15 @@ EusineNoBeastsText:
 	done
 
 EusineShowsRaikouText:
-	text "Éste es Raikou:"
+	text "Este es Raikou:"
 	done
 
 EusineShowsEnteiText:
-	text "Éste es Entei:"
+	text "Este es Entei:"
 	done
 
 EusineShowsSuicuneText:
-	text "Y éste es,"
+	text "Y este es,"
 	line "por supuesto,"
 	cont "Suicune:"
 	done

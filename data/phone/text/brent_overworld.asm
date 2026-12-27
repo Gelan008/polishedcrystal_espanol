@@ -7,7 +7,7 @@ BrentAskNumber1Text:
 	line "mucho por saber!"
 
 	para "¿Conoces a Bill?"
-	line "¡Es un #Maniaco"
+	line "¡Es un #maníaco"
 	cont "genial! Le venero."
 
 	para "Te enseñaré todo"
@@ -25,7 +25,7 @@ BrentNumberAcceptedText:
 	text "Bill… ¡es más"
 	line "que asombroso!"
 
-	para "Ser un #Maniaco"
+	para "Ser un #maníaco"
 	line "como él algún"
 	cont "día…"
 
@@ -45,7 +45,7 @@ BrentPhoneFullText:
 	line "teléfonos está"
 	cont "llena."
 
-	para "¡Un #Maniaco"
+	para "¡Un #maníaco"
 	line "debe ser más"
 	cont "ordenado!"
 	done

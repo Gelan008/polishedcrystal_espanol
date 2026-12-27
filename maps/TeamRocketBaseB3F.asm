@@ -306,7 +306,7 @@ LanceGetPasswordText:
 	line "Rocket las saben."
 
 	para "Aquel de ahí me lo"
-	line "dicho con mucha"
+	line "ha dicho con mucha"
 	cont "amabilidad."
 
 	para "¡<PLAYER>, vamos a"

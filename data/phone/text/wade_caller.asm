@@ -10,7 +10,7 @@ WadeAreYourMonGrowingText:
 	line ""
 	text_ram wStringBuffer4
 	text ". ¡Será"
-	cont "súper fuerte!"
+	cont "superfuerte!"
 	done
 
 WadeDefeatedMonText:

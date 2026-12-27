@@ -1336,7 +1336,7 @@ Choose3MonString:
 MoveToWhereString:
 	db "¿Mover aquí?@"
 ToWhichPKMNString:
-	db "¿A cual <PK><MN>?@"
+	db "¿A cuál <PK><MN>?@"
 
 YouHaveNoPKMNString:
 	db "No tienes <PK><MN>!@"

@@ -45,7 +45,7 @@ OptionsDescriptions:
 	line "mono (un canal)"
 
 	para "o estéreo (dos,"
-	line "izq. y derech)."
+	line "izq. y derecha)."
 	prompt
 
 .BattleEffects:

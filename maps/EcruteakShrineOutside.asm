@@ -28,7 +28,7 @@ EcruteakShrineOutside_MapScriptHeader:
 	object_event  6,  2, SPRITE_PAGODA, SPRITEMOVEDATA_ARCH_TREE_LEFT, 0, 0, -1, PAL_NPC_COPY_BG_ROOF, OBJECTTYPE_COMMAND, end, NULL, -1
 
 EcruteakShrineOutsideTwinText:
-	text "El Profecía de mi"
+	text "La Profecía de mi"
 	line "Hoothoot ayuda a"
 	cont "ahuyentar a los"
 	cont "fantasmas."

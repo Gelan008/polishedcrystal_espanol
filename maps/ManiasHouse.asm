@@ -79,7 +79,7 @@ ManiaScript:
 	jumpthisopenedtext
 
 	text "Oye, no llevas a"
-	line "mi #mon contigo"
+	line "mi #mon encima."
 	done
 
 .superhappy

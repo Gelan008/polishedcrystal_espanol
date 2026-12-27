@@ -283,9 +283,10 @@ CopycatLostDoll1Text:
 	cont "tu Muñeco #mon"
 	cont "favorito."
 
-	para "<PLAYER>: Si lo en"
-	line "cuentro, ¿me darás"
-	cont "un pase de tren?"
+	para "<PLAYER>: Si lo"
+	line "encuentro, ¿me"
+	cont "darás un pase de"
+	cont "tren?"
 
 	para "<PLAYER>: Iré a"
 	line "buscarlo por ti."
@@ -310,7 +311,7 @@ CopycatThanks1Text:
 
 CopycatGreeting2Text:
 	text "<PLAYER>: Hola."
-	line "Te deben gustar"
+	line "Te deben de gustar"
 	cont "los #mon."
 
 	para "<PLAYER>: A mí no."

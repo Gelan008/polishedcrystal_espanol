@@ -83,7 +83,7 @@ QuietCaveB3FMarleyScript:
 
 	para "Elijo mis palabras"
 	line "con cuidado, pero"
-	cont "aún así pueden"
+	cont "aun así pueden"
 	cont "herir a alguien…"
 
 	para "Por eso, te daré"

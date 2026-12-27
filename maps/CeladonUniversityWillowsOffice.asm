@@ -47,7 +47,7 @@ CeladonUniversityWillowsOfficeScientistText:
 	text "¡Soy ayudante del"
 	line "Prof. Willow!"
 
-	para "Catalogó mis"
+	para "Catalogo mis"
 	line "observaciones en"
 	cont "la Ruta 7."
 

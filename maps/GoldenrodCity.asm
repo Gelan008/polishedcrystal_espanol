@@ -317,7 +317,7 @@ GoldenrodCityCooltrainerF2Text:
 
 GoldenrodCityCooltrainerFOlivineText:
 	text "Vine aquí en el"
-	line "S.S.Aqua."
+	line "S.S. Aqua."
 
 	para "Es más lento que"
 	line "el Magnetotrén,"

@@ -377,9 +377,9 @@ Route36CooltrainerfChiaraScript:
 	line "despertar a"
 	cont "Sudowoodo! ¡Mola!"
 
-	para "Y tienes Medalla"
-	line "Planicie, ¡igual"
-	cont "que yo!"
+	para "Y tienes la"
+	line "Medalla Planicie,"
+	cont "¡igual que yo!"
 
 	para "Vence a los demás"
 	line "en Rutas 36 y 37,"
@@ -716,7 +716,7 @@ Route36AdvancedTips2Text:
 
 	para "Si cuidas de tus"
 	line "#mon dándoles"
-	cont "masajes y peinados"
+	cont "masajes y cortes,"
 
 	para "¡te responderán"
 	line "en combate gracias"

@@ -59,8 +59,8 @@ NewsMachineIntroText:
 	done
 
 NewsMachineWhichMonText:
-	text "Elige a un"
-	line "#mon, por favor"
+	text "Elige un #mon,"
+	line "por favor."
 	prompt
 
 NewsMachinePrepText:

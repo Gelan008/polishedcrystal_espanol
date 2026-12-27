@@ -82,7 +82,7 @@ GenericTrainerFisherDallas:
 	text "Da igual dónde"
 	line "pesque, no paro de"
 	cont "sacar Chapas"
-	cont "Plateadas."
+	cont "Plata."
 
 	para "¡Me saca de"
 	line "quicio!"

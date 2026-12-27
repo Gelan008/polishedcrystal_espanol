@@ -27,8 +27,8 @@ PokemonJournalLoreleiScript:
 	text "Revista #mon"
 
 	para "Edición Especial:"
-	line "¡Lorelei, excuarto"
-	cont "miembro del Alto"
+	line "¡Lorelei,"
+	cont "exmiembro del Alto"
 	cont "Mando!"
 
 	para "Dicen que Lorelei"

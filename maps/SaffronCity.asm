@@ -118,7 +118,7 @@ SaffronCityLass1Text_ReturnedMachinePart:
 
 	para "Dijo que había"
 	line "perdido su Muñeco"
-	cont "# favorito:"
+	cont "#mon favorito:"
 	cont "un Clefairy."
 	done
 

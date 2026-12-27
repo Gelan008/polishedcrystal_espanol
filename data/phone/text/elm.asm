@@ -12,7 +12,7 @@ ElmPhoneStartText:
 ElmPhoneSawMrPokemonText:
 	text "¿Hola, <PLAYER>?"
 
-	para "¿Conociste a Mr."
+	para "¿Conociste al Sr."
 	line "#mon? ¡Genial!"
 	cont "¡Vuelve a salvo!"
 	done
@@ -369,14 +369,14 @@ ElmPhoneEvoText_Pikachu:
 ElmPhoneEvoText_Gloom:
 	text_ram wStringBuffer3
 	line "evoluciona al"
-	cont "usar PiedraHoja"
-	cont "o PiedraSolar."
+	cont "usar Piedra Hoja"
+	cont "o Piedra Solar."
 	prompt
 
 ElmPhoneEvoText_Poliwhirl:
 	text_ram wStringBuffer3
 	line "evoluciona con"
-	cont "una PiedraAgua,"
+	cont "una Piedra Agua,"
 
 	para "o llevando una"
 	line "Roca del Rey al"
@@ -412,7 +412,7 @@ ElmPhoneEvoText_Magneton:
 ElmPhoneEvoText_Exeggcute:
 	text_ram wStringBuffer3
 	line "evoluciona al"
-	cont "usar PiedraHoja"
+	cont "usar Piedra Hoja"
 	cont "o Estatuilla"
 	cont "Rara."
 	prompt
@@ -441,10 +441,10 @@ ElmPhoneEvoText_Scyther:
 	cont "subir de nivel"
 
 	para "llevando un"
-	line "RevMetálico o una"
+	line "Rev Metálico o una"
 	cont "Piedra Dura."
 
-	para "El RevMetálico"
+	para "El Rev Metálico"
 	line "también vale con"
 	cont "intercambios."
 	prompt
@@ -456,8 +456,8 @@ ElmPhoneEvoText_Eevee:
 
 	para "Con 8 Piedras"
 	line "distintas, o"
-	cont "junto a RocaMusgo"
-	cont "o RocaHielo."
+	cont "junto a Roca Musgo"
+	cont "o Roca Hielo."
 
 	para "He oído que están"
 	line "en el Encinar y en"
@@ -472,11 +472,11 @@ ElmPhoneEvoText_Eevee:
 ElmPhoneEvoText_MimeJr:
 	text_ram wStringBuffer3
 	line "evoluciona al"
-	cont "usar PiedraHielo,"
+	cont "usar Piedra Hielo,"
 
 	para "o al subir de"
 	line "nivel junto a"
-	cont "una RocaHielo."
+	cont "una Roca Hielo."
 
 	para "Hay una de ellas"
 	line "en Ruta Helada."

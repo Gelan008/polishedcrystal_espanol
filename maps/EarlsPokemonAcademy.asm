@@ -155,7 +155,7 @@ PokemonJournalWalkerScript:
 	text "Revista #mon"
 
 	para "Edición Especial:"
-	line "¡El ExLíder Wayne!"
+	line "¡El exlíder Wayne!"
 
 	para "Se rumorea que el"
 	line "padre de Pegaso,"
@@ -371,9 +371,10 @@ AcademyNotebookText3:
 	text "Quien captura y"
 	line "usa #mon en"
 	cont "combate es un"
-	cont "entrenador #mon"
+	cont "entrenador"
+	cont "#mon."
 
-	para "Deben visitar"
+	para "Debe visitar"
 	line "Gimnasios #mon"
 	cont "y vencer a otros."
 

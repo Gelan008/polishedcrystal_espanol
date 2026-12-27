@@ -328,7 +328,7 @@ CeladonCityGameCornerSignText:
 	done
 
 CeladonCityPrizeExchangeSignText:
-	text "¡Canjea monedas"
+	text "¡Canjea fichas"
 	line "por premios!"
 	cont "Cambio de Premios"
 	done

@@ -118,7 +118,8 @@ ChadLeagueGossipText:
 
 	para "El Prof. Oak es"
 	line "asesor en la sede"
-	cont "de la Liga #mon"
+	cont "de la Liga"
+	cont "#mon."
 
 	para "¡Es un hombre"
 	line "verdaderamente"
@@ -136,7 +137,8 @@ ChadPokemonTalkGossipText:
 
 	para "Pero la energía e"
 	line "insistencia de"
-	cont "Rosa lo convenció."
+	cont "Rosa lo"
+	cont "convencieron."
 
 	para "¡Hay que darle las"
 	line "gracias a Rosa!"
@@ -176,9 +178,10 @@ ChadProfOakTravelingGossipText:
 	cont "por todo el mundo"
 	cont "cuando era joven?"
 
-	para "¡Seguro aprendió"
-	line "mucho de #mon"
-	cont "en sus viajes!"
+	para "¡Seguro que"
+	line "aprendió mucho de"
+	cont "#mon en sus"
+	cont "viajes!"
 
 	para "¡Qué envidia!"
 	line "¡Ojalá pudiera"

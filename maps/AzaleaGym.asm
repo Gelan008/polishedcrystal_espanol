@@ -72,7 +72,7 @@ AzaleaGymBugsyScript:
 		para "Si la tienes, los"
 		line "#mon de hasta"
 		cont "nivel 30 te"
-		cont "obedecerán"
+		cont "obedecerán,"
 
 		para "incluso los que"
 		line "conseguiste por"

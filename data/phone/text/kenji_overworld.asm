@@ -5,8 +5,8 @@ KenjiAskNumber1Text:
 	para "¡Quiero algo para"
 	line "acordarme de ti!"
 
-	para "¿Quizá tu número"
-	line "servirá?"
+	para "¿Quizá sirva tu"
+	line "número?"
 
 	para "Mi entrenamiento"
 	line "hace que charlar"

@@ -41,7 +41,7 @@ GenericTrainerEngineerLang:
 	generictrainer ENGINEER, LANG, EVENT_BEAT_ENGINEER_LANG, .SeenText, .BeatenText
 
 	text "Hace tres años la"
-	line "Central Energía"
+	line "Central de Energía"
 	cont "era una ruina."
 
 	para "¡La arreglamos"
@@ -53,7 +53,8 @@ GenericTrainerEngineerLang:
 	text "¡Sacamos mineral"
 	line "de esta montaña"
 	cont "para renovar la"
-	cont "Central Energía!"
+	cont "Central de"
+	cont "Energía!"
 	done
 
 .BeatenText:

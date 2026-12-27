@@ -153,7 +153,7 @@ TwinsToriandtil2SeenText:
 PsychicGregSeenText:
 	text "Un #mon dormido"
 	line "no puede hacer"
-	cont "nada"
+	cont "nada."
 	done
 
 PsychicGregBeatenText:

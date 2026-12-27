@@ -66,9 +66,9 @@ HexManiacAshleySeenText:
 	done
 
 HexManiacAshleyBeatenText:
-	text "¡No! Los espíritus"
-	line "¡nunca fallan!"
-	cont "¡Jamás!"
+	text "¡No! ¡Los"
+	line "espíritus nunca"
+	cont "fallan! ¡Jamás!"
 	done
 
 CooltrainermHenriSeenText:

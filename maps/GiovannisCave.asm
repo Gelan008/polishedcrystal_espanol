@@ -174,8 +174,8 @@ GiovannisCaveGiovanniMemoriesText:
 	line "chico arruinaba"
 	cont "nuestros planes,"
 
-	para "¡pero tú fuiste"
-	line "la primera plaga!"
+	para "¡pero tú"
+	line "empezaste todo!"
 
 	para "…"
 

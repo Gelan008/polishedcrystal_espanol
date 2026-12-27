@@ -52,7 +52,7 @@ JoeyBattleRematchText:
 	done
 
 JoeyHangUpText:
-	text "¡Vale. Nos vemos!"
+	text "Vale. ¡Nos vemos!"
 	done
 
 JoeyDevisingStrategiesText:

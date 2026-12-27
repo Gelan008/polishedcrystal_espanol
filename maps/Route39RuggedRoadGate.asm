@@ -46,11 +46,11 @@ Route39RuggedRoadGateSwimmerScript:
 
 .LovelyDay:
 	text "¡Qué buen día hace"
-	line "hoy, ¿verdad?"
+	line "hoy! ¿Verdad?"
 
 	para "He oído que las"
 	line "vistas desde la"
-	cont "cima son geniales!"
+	cont "cima son geniales."
 	done
 
 .BadDay:

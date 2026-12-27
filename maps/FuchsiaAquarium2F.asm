@@ -160,7 +160,7 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 
 	para "a los Krabby con"
 	line "la concha en forma"
-	cont "de samurái furioso"
+	cont "de samurái airado."
 
 	para "Por ello hay más"
 	line "Krabby con conchas"

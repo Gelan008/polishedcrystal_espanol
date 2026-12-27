@@ -102,9 +102,10 @@ GenericTrainerBoarderRonald:
 GenericTrainerBoarderBrad:
 	generictrainer BOARDER, BRAD, EVENT_BEAT_BOARDER_BRAD, BoarderBradSeenText, BoarderBradBeatenText
 
-	text "Este Gimnasio mola"
-	line "¡Me gusta patinar"
-	cont "con mis #mon!"
+	text "¡Este Gimnasio"
+	line "mola! ¡Me gusta"
+	cont "patinar con mis"
+	cont "#mon!"
 	done
 
 GenericTrainerBoarderDouglas:
