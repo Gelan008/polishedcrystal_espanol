@@ -121,7 +121,7 @@ BattleTowerTrainers:
 	rawchar "Dorothy@@", SKIER
 	rawchar "Shirley@@", POKEFANF
 	rawchar "Douglas@@", SIGHTSEERM
-	rawchar "Armstrong", BIKER
+	rawchar "Amstrong@", BIKER
 	rawchar "Remy@@@@@", VETERANF
 	rawchar "Drake@@@@", RICH_BOY
 	rawchar "Mori@@@@@", POKEFANF
