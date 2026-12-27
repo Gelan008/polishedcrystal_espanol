@@ -1371,7 +1371,7 @@ ElmGiveTicketText1:
 	line "tengo un regalo."
 
 	para "¿Ves? Es un"
-	line "S.S. Ticket."
+	line "Ticket Barco."
 
 	para "Ahora puedes ir a"
 	line "capturar #mon a"

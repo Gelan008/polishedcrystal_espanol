@@ -1637,12 +1637,12 @@ BlueCardDesc:
 OrangeTicketDesc:
 MysticTicketDesc:
 	text "Ticket para el"
-	next "ferri de Carmín."
+	next "Surcamar Veloce."
 	done
 
 OldSeaMapDesc:
-	text "Carta marina vieja"
-	next "de cierta isla."
+	text "Carta descolorida"
+	next "de una islita."
 	done
 
 HarshLureDesc:

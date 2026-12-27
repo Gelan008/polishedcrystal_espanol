@@ -410,8 +410,8 @@ OlivineCitySignText:
 
 OlivineCityPortSignText:
 	text "Puerto Olivo"
-	line "Muelle del Barco"
-	cont "Rápido"
+	line "Muelle del"
+	cont "S.S. Aqua"
 	done
 
 OlivineGymSignText:

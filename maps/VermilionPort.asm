@@ -213,7 +213,7 @@ VermilionPortDepartingText:
 
 VermilionPortAskBoardingText:
 	text "¡Bienvenido al"
-	line "ferri S.S. Aqua!"
+	line "S.S. Aqua!"
 
 	para "¿Vas a embarcar"
 	line "hoy?"
@@ -221,7 +221,7 @@ VermilionPortAskBoardingText:
 
 VermilionPortAskTicketText:
 	text "¿Me permites ver"
-	line "tu S.S. Ticket?"
+	line "tu Ticket Barco?"
 	done
 
 VermilionPortComeAgainText:
@@ -230,34 +230,36 @@ VermilionPortComeAgainText:
 	done
 
 VermilionPortSSTicketText:
-	text "¡<PLAYER> enseñó"
-	line "el S.S. Ticket!"
+	text "<PLAYER> enseñó el"
+	line "Ticket Barco."
 
 	para "Es correcto."
 	line "¡Muchas gracias!"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER> buscó el"
-	line "S.S. Ticket…"
+	text "<PLAYER> intentó"
+	line "mostrar el"
+	cont "Ticket Barco…"
 
 	para "…¡Pero no lo"
-	line "encuentra!"
+	line "tiene!"
 
-	para "¡Lo siento!"
-	line "Solo se permite"
-	cont "subir con un"
-	cont "S.S. Ticket."
+	para "¡Lo siento! Solo"
+	line "puedes subir si"
+	cont "tienes el"
+	cont "Ticket Barco."
 	done
 
 VermilionPortSailMondayText:
-	text "El ferri saldrá"
+	text "El S.S. Aqua zarpa"
 	line "el miércoles."
 	done
 
 VermilionPortSailSundayText:
-	text "El ferri saldrá"
-	line "el domingo."
+	text "El S.S. Aqua zarpa"
+	line "el próximo"
+	cont "domingo."
 	done
 
 VermilionPortSuperNerdText:

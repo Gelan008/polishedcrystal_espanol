@@ -266,7 +266,7 @@ OlivinePortSailorGetOnBoardText:
 
 OlivinePortAskBoardText:
 	text "¡Bienvenido al"
-	line "Expreso S.S. Aqua!"
+	line "S.S. Aqua!"
 
 	para "¿Vas a embarcar"
 	line "hoy?"
@@ -274,7 +274,7 @@ OlivinePortAskBoardText:
 
 OlivinePortAskTicketText:
 	text "¿Me permites ver"
-	line "tu S.S. Ticket?"
+	line "tu Ticket Barco?"
 	done
 
 OlivinePortComeAgainText:
@@ -284,7 +284,7 @@ OlivinePortComeAgainText:
 
 OlivinePortFlashTicketText:
 	text "<PLAYER> enseñó el"
-	line "S.S. Ticket."
+	line "Ticket Barco."
 
 	para "Es correcto."
 	line "¡Muchas gracias!"
@@ -293,24 +293,26 @@ OlivinePortFlashTicketText:
 OlivinePortNoTicketText:
 	text "<PLAYER> intentó"
 	line "mostrar el"
-	cont "S.S. Ticket…"
+	cont "Ticket Barco…"
 
 	para "…¡Pero no lo"
 	line "tiene!"
 
 	para "¡Lo siento! Solo"
 	line "puedes subir si"
-	cont "tienes el ticket."
+	cont "tienes el"
+	cont "Ticket Barco."
 	done
 
 OlivinePortMondayShipText:
-	text "El Barco Rápido"
-	line "zarpará el lunes."
+	text "El S.S. Aqua zarpa"
+	line "el próximo lunes."
 	done
 
 OlivinePortFridayShipText:
-	text "El Barco Rápido"
-	line "zarpa el viernes."
+	text "El S.S. Aqua zarpa"
+	line "el próximo"
+	cont "viernes."
 	done
 
 OlivinePortFishingGuru1Text:

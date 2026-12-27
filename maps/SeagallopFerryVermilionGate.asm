@@ -139,8 +139,8 @@ OrangeMysticMenuDataHeader:
 .MenuData2:
 	db $80 ; flags
 	db 3 ; items
-	db "TicketNaranja@"
-	db "TicketMístico@"
+	db "Nara-Ticket@"
+	db "Misti-Ticket@"
 	db "Cancelar@"
 
 MysticOldSeaMapMenuDataHeader:
@@ -152,8 +152,8 @@ MysticOldSeaMapMenuDataHeader:
 .MenuData2:
 	db $80 ; flags
 	db 3 ; items
-	db "TicketMístico@"
-	db "Viej Map Mar@"
+	db "Misti-Ticket@"
+	db "Mapa Viejo@"
 	db "Cancelar@"
 
 OrangeOldSeaMapMenuDataHeader:
@@ -165,8 +165,8 @@ OrangeOldSeaMapMenuDataHeader:
 .MenuData2:
 	db $80 ; flags
 	db 3 ; items
-	db "TicketNaranja@"
-	db "Viej Map Mar@"
+	db "Nara-Ticket@"
+	db "Mapa Viejo@"
 	db "Cancelar@"
 
 ThreeTicketsMenuDataHeader:
@@ -178,9 +178,9 @@ ThreeTicketsMenuDataHeader:
 .MenuData2:
 	db $80 ; flags
 	db 4 ; items
-	db "TicketNaranja@"
-	db "TicketMístico@"
-	db "Viej Map Mar@"
+	db "Nara-Ticket@"
+	db "Misti-Ticket@"
+	db "Mapa Viejo@"
 	db "Cancelar@"
 
 SeagallopFerryDepartureScript:
@@ -240,7 +240,7 @@ SeagallopFerryGiveOrangeTicketText:
 	done
 
 SeagallopFerryOrangeTicketQuestionText:
-	text "Ese Ticket Naranja"
+	text "Ese Nara-Ticket"
 	line "sirve para viajar"
 	cont "a Isla Shamouti."
 
@@ -251,7 +251,7 @@ SeagallopFerryOrangeTicketQuestionText:
 
 SeagallopFerryMysticTicketQuestionText:
 	text "¡Oh! ¡Es un"
-	line "Ticket Místico!"
+	line "Misti-Ticket!"
 	cont "¡Qué rareza!"
 
 	para "Te llevaremos a"

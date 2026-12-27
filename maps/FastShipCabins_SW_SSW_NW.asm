@@ -59,7 +59,8 @@ GenericTrainerBeautyCassie:
 
 	para "Pero este viaje en"
 	line "el S.S. Aqua es"
-	cont "muy corto."
+	cont "muy corto para"
+	cont "llorar."
 	done
 
 TrainerGuitaristmClyde:
@@ -147,8 +148,9 @@ Bug_catcherKenBeatenText:
 	done
 
 RichBoyWinstonSeenText:
-	text "No creo que hayas"
-	line "pagado tu ticket."
+	text "¡Es imposible que"
+	line "puedas pagarte un"
+	cont "ticket!"
 
 	para "¡Aquí tenemos a un"
 	line "polizón!"
