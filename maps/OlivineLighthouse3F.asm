@@ -117,9 +117,9 @@ OlivineLighthouse3FBattleGirlEmy:
 	done
 
 .SeenText:
-	text "¡A través de mis"
-	line "Paracontacto,"
-	cont "ataco! ¡Kii-yaah!"
+	text "¡Mi Paracontacto"
+	line "me protege al"
+	cont "atacar! ¡Kii-yaah!"
 	done
 
 .BeatenText:

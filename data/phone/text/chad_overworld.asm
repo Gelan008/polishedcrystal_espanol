@@ -7,17 +7,25 @@ ChadAskNumber1Text:
 	line "investigador como"
 	cont "el Prof. Oak."
 
-	para "¿Me das tu número?"
-	line "¡Podemos hablar"
-	cont "del Prof. Oak y"
-	cont "será genial!"
+	para "¿Me das tu número"
+	line "de teléfono?"
+
+	para "Podríamos hablar"
+	line "del Prof. Oak."
+
+	para "¡Seguro que nos lo"
+	line "pasamos genial!"
 	done
 
 ChadAskNumber2Text:
-	text "¿Me das tu número?"
-	line "¡Podemos hablar"
-	cont "del Prof. Oak y"
-	cont "será genial!"
+	text "¿Me das tu número"
+	line "de teléfono?"
+
+	para "Podríamos hablar"
+	line "del Prof. Oak."
+
+	para "¡Seguro que nos lo"
+	line "pasamos genial!"
 	done
 
 ChadNumberAcceptedText:

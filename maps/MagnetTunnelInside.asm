@@ -330,10 +330,12 @@ MagnetTunnelInsideEngineerText1:
 	done
 
 MagnetTunnelInsideEngineerText2:
-	text "Al construir el"
-	line "túnel, los #mon"
-	cont "de tipo Eléctrico"
-	cont "se duplicaron."
+	text "Desde que empezó"
+	line "la obra del túnel,"
+	cont "los #mon de"
+	cont "tipo Eléctrico de"
+	cont "la zona son más"
+	cont "del doble."
 	done
 
 MagnetTunnelInsideScientistText:

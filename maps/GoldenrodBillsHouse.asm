@@ -463,7 +463,7 @@ BillsGrandpaGrowlitheText:
 BillsGrandpaPichuText:
 	text "¿Conoces al famoso"
 	line "#mon amarillo"
-	cont "y mejillas rojas?"
+	cont "de mejillas rojas?"
 
 	para "Me encantaría ver"
 	line "su aspecto antes"

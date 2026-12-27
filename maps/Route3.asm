@@ -59,6 +59,9 @@ GenericTrainerYoungsterJimmy:
 
 	text "Llevo pantalón"
 	line "corto todo el año."
+
+	para "Es mi filosofía de"
+	line "la moda."
 	done
 
 .SeenText:
@@ -112,6 +115,9 @@ GenericTrainerFirebreatherBurt:
 	text "¡Soy el mejor"
 	line "tragafuegos de"
 	cont "Kanto!"
+
+	para "Pero no el mejor"
+	line "entrenador…"
 	done
 
 .SeenText:
@@ -126,8 +132,9 @@ GenericTrainerFirebreatherBurt:
 GenericTrainerBlackbeltManford:
 	generictrainer BLACKBELT_T, MANFORD, EVENT_BEAT_BLACKBELT_MANFORD, .SeenText, .BeatenText
 
-	text "¡Tienes un gran"
-	line "maestro!"
+	text "¡Seguro que te"
+	line "entrenó un maestro"
+	cont "famoso!"
 	done
 
 .SeenText:
@@ -142,8 +149,11 @@ GenericTrainerBlackbeltManford:
 GenericTrainerBlackbeltAnder:
 	generictrainer BLACKBELT_T, ANDER, EVENT_BEAT_BLACKBELT_ANDER, .SeenText, .BeatenText
 
-	text "¿Vienes de Johto?"
-	line "¡Qué tenaz!"
+	text "¿Has venido desde"
+	line "Johto?"
+
+	para "¡Debes de ser muy"
+	line "tenaz!"
 	done
 
 .SeenText:
@@ -176,18 +186,27 @@ GenericTrainerHikerBruce:
 GenericTrainerHikerDwight:
 	generictrainer HIKER, DWIGHT, EVENT_BEAT_HIKER_DWIGHT, .SeenText, .BeatenText
 
-	text "¡Saludar es lo"
-	line "mejor de la"
-	cont "montaña!"
+	text "Saludar a alguien"
+	line "que no conoces…"
+
+	para "¡Eso es lo mejor"
+	line "de la montaña!"
 	done
 
 .SeenText:
-	text "¡Paz en la"
-	line "montaña!"
+	text "¡Paz!"
+
+	para "Al toparte con lo"
+	line "desconocido en la"
+	cont "montaña,"
+
+	para "solo quieres paz,"
+	line "¿verdad?"
 	done
 
 .BeatenText:
-	text "¡Paz!"
+	text "¡Paz, aunque haya"
+	line "perdido!"
 	done
 
 GenericTrainerAceDuoZacandjen1:
@@ -198,28 +217,37 @@ GenericTrainerAceDuoZacandjen1:
 	done
 
 .SeenText:
-	text "Zac: ¿Nos retas?"
-	line "Tienes valor."
+	text "Zac: ¿En serio nos"
+	line "quieres retar?"
+
+	para "Para tu edad,"
+	line "tienes mucho"
+	cont "valor."
 	done
 
 .BeatenText:
-	text "Zac: Eres bueno…"
+	text "Zac: No ibas de"
+	line "farol…"
 	done
 
 GenericTrainerAceDuoZacandjen2:
 	generictrainer ACE_DUO, ZACANDJEN2, EVENT_BEAT_ACE_DUO_ZAC_AND_JEN, .SeenText, .BeatenText
 
-	text "Jen: Llegarás muy"
-	line "lejos."
+	text "Jen: Tengo ganas"
+	line "de ver hasta dónde"
+	cont "llegarás."
 	done
 
 .SeenText:
-	text "Jen: ¿Nos retas?"
-	line "¡Genial!"
+	text "Jen: ¿Eh? ¿Quieres"
+	line "enfrentarte a"
+	cont "nosotros? ¡Genial!"
 	done
 
 .BeatenText:
-	text "Jen: ¡Qué fuerza!"
+	text "Jen: Eres mucho"
+	line "más fuerte de lo"
+	cont "que pensaba."
 	done
 
 Route3MeteoriteText:

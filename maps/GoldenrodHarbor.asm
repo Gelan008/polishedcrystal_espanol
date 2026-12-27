@@ -351,8 +351,8 @@ SwimmerfKatieSeenText:
 
 SwimmerfKatieBeatenText:
 	text "Perdí…"
-	line "Ahora me siento"
-	cont "azul…"
+	line "Ahora estoy de"
+	cont "bajón…"
 	done
 
 SwimmermJamesSeenText:

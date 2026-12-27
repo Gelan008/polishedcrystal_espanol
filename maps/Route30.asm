@@ -192,8 +192,13 @@ TrainerYoungsterJoey:
 GenericTrainerYoungsterMikey:
 	generictrainer YOUNGSTER, MIKEY, EVENT_BEAT_YOUNGSTER_MIKEY, YoungsterMikeySeenText, YoungsterMikeyBeatenText
 
-	text "Lucharé contra más"
-	line "gente y mejoraré."
+	text "Cuesta mucho ser"
+	line "un buen"
+	cont "entrenador."
+
+	para "Voy a luchar con"
+	line "más gente para"
+	cont "mejorar."
 	done
 
 GenericTrainerBug_catcherDon:
@@ -254,8 +259,11 @@ YoungsterJoey1AfterText:
 	done
 
 YoungsterMikeySeenText:
-	text "¿Eres entrenador?"
-	line "¡Pues a luchar!"
+	text "Eres entrenador"
+	line "#mon, ¿verdad?"
+
+	para "¡Pues tienes que"
+	line "luchar!"
 	done
 
 YoungsterMikeyBeatenText:

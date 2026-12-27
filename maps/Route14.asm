@@ -73,8 +73,9 @@ PokefanmCarterBeatenText:
 GenericTrainerBird_keeperRoy:
 	generictrainer BIRD_KEEPER, ROY, EVENT_BEAT_BIRD_KEEPER_ROY, Bird_keeperRoySeenText, Bird_keeperRoyBeatenText
 
-	text "¿Tus #mon"
-	line "saben Vuelo?"
+	text "Tienes #mon"
+	line "que saben usar la"
+	cont "MO Vuelo, ¿verdad?"
 	cont "¡Qué envidia!"
 	done
 
@@ -178,8 +179,9 @@ GenericTrainerTeacherClarice:
 	done
 
 .SeenText:
-	text "¡Que empiece el"
-	line "duelo #mon!"
+	text "¡Muy bien, que"
+	line "empiece el duelo"
+	cont "#mon!"
 	done
 
 .BeatenText:

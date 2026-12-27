@@ -337,7 +337,8 @@ BuenaPhoneCompanyVacationText:
 BuenaPhoneBenAndFernText:
 	text "¿Sabías que Ben y"
 	line "Nando hablan horas"
-	cont "sobre qué música"
+	cont "por teléfono sobre"
+	cont "qué música #mon"
 	cont "poner cada día?"
 
 	para "Una vez se le pegó"

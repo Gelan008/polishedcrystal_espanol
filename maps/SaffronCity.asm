@@ -244,8 +244,9 @@ SaffronCitySilphEmployeeText:
 	cont "mítico del aire."
 
 	para "Qué tiene que ver"
-	line "eso y la empresa,"
-	cont "no tengo ni idea."
+	line "eso con la"
+	cont "empresa, no tengo"
+	cont "ni idea."
 	done
 
 SaffronCitySignText:

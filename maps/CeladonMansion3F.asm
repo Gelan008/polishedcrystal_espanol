@@ -226,5 +226,5 @@ CeladonMansion3FGameProgramText:
 
 CeladonMansion3FAreYouSureText:
 	text "¿Seguro?"
-	line "¡Podría crashear!"
+	line "¡Podría colgarse!"
 	done

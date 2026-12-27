@@ -147,9 +147,14 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 .ShellderText:
 	text "Nombre: Shellder"
 
-	para "Cambia de forma al"
-	line "morder a Slowpoke"
-	cont "y coevolucionan."
+	para "Cambia mucho de"
+	line "forma al morder a"
+	cont "Slowpoke para"
+	cont "coevolucionar,"
+
+	para "pero no se"
+	line "considera una"
+	cont "evolución propia."
 	done
 
 .KrabbyText:
@@ -181,10 +186,13 @@ FuchsiaAquarium1FStaryuSign:
 .StaryuText:
 	text "Nombre: Staryu"
 
-	para "En las series de"
-	line "héroes usan"
-	cont "poderes que"
-	cont "emulan su gema."
+	para "Una popular serie"
+	line "infantil de"
+	cont "ciencia ficción"
+
+	para "tiene superhéroes"
+	line "con poderes que"
+	cont "imitan su gema."
 	done
 
 FuchsiaAquarium2FPosterText:
@@ -234,12 +242,12 @@ FuchsiaAquarium2FPokefanMScript:
 	done
 
 FuchsiaAquarium2FPokefanFText:
-	text "Que se fuera el"
-	line "Guarda fue una"
-	cont "bendición oculta."
+	text "No hay mal que por"
+	line "bien no venga."
 
-	para "¡Ahora tenemos"
-	line "este gran acuario!"
+	para "El Guarda se fue,"
+	line "¡y ahora tenemos"
+	cont "este gran acuario!"
 	done
 
 FuchsiaAquarium2FLassScript:

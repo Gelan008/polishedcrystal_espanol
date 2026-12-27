@@ -201,9 +201,11 @@ GenericTrainerSchoolboyNate:
 GenericTrainerSchoolboyRicky:
 	generictrainer SCHOOLBOY, RICKY, EVENT_BEAT_SCHOOLBOY_RICKY, SchoolboyRickySeenText, SchoolboyRickyBeatenText
 
-	text "Leí en el diario"
-	line "que hay 4 paneles"
-	cont "de piedra allí."
+	text "Leí en una revista"
+	line "#mon que hay"
+	cont "cuatro paneles de"
+	cont "piedra en esas"
+	cont "ruinas."
 	done
 
 FastShipB1FSailorBlocksRightMovement:

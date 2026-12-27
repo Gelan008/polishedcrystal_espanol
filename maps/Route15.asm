@@ -29,8 +29,9 @@ Route15_MapScriptHeader:
 GenericTrainerTeacherColette:
 	generictrainer TEACHER_F, COLETTE, EVENT_BEAT_TEACHER_COLETTE, TeacherColetteSeenText, TeacherColetteBeatenText
 
-	text "De joven solía"
-	line "olvidar muchas"
+	text "Antes de ser"
+	line "profesora, solía"
+	cont "olvidar muchas"
 	cont "cosas."
 	done
 
@@ -81,9 +82,11 @@ GenericTrainerSchoolgirlFaith:
 GenericTrainerPokefanfBoone:
 	generictrainer POKEFANF, BOONE, EVENT_BEAT_POKEFANF_BOONE, PokefanfBooneSeenText, PokefanfBooneBeatenText
 
-	text "Luchando ves"
-	line "#mon nuevos."
-	cont "¡Es genial!"
+	text "Al luchar, ves"
+	line "#mon que nunca"
+	cont "habías visto."
+
+	para "¡Es genial!"
 	done
 
 GenericTrainerPokefanfEleanor:
@@ -118,9 +121,12 @@ TeacherColetteBeatenText:
 	done
 
 TeacherHillarySeenText:
-	text "Con sol, los niños"
-	line "quieren jugar más"
-	cont "que estudiar."
+	text "Cuando hace sol,"
+	line "creo que los niños"
+
+	para "prefieren jugar en"
+	line "el patio a estar"
+	cont "estudiando."
 	done
 
 TeacherHillaryBeatenText:

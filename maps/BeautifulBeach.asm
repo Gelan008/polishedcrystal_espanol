@@ -98,9 +98,9 @@ GenericTrainerTamerVince:
 	done
 
 .SeenText:
-	text "¡Mi espíritu"
-	line "rugidor nunca"
-	cont "será domado!"
+	text "¡Nadie domará"
+	line "jamás mi espíritu"
+	cont "salvaje!"
 	done
 
 .BeatenText:

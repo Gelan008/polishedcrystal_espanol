@@ -22,10 +22,8 @@ CopycatsHouse1FPokefanMText:
 	line "imitar a la"
 	cont "gente."
 
-	para "Su imitación le ha"
-	line "ganado el apodo de"
-
-	para "Copiona por aquí."
+	para "Por eso aquí la"
+	line "llaman la Copiona."
 	done
 
 CopycatsHouse1FPokefanFScript:

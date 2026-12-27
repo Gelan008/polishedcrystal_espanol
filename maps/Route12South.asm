@@ -57,9 +57,10 @@ GenericTrainerFisherStephen:
 	done
 
 FisherStephenSeenText:
-	text "Me da paz pescar"
-	line "mientras escucho"
-	cont "la radio."
+	text "Qué a gusto estoy"
+	line "pescando mientras"
+	cont "oigo música en la"
+	cont "radio."
 	done
 
 FisherStephenBeatenText:
@@ -70,8 +71,9 @@ FisherStephenBeatenText:
 GenericTrainerFisherBarney:
 	generictrainer FISHER, BARNEY, EVENT_BEAT_FISHER_BARNEY, FisherBarneySeenText, FisherBarneyBeatenText
 
-	text "La energía es muy"
-	line "vital en nuestro"
+	text "Creo que la"
+	line "electricidad es lo"
+	cont "más importante del"
 	cont "día a día."
 
 	para "Por eso hubo tanto"
@@ -151,8 +153,9 @@ GenericTrainerCoupleVicandtara1:
 	done
 
 .SeenText:
-	text "Vic: ¡Voy a"
-	line "lucirme ante Tara!"
+	text "Vic: ¡Muy bien!"
+	line "¡Voy a lucirme"
+	cont "ante Tara!"
 	done
 
 .BeatenText:
@@ -163,15 +166,17 @@ GenericTrainerCoupleVicandtara1:
 GenericTrainerCoupleVicandtara2:
 	generictrainer COUPLE, VICANDTARA2, EVENT_BEAT_COUPLE_VIC_AND_TARA, .SeenText, .BeatenText
 
-	text "Tara: ¡Mi novio"
-	line "sigue siendo"
+	text "Tara: Mi novio ha"
+	line "perdido, ¡pero"
+	cont "sigue siendo"
 	cont "genial!"
 	done
 
 .SeenText:
 	text "Tara: ¡Me encanta"
-	line "ver a mi novio"
-	cont "luchar!"
+	line "la cara que pone"
+	cont "mi novio cuando"
+	cont "lucha!"
 	done
 
 .BeatenText:

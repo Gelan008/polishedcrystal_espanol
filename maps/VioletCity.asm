@@ -211,8 +211,9 @@ VioletCityCooltrainerM1Text:
 	line "entrenador?"
 
 	para "¡Si vences al"
-	line "Líder del lugar,"
-	cont "irás a la fama!"
+	line "Líder de aquí,"
+	cont "estarás listo para"
+	cont "lo grande!"
 	done
 
 VioletCityCooltrainerFText:

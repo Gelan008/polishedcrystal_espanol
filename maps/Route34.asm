@@ -423,10 +423,14 @@ OfficerfMaraScript:
 GenericTrainerBreederJulie:
 	generictrainer BREEDER, JULIE, EVENT_BEAT_BREEDER_JULIE, BreederJulieSeenText, BreederJulieBeatenText
 
-	text "La naturaleza del"
-	line "#mon marca la"
-	cont "diferencia al"
-	cont "luchar."
+	text "Uno de mis #mon"
+	line "es de naturaleza"
+	cont "Firme. Otro es de"
+	cont "naturaleza Floja."
+
+	para "Parece que eso"
+	line "influye en el"
+	cont "combate."
 	done
 
 Route34RichBoyIrvingScript:

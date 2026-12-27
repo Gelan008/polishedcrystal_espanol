@@ -5,19 +5,28 @@ BethAskNumber1Text:
 	para "¡Se te da muy"
 	line "bien combatir!"
 
-	para "Luchar contra ti"
-	line "me hará mejorar."
+	para "Tenemos que luchar"
+	line "otra vez."
 
-	para "¿Me das tu número"
-	line "de teléfono?"
+	para "Si reto a gente"
+	line "tan fuerte como"
+	cont "tú, creo que yo"
+	cont "también mejoraré."
+
+	para "¿Qué me dices?"
+	line "¿Me das tu número"
+	cont "de teléfono?"
 	done
 
 BethAskNumber2Text:
-	text "Luchar contra ti"
-	line "me hará mejorar."
+	text "Si reto a gente"
+	line "tan fuerte como"
+	cont "tú, creo que yo"
+	cont "también mejoraré."
 
-	para "¿Me das tu número"
-	line "de teléfono?"
+	para "¿Qué me dices?"
+	line "¿Me das tu número"
+	cont "de teléfono?"
 	done
 
 BethNumberAcceptedText:

@@ -59,14 +59,14 @@ BattleFactory1FContinueChallenge:
 .LeftWithoutSaving2:
 	opentext
 	writethistext
-		text "¡Disculpe!"
-		line "No guardó la"
+		text "¡Disculpa!"
+		line "No guardaste la"
 		cont "partida antes de"
 		cont "salir de la Sala"
 		cont "de Batalla."
 
 		para "Lo lamento mucho,"
-		line "pero su desafío"
+		line "pero tu desafío"
 		cont "se declarará no"
 		cont "válido."
 		done
@@ -103,7 +103,7 @@ Script_CommitBattleFactoryResult:
 .WeHopeToServeYouAgain:
 	writethistext
 		text "Esperamos volver"
-		line "a verle."
+		line "a verte."
 		done
 	waitbutton
 	endtext
@@ -220,7 +220,7 @@ BattleFactory1FReceptionistScript:
 	ifequal $2, .Explanation
 	writethistext
 		text "Esperamos volver"
-		line "a verle."
+		line "a verte."
 		prompt
 	endtext
 

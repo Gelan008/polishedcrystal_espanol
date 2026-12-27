@@ -72,8 +72,8 @@ SailorKentFinalText:
 	line "ya está bien."
 
 	para "¡La Farmacia de"
-	line "Orquídea honró"
-	cont "a su gran fama!"
+	line "Orquídea ha hecho"
+	cont "honor a su fama!"
 	done
 
 LassConnieSeenText:

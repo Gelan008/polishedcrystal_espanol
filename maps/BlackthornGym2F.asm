@@ -59,7 +59,7 @@ BlackthornGym2FBoulders:
 	jumpthistext
 
 	text "¡La roca cayó"
-	line "hacia abajo!"
+	line "al piso inferior!"
 	done
 
 GenericTrainerCooltrainermCody:

@@ -41,10 +41,15 @@ Route26SetUpPaletteSwap:
 GenericTrainerDragonTamerKazu:
 	generictrainer DRAGON_TAMER, KAZU, EVENT_BEAT_DRAGON_TAMER_KAZU, DragonTamerKazuSeenText, DragonTamerKazuBeatenText
 
-	text "El Alto Mando es"
-	line "más duro que los"
-	cont "Líderes. ¡Debo"
-	cont "entrenar más!"
+	text "Va a costar ganar"
+	line "en la Liga."
+	cont "Necesito entrenar"
+	cont "más."
+
+	para "Dicen que el Alto"
+	line "Mando de la Liga"
+	cont "es más duro que"
+	cont "los Líderes."
 	done
 
 TrainerCooltrainermGaven1:
@@ -135,9 +140,13 @@ TrainerCooltrainermGaven1:
 GenericTrainerCooltrainerfJoyce:
 	generictrainer COOLTRAINERF, JOYCE, EVENT_BEAT_COOLTRAINERF_JOYCE, CooltrainerfJoyceSeenText, CooltrainerfJoyceBeatenText
 
-	text "Vencí a 8 Líderes,"
-	line "pero la próxima"
-	cont "vez lo daré todo."
+	text "Vencí a ocho"
+	line "Líderes, así que"
+	cont "me confié."
+
+	para "La próxima vez"
+	line "tendré que"
+	cont "esforzarme más."
 	done
 
 TrainerCooltrainerfBeth1:
@@ -237,10 +246,13 @@ GenericTrainerPsychicRichard:
 GenericTrainerBattleGirlRonda:
 	generictrainer BATTLE_GIRL, RONDA, EVENT_BEAT_BATTLE_GIRL_RONDA, BattleGirlRondaSeenText, BattleGirlRondaBeatenText
 
-	text "¡Por aquí pasan"
-	line "los más fuertes y"
-	cont "puedo luchar con"
-	cont "todos!"
+	text "Por aquí pasan"
+	line "algunos de los"
+	cont "entrenadores más"
+	cont "fuertes del mundo."
+
+	para "¡Y puedo luchar"
+	line "contra todos!"
 	done
 
 GenericTrainerFisherScott:
@@ -295,10 +307,12 @@ CooltrainermGavenAfterText:
 	done
 
 CooltrainerfJoyceSeenText:
-	text "Si llegaste tan"
+	text "Si has llegado tan"
 	line "lejos, debes de"
-	cont "ser fuerte. ¡A"
-	cont "luchar!"
+	cont "ser fuerte."
+
+	para "¡Voy a darlo todo"
+	line "en este combate!"
 	done
 
 CooltrainerfJoyceBeatenText:

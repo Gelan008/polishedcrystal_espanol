@@ -98,9 +98,11 @@ JackKnockOffTriviaText:
 	text "¿Sabías que…?"
 
 	para "Si el rival lleva"
-	line "un objeto y usas"
-	cont "Desarme, ¡hará más"
-	cont "daño!"
+	line "un objeto que se"
+	cont "le pueda quitar,"
+
+	para "¡tu Desarme hará"
+	line "más daño!"
 	done
 
 JackEarthquakeTriviaText:

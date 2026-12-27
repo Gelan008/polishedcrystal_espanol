@@ -27,16 +27,17 @@ AlanLostAMonText:
 
 AlanBattleRematchText:
 	text "¡He estudiado"
-	line "mucho y he"
-	cont "mejorado!"
+	line "mucho desde aquel"
+	cont "día y he mejorado"
+	cont "un montón!"
 
 	para "Estoy en"
 	line ""
 	text_ram wStringBuffer5
 	text "."
 
-	para "¿Echamos un"
-	line "combate?"
+	para "¿Puedes venir a"
+	line "echar un combate?"
 	done
 
 AlanHangUpText:

@@ -92,14 +92,15 @@ LavRadioTower1FSuperNerd2Script:
 	text "¡Hola! ¡Soy el"
 	line "Director Musical!"
 
-	para "¿? Tu #gear no"
-	line "puede sintonizar"
+	para "¿Eh? Tu #gear"
+	line "no puede"
+	cont "sintonizar"
 	cont "mi música. ¡Vaya!"
 
 	para "Si consigues una"
 	line "Tarj. Expansión,"
 	cont "podrás oírla."
-	cont "¡A qué esperas!"
+	cont "¿A qué esperas?"
 	done
 
 LavRadioTower1FReceptionistText:

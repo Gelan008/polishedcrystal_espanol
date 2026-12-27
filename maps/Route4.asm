@@ -42,10 +42,17 @@ GenericTrainerLassJennifer:
 GenericTrainerBird_keeperHank:
 	generictrainer BIRD_KEEPER, HANK, EVENT_BEAT_BIRD_KEEPER_HANK, Bird_keeperHankSeenText, Bird_keeperHankBeatenText
 
-	text "Saca a tu #mon"
-	line "primero y cámbialo"
-	cont "luego para ganar"
-	cont "experiencia."
+	text "Si quieres"
+	line "entrenar a un"
+	cont "#mon en"
+	cont "concreto,"
+
+	para "sácalo el primero"
+	line "y cámbialo al"
+	cont "momento."
+
+	para "Así es como se"
+	line "hace."
 	done
 
 GenericTrainerPicnickerHope:
@@ -152,8 +159,10 @@ YoungsterOliverBeatenText:
 	done
 
 LassJenniferSeenText:
-	text "¡Lucho para estar"
-	line "con mis #mon!"
+	text "Lucho siempre que"
+	line "puedo, solo para"
+	cont "estar con mis"
+	cont "#mon."
 	done
 
 LassJenniferBeatenText:
@@ -173,6 +182,8 @@ Bird_keeperHankBeatenText:
 PicnickerHopeSeenText:
 	text "¡Presiento que hoy"
 	line "puedo ganar!"
+
+	para "¡A ver si acierto!"
 	done
 
 PicnickerHopeBeatenText:

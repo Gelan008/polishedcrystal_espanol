@@ -40,8 +40,12 @@ GenericTrainerHikerJim:
 GenericTrainerPokefanmRobert:
 	generictrainer POKEFANM, ROBERT, EVENT_BEAT_POKEFANM_ROBERT, PokefanmRobertSeenText, PokefanmRobertBeatenText
 
-	text "¡No me olvidaré"
-	line "de esto!"
+	text "Mira cómo has"
+	line "dejado a mis"
+	cont "#mon…"
+
+	para "No me olvidaré"
+	line "de esto…"
 	done
 
 GenericTrainerHexManiacAmy:

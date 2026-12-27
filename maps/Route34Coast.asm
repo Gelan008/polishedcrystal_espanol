@@ -125,8 +125,11 @@ GenericTrainerSwimmerfNatalia:
 GenericTrainerFisherFrancis:
 	generictrainer FISHER, FRANCIS, EVENT_BEAT_FISHER_FRANCIS, .SeenText, .BeatenText
 
-	text "Solo quiero pescar"
-	line "y estar a gusto."
+	text "Me da igual ganar"
+	line "o perder."
+
+	para "Solo quiero pescar"
+	line "y pasarlo bien."
 	done
 
 .SeenText:

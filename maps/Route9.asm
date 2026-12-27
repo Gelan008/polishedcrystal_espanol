@@ -27,9 +27,13 @@ Route9_MapScriptHeader:
 GenericTrainerCamperDean:
 	generictrainer CAMPER, DEAN, EVENT_BEAT_CAMPER_DEAN, CamperDeanSeenText, CamperDeanBeatenText
 
-	text "Mis #mon se"
-	line "debilitaron. Iré a"
-	cont "curarlos."
+	text "Hirieron a mis"
+	line "#mon antes de"
+	cont "entrar en el Túnel"
+	cont "Roca."
+
+	para "Los llevaré ya a"
+	line "un Centro #mon."
 	done
 
 GenericTrainerPicnickerHeidi:
@@ -50,8 +54,10 @@ GenericTrainerCamperSid:
 GenericTrainerPicnickerEdna:
 	generictrainer PICNICKER, EDNA, EVENT_BEAT_PICNICKER_EDNA, PicnickerEdnaSeenText, PicnickerEdnaBeatenText
 
-	text "Cuidar el medio"
-	line "ambiente es vital."
+	text "Ahorrar energía es"
+	line "importante, pero"
+	cont "cuidar el medio"
+	cont "ambiente es vital."
 	done
 
 GenericTrainerHikerTim:
@@ -79,8 +85,10 @@ CamperDeanBeatenText:
 	done
 
 PicnickerHeidiSeenText:
-	text "Ir de pícnic es"
-	line "muy divertido."
+	text "¿Has ido alguna"
+	line "vez de pícnic?"
+
+	para "¡Es muy divertido!"
 	done
 
 PicnickerHeidiBeatenText:

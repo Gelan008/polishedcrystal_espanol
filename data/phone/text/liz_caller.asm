@@ -26,7 +26,7 @@ LizDefeatedMonText:
 
 LizLostAMonText:
 	text "¡Y, y… eh…!"
-	line "Vimos a un lindo"
+	line "Vimos un precioso"
 	cont ""
 	text_ram wStringBuffer4
 	text "."

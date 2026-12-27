@@ -33,8 +33,9 @@ GenericTrainerBird_keeperBob:
 	done
 
 Bird_keeperBorisSeenText:
-	text "¡Busca #mon en"
-	line "la hierba!"
+	text "Si buscas #mon,"
+	line "tienes que mirar"
+	cont "en la hierba alta."
 	done
 
 Bird_keeperBorisBeatenText:

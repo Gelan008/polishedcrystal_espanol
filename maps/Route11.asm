@@ -33,11 +33,16 @@ GenericTrainerYoungsterOwen:
 
 	text "Luché limpio y"
 	line "con honor."
+
+	para "No me arrepiento"
+	line "de nada."
 	done
 
 YoungsterOwenSeenText:
-	text "¡Luchemos limpio"
-	line "con los #mon!"
+	text "En #mon no se"
+	line "hacen trampas."
+
+	para "¡Luchemos limpio!"
 	done
 
 YoungsterOwenBeatenText:
@@ -97,7 +102,10 @@ PsychicHermanBeatenText:
 GenericTrainerPsychicFidel:
 	generictrainer PSYCHIC_T, FIDEL, EVENT_BEAT_PSYCHIC_FIDEL, PsychicFidelSeenText, PsychicFidelBeatenText
 
-	text "Tienes poder pues"
+	text "La fuerza de la"
+	line "convicción…"
+
+	para "Eres fuerte porque"
 	line "crees en tus"
 	cont "#mon."
 	done
@@ -159,8 +167,10 @@ GenericTrainerEngineerCamden:
 	done
 
 .SeenText:
-	text "¡Hice Ingeniería"
-	line "en Azulona!"
+	text "¡Estudié"
+	line "Ingeniería en la"
+	cont "Universidad"
+	cont "Azulona!"
 	done
 
 .BeatenText:

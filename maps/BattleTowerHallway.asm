@@ -67,7 +67,7 @@ BattleTowerHallwayEnterScene:
 	end
 
 .PleaseStepThisWayText:
-	text "Pase por aquí,"
+	text "Pasa por aquí,"
 	line "por favor."
 	done
 

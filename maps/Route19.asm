@@ -60,12 +60,14 @@ Route19ClearRocks:
 GenericTrainerSwimmerfDawn:
 	generictrainer SWIMMERF, DAWN, EVENT_BEAT_SWIMMERF_DAWN, SwimmerfDawnSeenText, SwimmerfDawnBeatenText
 
-	text "Se nada fácil"
-	line "hasta las Islas"
-	cont "Espuma…"
+	text "De Fucsia a las"
+	line "Islas Espuma se"
+	cont "llega nadando en"
+	cont "un momento…"
 
-	para "¡Mi novio es un"
-	line "quejica!"
+	para "¡Vaya con mi"
+	line "novio, tan machote"
+	cont "y es un quejica!"
 	done
 
 GenericTrainerSwimmermTucker:
@@ -96,9 +98,13 @@ GenericTrainerSwimmermHarold:
 GenericTrainerCosplayerBrooke:
 	generictrainer COSPLAYER, BROOKE, EVENT_BEAT_COSPLAYER_BROOKE, CosplayerBrookeSeenText, CosplayerBrookeBeatenText
 
-	text "¡Hice este disfraz"
-	line "y lo llevo a todas"
-	cont "partes!"
+	text "Hice este traje"
+	line "para una fiesta de"
+	cont "disfraces,"
+
+	para "¡pero me gusta"
+	line "tanto que lo llevo"
+	cont "a todas partes!"
 	done
 
 Route19Fisher1Script:

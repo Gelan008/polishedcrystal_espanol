@@ -35,9 +35,11 @@ Route6SetUpPaletteSwap:
 GenericTrainerPokefanmRex:
 	generictrainer POKEFANM, REX, EVENT_BEAT_POKEFANM_REX, PokefanmRexSeenText, PokefanmRexBeatenText
 
-	text "¡Mira mi Phanpy!"
-	line "¿A que te derrite"
-	cont "el corazón?"
+	text "¡Mira qué monada"
+	line "de Phanpy!"
+
+	para "¿A que te derrite"
+	line "el corazón?"
 	done
 
 PokefanmRexSeenText:
@@ -53,10 +55,11 @@ PokefanmRexBeatenText:
 GenericTrainerPokefanmAllan:
 	generictrainer POKEFANM, ALLAN, EVENT_BEAT_POKEFANM_ALLAN, PokefanmAllanSeenText, PokefanmAllanBeatenText
 
-	text "¡Mira mi"
-	line "Teddiursa! ¿A que"
-	cont "te derrite el"
-	cont "corazón?"
+	text "¡Mira qué monada"
+	line "de Teddiursa!"
+
+	para "¿A que te derrite"
+	line "el corazón?"
 	done
 
 PokefanmAllanSeenText:

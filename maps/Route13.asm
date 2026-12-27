@@ -79,8 +79,9 @@ GenericTrainerPicnickerGinger:
 	generictrainer PICNICKER, GINGER, EVENT_BEAT_PICNICKER_GINGER, .SeenText, .BeatenText
 
 	text "¡Puedes hablar con"
-	line "los #mon"
-	cont "silbando!"
+	line "los #mon con"
+	cont "silbidos en vez de"
+	cont "palabras!"
 	done
 
 .SeenText:
@@ -151,8 +152,9 @@ GenericTrainerCamperTanner:
 GenericTrainerPicnickerPiper:
 	generictrainer PICNICKER, PIPER, EVENT_BEAT_PICNICKER_PIPER, .SeenText, .BeatenText
 
-	text "Pensé que podría"
-	line "ganarte."
+	text "Por tu forma de"
+	line "andar, pensé que"
+	cont "podría ganarte."
 	done
 
 .SeenText:
@@ -223,7 +225,10 @@ PokefanmAlexBeatenText:
 GenericTrainerPokefanmJoshua:
 	generictrainer POKEFANM, JOSHUA, EVENT_BEAT_POKEFANM_JOSHUA, PokefanmJoshuaSeenText, PokefanmJoshuaBeatenText
 
-	text "Pikachu sigue"
+	text "Parece que tienes"
+	line "muchos #mon,"
+
+	para "pero Pikachu sigue"
 	line "siendo el mejor."
 	done
 

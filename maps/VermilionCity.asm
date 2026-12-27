@@ -298,8 +298,9 @@ LawrenceIntroText:
 	line "título de Campeón"
 	cont "de la Liga?"
 
-	para "…Vaya, qué engaño"
-	line "de apariencias."
+	para "…Vaya, las"
+	line "apariencias"
+	cont "engañan."
 
 	para "Los #mon"
 	line "legendarios son mi"

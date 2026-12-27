@@ -268,7 +268,8 @@ FuchsiaAquarium1FSchoolboyText:
 FuchsiaAquarium1FFisherText:
 	text "Aquí veo #mon"
 	line "que jamás he"
-	cont "podido pescar."
+	cont "podido atrapar"
+	cont "solo pescando."
 	done
 
 FuchsiaAquarium1FAromaLadyText:

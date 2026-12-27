@@ -880,6 +880,9 @@ YoungsterGordonSeenText:
 	text "¡Encontré buenos"
 	line "#mon en la"
 	cont "hierba!"
+
+	para "¡Creo que con"
+	line "ellos me bastará!"
 	done
 
 YoungsterGordonBeatenText:

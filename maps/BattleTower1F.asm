@@ -65,13 +65,13 @@ BattleTower1FContinueChallenge:
 .LeftWithoutSaving2:
 	opentext
 	writethistext
-		text "¡Disculpe!"
-		line "No guardó la"
+		text "¡Disculpa!"
+		line "No guardaste la"
 		cont "partida antes de"
 		cont "salir."
 
 		para "Lo siento mucho,"
-		line "pero su desafío"
+		line "pero tu desafío"
 		cont "será declarado"
 		cont "inválido."
 		done
@@ -109,7 +109,7 @@ Script_CommitBattleTowerResult:
 .WeHopeToServeYouAgain:
 	writethistext
 		text "Esperamos volver"
-		line "a verle."
+		line "a verte."
 		done
 	waitbutton
 	endtext
@@ -222,7 +222,7 @@ BattleTower1FReceptionistScript:
 	ifequal $2, .Explanation
 	writethistext
 		text "Esperamos volver"
-		line "a verle."
+		line "a verte."
 		prompt
 	endtext
 
@@ -371,10 +371,9 @@ Text_BattleTowerCooltrainerF:
 	done
 
 Text_BattleTowerGranny:
-	text "Es una tarea ruda"
-	line "el no poder usar"
-	cont "objetos en"
-	cont "combate."
+	text "Es muy duro no"
+	line "poder usar objetos"
+	cont "en combate."
 
 	para "Hacer que tus"
 	line "#mon lleven"

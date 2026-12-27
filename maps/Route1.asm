@@ -21,27 +21,34 @@ Route1_MapScriptHeader:
 GenericTrainerSchoolboyDanny:
 	generictrainer SCHOOLBOY, DANNY, EVENT_BEAT_SCHOOLBOY_DANNY, SchoolboyDannySeenText, SchoolboyDannyBeatenText
 
-	text "Es normal luchar"
-	line "si nos cruzamos."
+	text "Entre entrenadores"
+	line "es normal luchar"
+	cont "siempre que nos"
+	cont "cruzamos."
 	done
 
 GenericTrainerSchoolboySherman:
 	generictrainer SCHOOLBOY, SHERMAN, EVENT_BEAT_SCHOOLBOY_SHERMAN, SchoolboyShermanSeenText, SchoolboyShermanBeatenText
 
-	text "Anotaré mis"
-	line "fallos."
+	text "Debería anotar"
+	line "todos mis fallos"
+	cont "de hoy."
 	done
 
 GenericTrainerCooltrainermFrench:
 	generictrainer COOLTRAINERM, FRENCH, EVENT_BEAT_COOLTRAINERM_FRENCH, CooltrainermFrenchSeenText, CooltrainermFrenchBeatenText
 
-	text "¡Gran combate!"
+	text "¡Ha sido un gran"
+	line "combate! ¿No"
+	cont "crees?"
 	done
 
 GenericTrainerCooltrainerfQuinn:
 	generictrainer COOLTRAINERF, QUINN, EVENT_BEAT_COOLTRAINERF_QUINN, CooltrainerfQuinnSeenText, CooltrainerfQuinnBeatenText
 
-	text "Se nota que has"
+	text "Qué fuerte eres."
+
+	para "Se nota que has"
 	line "entrenado duro."
 	done
 
@@ -65,7 +72,9 @@ SchoolboyShermanBeatenText:
 	done
 
 CooltrainermFrenchSeenText:
-	text "¡Buscaba a alguien"
+	text "¡Eh, tú!"
+
+	para "¡Buscaba a alguien"
 	line "como tú!"
 	done
 

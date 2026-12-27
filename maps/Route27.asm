@@ -290,11 +290,13 @@ GenericTrainerCooltrainermBlake:
 	generictrainer COOLTRAINERM, BLAKE, EVENT_BEAT_COOLTRAINERM_BLAKE, CooltrainermBlakeSeenText, CooltrainermBlakeBeatenText
 
 	text "¡Si superas este"
-	line "viaje, sabrás la"
-	cont "verdad!"
+	line "duro viaje, la"
+	cont "verdad te será"
+	cont "revelada!"
 
-	para "Je… Solo quería"
-	line "sonar guay."
+	para "Je, perdona. Solo"
+	line "quería decir algo"
+	cont "que molara."
 	done
 
 GenericTrainerAceDuoJakeandbri1:
@@ -402,11 +404,18 @@ CooltrainerfReena1Script:
 GenericTrainerCooltrainerfMegan:
 	generictrainer COOLTRAINERF, MEGAN, EVENT_BEAT_COOLTRAINERF_MEGAN, CooltrainerfMeganSeenText, CooltrainerfMeganBeatenText
 
-	text "Evolucionar hace a"
+	text "Estoy comparando"
+	line "a los #mon"
+	cont "antes y después de"
+	cont "evolucionar."
+
+	para "Evolucionar hace a"
 	line "los #mon más"
-	cont "fuertes, pero"
-	cont "aprenden ataques"
-	cont "más tarde."
+	cont "fuertes,"
+
+	para "pero así aprenden"
+	line "los ataques más"
+	cont "tarde."
 	done
 
 Route27FisherStepLeftTwiceMovement:

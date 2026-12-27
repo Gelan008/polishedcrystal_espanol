@@ -57,8 +57,9 @@ GenericTrainerPsychicGreg:
 	generictrainer PSYCHIC_T, GREG, EVENT_BEAT_PSYCHIC_GREG, PsychicGregSeenText, PsychicGregBeatenText
 
 	text "Dormir o paralizar"
-	line "son buenas"
-	cont "tácticas."
+	line "al rival son"
+	cont "buenas tácticas de"
+	cont "combate."
 	done
 
 SunnyScript:
@@ -154,6 +155,9 @@ PsychicGregSeenText:
 	text "Un #mon dormido"
 	line "no puede hacer"
 	cont "nada."
+
+	para "¡Verás qué miedo"
+	line "da eso!"
 	done
 
 PsychicGregBeatenText:
@@ -200,8 +204,10 @@ BeautyCallieBeatenText:
 	done
 
 BeautyCassandraSeenText:
-	text "¡Joven entrenador!"
-	line "¿Luchas conmigo?"
+	text "¡Eh, tú, joven"
+	line "entrenador!"
+
+	para "¿Luchas conmigo?"
 	done
 
 BeautyCassandraBeatenText:

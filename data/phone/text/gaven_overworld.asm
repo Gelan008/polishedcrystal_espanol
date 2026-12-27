@@ -4,7 +4,9 @@ GavenAskNumber1Text:
 	cont "luchaba tan duro."
 
 	para "¿Me das tu número?"
-	line "Luchemos al curar"
+
+	para "Quiero luchar otra"
+	line "vez cuando cure"
 	cont "a "
 	text_ram wStringBuffer4
 	text " y a"
@@ -13,7 +15,9 @@ GavenAskNumber1Text:
 
 GavenAskNumber2Text:
 	text "¿Me das tu número?"
-	line "Luchemos al curar"
+
+	para "Quiero luchar otra"
+	line "vez cuando cure"
 	cont "a "
 	text_ram wStringBuffer4
 	text " y a"

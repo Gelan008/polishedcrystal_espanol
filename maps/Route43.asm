@@ -147,7 +147,7 @@ Route43SightseerfScript:
 	done
 
 .SeenText:
-	text "Veamos qué tan"
+	text "Veamos cómo de"
 	line "fuertes son los"
 	cont "rivales de Johto."
 

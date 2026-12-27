@@ -209,6 +209,9 @@ GenericTrainerRoughneckTheron:
 
 	text "¿Quieres unirte a"
 	line "mi banda?"
+
+	para "¿Por qué no te"
+	line "animas?"
 	done
 
 RoughneckTheronSeenText:

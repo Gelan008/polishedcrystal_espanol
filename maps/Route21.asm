@@ -233,9 +233,13 @@ GenericTrainerBird_keeperKinsley:
 GenericTrainerBird_keeperEaston:
 	generictrainer BIRD_KEEPER, EASTON, EVENT_BEAT_BIRD_KEEPER_EASTON, .SeenText, .BeatenText
 
-	text "¿Usamos a los"
-	line "#mon o ellos"
-	cont "a nosotros?"
+	text "Creemos que usamos"
+	line "a los #mon."
+
+	para "Pero un día los"
+	line "#mon empezaron"
+	cont "a usarnos a"
+	cont "nosotros…"
 	done
 
 .SeenText:

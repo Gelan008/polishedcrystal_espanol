@@ -245,17 +245,26 @@ Route39CowgirlAnnieScript:
 GenericTrainerSailorEugene:
 	generictrainer SAILOR, EUGENE, EVENT_BEAT_SAILOR_EUGENE, SailorEugeneSeenText, SailorEugeneBeatenText
 
-	text "Mis #mon son de"
-	line "ultramar y viajan"
-	cont "siempre conmigo."
+	text "Atrapé y crie a"
+	line "mis #mon en el"
+	cont "extranjero."
+
+	para "Me acompañan en"
+	line "mis largos viajes."
 	done
 
 GenericTrainerPsychicNorman:
 	generictrainer PSYCHIC_T, NORMAN, EVENT_BEAT_PSYCHIC_NORMAN, PsychicNormanSeenText, PsychicNormanBeatenText
 
-	text "Cada #mon y"
-	line "persona tiene un"
-	cont "potencial único."
+	text "¿Sabes que cada"
+	line "#mon tiene"
+	cont "habilidades"
+	cont "distintas?"
+
+	para "Las personas"
+	line "también. Cada una"
+	cont "tiene su"
+	cont "potencial."
 	done
 
 TrainerPokefanfJaime:
@@ -336,7 +345,10 @@ PokefanMDerekText_NotBragging:
 	done
 
 PokefanfRuthSeenText:
-	text "¡Mostremos"
+	text "Qué #mon tan"
+	line "adorables."
+
+	para "¡Mostremos"
 	line "nuestros #mon"
 	cont "a la vez!"
 	done
