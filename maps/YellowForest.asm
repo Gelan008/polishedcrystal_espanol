@@ -321,8 +321,8 @@ YellowForestWalkerSeenText:
 	para "Fui Líder en"
 	line "Ciudad Malva,"
 
-	para "le cedí el puesto"
-	line "a mi hijo."
+	para "pero le cedí el"
+	line "puesto a mi hijo."
 
 	para "Ahora viajo por"
 	line "Johto mirando los"
@@ -460,7 +460,8 @@ Text_YellowForestTutorQuestion:
 
 YellowForestSuperNerdText:
 	text "El cuerpo tiene"
-	line "una proteína dicha"
+	line "una proteína"
+	cont "llamada"
 	cont "pikachurina."
 
 	para "¿Qué inspiró ese"

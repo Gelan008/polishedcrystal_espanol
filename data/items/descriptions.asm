@@ -1002,7 +1002,7 @@ SmokeBallDesc:
 
 BerserkGeneDesc:
 	text "Sube el Ataque,"
-	next "pero da confusión"
+	next "pero da confusión."
 	done
 
 LightBallDesc:
@@ -1021,8 +1021,8 @@ ThickClubDesc:
 	done
 
 LuckyPunchDesc:
-	text "Sube el ratio de"
-	next "críticos a Chansey"
+	text "Sube los críticos"
+	next "de Chansey."
 	done
 
 MetalPowderDesc:
@@ -1037,12 +1037,12 @@ QuickPowderDesc:
 
 ArmorSuitDesc:
 	text "Traje de armadura"
-	next "para un #mon"
+	next "para un #mon."
 	done
 
 AirBalloonDesc:
 	text "Evita atq tierra"
-	next "hasta que explota"
+	next "hasta que explota."
 	done
 
 AssaultVestDesc:
@@ -1071,8 +1071,8 @@ ExpertBeltDesc:
 	done
 
 FocusSashDesc:
-	text "Aguanta un K.O. si"
-	next "tiene PS al máximo"
+	text "Aguanta un K.O. a"
+	next "PS completos."
 	done
 
 GripClawDesc:
@@ -1177,17 +1177,17 @@ IcyRockDesc:
 
 ChoiceBandDesc:
 	text "Sube el Atq, pero"
-	next "limita a un mov"
+	next "limita a un mov."
 	done
 
 ChoiceScarfDesc:
 	text "Sube la Vel, pero"
-	next "limita a un mov"
+	next "limita a un mov."
 	done
 
 ChoiceSpecsDesc:
 	text "Sube el AtEsp pero"
-	next "limita a un mov"
+	next "limita a un mov."
 	done
 
 FlameOrbDesc:
@@ -1252,7 +1252,7 @@ SweetHoneyDesc:
 
 EvioliteDesc:
 	text "Sube Def. y DefEsp"
-	next "si tiene evolución"
+	next "si aún evoluciona."
 	done
 
 MuscleBandDesc:
@@ -1462,8 +1462,8 @@ IronBallDesc:
 	done
 
 RedCardDesc:
-	text "Obliga al atacante"
-	next "a cambiar al dañar"
+	text "Obliga a cambiar"
+	next "a quien lo golpee."
 	done
 
 ClearAmuletDesc:
@@ -1478,7 +1478,7 @@ MirrorHerbDesc:
 
 PunchinGloveDesc:
 	text "Sube puños y evita"
-	next "el contacto físico"
+	next "el contacto."
 	done
 
 CovertCloakDesc:
@@ -1523,7 +1523,7 @@ MintLeafDesc:
 
 BicycleDesc:
 	text "Bici plegable para"
-	next "desplazarse rápido"
+	next "ir más rápido."
 	done
 
 OldRodDesc:
@@ -1557,8 +1557,8 @@ MysteryEggDesc:
 	done
 
 SquirtBottleDesc:
-	text "Squirgadera usada"
-	next "para regar plantas"
+	text "Úsala para regar"
+	next "las plantas."
 	done
 
 GoGogglesDesc:
@@ -1568,7 +1568,7 @@ GoGogglesDesc:
 
 SecretPotionDesc:
 	text "Cura del todo a"
-	next "cualquier #mon"
+	next "cualquier #mon."
 	done
 
 RedScaleDesc:
@@ -1621,7 +1621,7 @@ ClearBellDesc:
 	done
 
 GSBallDesc:
-	text "La Ball misteriosa"
+	text "Ball misteriosa."
 	done
 
 GBCSoundsDesc:
@@ -1637,7 +1637,7 @@ BlueCardDesc:
 OrangeTicketDesc:
 MysticTicketDesc:
 	text "Ticket para el"
-	next "Ferry Carmín."
+	next "ferri de Carmín."
 	done
 
 OldSeaMapDesc:
@@ -1676,8 +1676,8 @@ OvalCharmDesc:
 	done
 
 CatchCharmDesc:
-	text "Amuleto que mejora"
-	next "la captura crítica"
+	text "Mejora la captura"
+	next "crítica."
 	done
 
 SilphScope2Desc:

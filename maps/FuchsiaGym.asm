@@ -216,7 +216,8 @@ JanineText_DisappointYou:
 	line "decepcionarte…"
 
 	para "¡Solo bromeaba!"
-	line "¡Yo soy la real!"
+	line "¡Yo soy la"
+	cont "verdadera!"
 
 	para "¡Sachiko del"
 	line "Gim. Fucsia, esa"

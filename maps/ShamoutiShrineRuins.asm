@@ -115,9 +115,10 @@ ShamoutiShrineRuinsLawrenceScript:
 	cont "los océanos."
 
 	para "Su esencia debería"
-	line "atraerlo, mas solo"
-	cont "si has dominado a"
-	cont "las tres aves:"
+	line "atraerlo, pero"
+	cont "solo si has"
+	cont "dominado a las"
+	cont "tres aves:"
 
 	para "fuego, hielo y"
 	line "rayo."

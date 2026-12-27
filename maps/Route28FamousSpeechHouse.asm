@@ -31,8 +31,8 @@ CelebrityText1:
 	line "Me has encontrado."
 
 	para "Por favor, no le"
-	line "cuentes a nadie"
-	cont "sobre mí."
+	line "hables a nadie"
+	cont "de mí."
 
 	para "Te daré esto si"
 	line "guardas el"

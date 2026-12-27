@@ -99,8 +99,8 @@ CeladonUniversityCafeteriaCoreyScript:
 	para "Claro, ya"
 	line "terminé de comer."
 
-	para "¿Estás a punto"
-	line "para el combate?"
+	para "¿Empezamos"
+	line "el combate?"
 	done
 
 .NoBattleText:

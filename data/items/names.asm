@@ -262,7 +262,7 @@ endc
 	li "Roca Suave"
 	li "Roca Helada"
 
-	li "Cin. Elegida"
+	li "Cinta Elecc."
 	li "Pañ Elección"
 	li "Gafas Elecc."
 

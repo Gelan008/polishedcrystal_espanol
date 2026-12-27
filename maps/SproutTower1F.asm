@@ -164,7 +164,7 @@ KimonoGirlMakoScript:
 	done
 
 .SeenText:
-	text "¡Madre mía!…"
+	text "¡Madre mía…!"
 	line "¿Venciste a mis"
 	cont "cinco primas?"
 

@@ -171,7 +171,8 @@ LizBugCatchingContestGossipText:
 	text "¡Escucha, escucha!"
 
 	para "¿Has jugado en el"
-	line "Concurso de Bichos"
+	line "Concurso de"
+	cont "Captura de Bichos"
 	cont "del Parque?"
 
 	para "Yo participé una"

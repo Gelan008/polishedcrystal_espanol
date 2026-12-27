@@ -59,8 +59,8 @@ Route40BattleTowerGateTwinScript:
 
 	text "Voy a entrenar a"
 	line "mis #mon para"
-	cont "estar a punto para"
-	cont "la Torre Batalla."
+	cont "poder ir a la"
+	cont "Torre Batalla."
 	done
 
 .OpenText:

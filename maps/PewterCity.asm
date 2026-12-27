@@ -258,9 +258,9 @@ PewterCityTrainerTipsText:
 	text "Pistas Entrenador"
 
 	para "Con una Cápsula"
-	line "Habilidad habrá"
-	cont "tendrás más"
-	cont "opciones de criar"
-	cont "un #mon con una"
-	cont "habilidad rara."
+	line "Habilidad tendrás"
+	cont "más opciones de"
+	cont "criar un #mon"
+	cont "con una habilidad"
+	cont "rara."
 	done

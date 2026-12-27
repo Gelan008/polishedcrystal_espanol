@@ -194,7 +194,7 @@ GoldenrodMuseum2FScientistSomeArtifactsText:
 	line "sean réplicas…"
 
 	para "Me encantaría ver"
-	line "los reales de"
+	line "los originales de"
 	cont "cerca."
 	done
 

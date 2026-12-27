@@ -70,7 +70,8 @@ _BTWinM4Text:
 
 _BTGreetingM5Text:
 	text "¡#mon a diario!"
-	line "¡Amo combatir!"
+	line "¡Me encanta"
+	cont "combatir!"
 	done
 
 _BTLossM5Text:
@@ -145,7 +146,7 @@ _BTLossM9Text:
 
 _BTWinM9Text:
 	text "¡Imposible! ¡Debe"
-	line "haber un error!"
+	line "de haber un error!"
 	done
 
 _BTGreetingM10Text:

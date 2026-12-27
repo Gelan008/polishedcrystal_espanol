@@ -34,7 +34,7 @@ GoldenrodBandHouseRocker2Text:
 	done
 
 GoldenrodBandHouseCooltrainerFText:
-	text "A cada quien le"
+	text "A cada uno le"
 	line "gusta un tipo de"
 	cont "música diferente."
 

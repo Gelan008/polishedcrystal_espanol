@@ -30,8 +30,8 @@ GenericTrainerBreederCarlene:
 	cont "Esquema,"
 
 	para "¡y luego lo crío"
-	line "para heredar el"
-	cont "movimiento!"
+	line "para que sus crías"
+	cont "lo hereden!"
 
 	para "¿A que soy listo?"
 	done

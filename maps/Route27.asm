@@ -148,7 +148,7 @@ Route27VeteranfScript:
 .SeenText:
 	text "Mis #mon llevan"
 	line "puestas unas Gafas"
-	cont "Elegidas."
+	cont "Elección."
 
 	para "Parecerán raras,"
 	line "pero aportan gran"
@@ -156,13 +156,13 @@ Route27VeteranfScript:
 	done
 
 .BeatenText:
-	text "¡Seguro que estás"
-	line "a punto para la"
+	text "¡Seguro que ya"
+	line "puedes con la"
 	cont "Liga #mon!"
 	done
 
 .AfterText1:
-	text "Las Gafas Elegidas"
+	text "Las Gafas Elección"
 	line "suben el Ataque"
 	cont "Especial al"
 	cont "#mon,"

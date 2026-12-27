@@ -46,7 +46,8 @@ PokemonJournalKarenScript:
 TrainerHouse1FReceptionistText:
 	text "¡Te damos la"
 	line "bienvenida a la"
-	cont "Casa Entrenadores!"
+	cont "Casa del"
+	cont "Entrenador!"
 
 	para "Es el sitio más"
 	line "animado de Ciudad"

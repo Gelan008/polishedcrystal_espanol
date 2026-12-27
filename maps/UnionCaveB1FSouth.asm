@@ -49,7 +49,7 @@ PokemaniacAndrewSeenText:
 	done
 
 PokemaniacAndrewBeatenText:
-	text "¡Fuera!…"
+	text "¡Fuera…!"
 	line "¡Largo de aquí!"
 	done
 

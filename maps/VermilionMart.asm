@@ -29,6 +29,6 @@ VermilionMartBeautyText:
 	line "irme de compras a"
 	cont "Azafrán."
 
-	para "Allí venden Poké"
-	line "Balls de Lujo."
+	para "Allí venden"
+	line "Lujo Balls."
 	done

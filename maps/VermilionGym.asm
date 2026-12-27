@@ -244,8 +244,8 @@ LtSurgeThunderBadgeText:
 	line "tu estuche,"
 	cont "¿verdad?"
 
-	para "¡Llévala con todo"
-	line "orgullo, ¿oyes?!"
+	para "Llévala con"
+	line "orgullo, ¿me oyes?"
 
 	para "¡Y toma una gran"
 	line "MT para ti!"
@@ -302,7 +302,7 @@ JugglerHortonBeatenText:
 
 GuitaristfJanetSeenText:
 	text "Parezco poca cosa,"
-	line "¡pero controlo de"
+	line "¡pero controlo la"
 	cont "electricidad!"
 	done
 

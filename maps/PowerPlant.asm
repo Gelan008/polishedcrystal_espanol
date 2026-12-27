@@ -66,7 +66,8 @@ PowerPlantOfficerScript:
 	jumpthistextfaceplayer
 
 	text "Un ladrón entró a"
-	line "robar a la Central"
+	line "robar en la"
+	cont "Central"
 	cont "de Energía…"
 
 	para "¿A dónde va a ir a"

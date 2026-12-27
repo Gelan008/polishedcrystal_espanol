@@ -247,8 +247,7 @@ CopycatGivePassScript:
 
 .GivePassText:
 	text "¡Aquí tienes el"
-	line "Pase del"
-	cont "Magnetotrén, tal"
+	line "Magnetopase, tal"
 	cont "como prometí!"
 	done
 

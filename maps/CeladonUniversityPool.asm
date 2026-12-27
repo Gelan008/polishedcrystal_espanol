@@ -143,7 +143,7 @@ CeladonUniversityPoolLassText:
 	done
 
 CeladonUniversityPoolSwimmer_girlText:
-	text "Pedí entrar a un"
+	text "Pedí entrar en un"
 	line "programa especial"
 	cont "para estudiar en"
 	cont "las Islas Espuma."

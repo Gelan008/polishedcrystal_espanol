@@ -144,8 +144,9 @@ BuenaPhoneLuckyNumberShowText:
 BuenaPhoneStressedFromWorkText:
 	text "Oye, anoche me"
 	line "estresé tanto con"
-	cont "el trabajo y comí"
-	cont "mucha porquería."
+	cont "el trabajo que"
+	cont "comí mucha"
+	cont "porquería."
 
 	para "Rosa y yo tenemos"
 	line "un pacto para"

@@ -400,7 +400,7 @@ RadioTower2FBuenaShowIntroductionText:
 	cont "la chica de allí!"
 
 	para "¡Aquí tienes tu"
-	line "Tarjeta Puntos!"
+	line "Tarjeta Azul!"
 	done
 
 RadioTower2FBuenaTuneInToMyShowText:
@@ -500,7 +500,7 @@ RadioTower2FBuenaPasswordIsHelpText:
 
 RadioTower2FBuenaCardIsFullText:
 	text "Buena: Tu Tarjeta"
-	line "Puntos está llena."
+	line "Azul está llena."
 
 	para "¡Cámbiala por un"
 	line "fabuloso premio!"
@@ -521,7 +521,7 @@ RadioTower2FBuenaTuneInAfterSixText:
 RadioTower2FBuenaNoBlueCardText:
 	text "Buena: ¿Eh? ¿No"
 	line "trajiste tu"
-	cont "Tarjeta Puntos?"
+	cont "Tarjeta Azul?"
 
 	para "No te daré puntos"
 	line "si no la llevas."
@@ -529,7 +529,7 @@ RadioTower2FBuenaNoBlueCardText:
 
 RadioTower2FBuenaOfferPhoneNumberText:
 	text "Buena: ¡Hala! ¡Tu"
-	line "Tarjeta Puntos ya"
+	line "Tarjeta Azul ya"
 	cont "tiene {d:BLUE_CARD_POINT_CAP} puntos!"
 
 	para "¡Qué pasada!"
@@ -576,7 +576,7 @@ RadioTower2FBuenaYourPhoneIsFullText:
 RadioTower2FBuenaReceptionistNoCardText:
 	text "No puedes canjear"
 	line "puntos sin una"
-	cont "Tarjeta Puntos."
+	cont "Tarjeta Azul."
 
 	para "¡No te olvides de"
 	line "traerla!"

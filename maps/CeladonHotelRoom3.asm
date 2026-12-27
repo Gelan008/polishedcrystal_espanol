@@ -21,7 +21,6 @@ CeladonHotelRoom3GrampsText:
 	cont "año desde que era"
 	cont "pequeño."
 
-	para "¡Casi se siente"
-	line "como mi segundo"
-	cont "hogar!"
+	para "¡Es casi como mi"
+	line "segundo hogar!"
 	done

@@ -33,10 +33,9 @@ Route5AdvancedTipsSignText:
 	cont "que causa"
 	cont "confusión."
 
-	para "¡Pero con la"
-	line "habilidad Ritmo"
-	cont "Propio tu #mon"
-	cont "se soluciona!"
+	para "¡Pero un #mon"
+	line "con Ritmo Propio"
+	cont "no se confundirá!"
 	done
 
 HouseForSaleSignText:

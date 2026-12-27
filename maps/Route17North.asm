@@ -61,8 +61,8 @@ OfficerfJamieDaytimeText:
 	cont "les gusta causar"
 	cont "líos por la zona."
 
-	para "¡No busques líos,"
-	line "¿entendido?!"
+	para "No busques líos,"
+	line "¿entendido?"
 	done
 
 CyclingRoadSignText:

@@ -210,7 +210,7 @@ BattleFactory1FReceptionistScript:
 	setscene SCENE_BATTLEFACTORY1F_NOOP
 	writethistext
 		text "¿Quieres entrar"
-		line "al Piso de"
+		line "en el Piso de"
 		cont "combates?"
 		done
 	loadmenu MenuDataHeader_BattleInfoCancel
@@ -226,8 +226,9 @@ BattleFactory1FReceptionistScript:
 
 .Challenge:
 	writethistext
-		text "Antes de entrar al"
-		line "Piso de combates,"
+		text "Antes de entrar en"
+		line "el Piso de"
+		cont "combates,"
 
 		para "se guardará tu"
 		line "progreso."

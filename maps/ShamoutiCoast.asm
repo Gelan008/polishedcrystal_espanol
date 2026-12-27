@@ -103,7 +103,7 @@ GenericTrainerSightseerfPilar:
 	text "¡Qué fuertes son"
 	line "tus #mon!"
 
-	para "Has de haber"
+	para "Debes de haber"
 	line "viajado un montón"
 	cont "para tener tanta"
 	cont "experiencia."

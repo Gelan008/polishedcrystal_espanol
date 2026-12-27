@@ -32,8 +32,8 @@ PokemonJournalClairScript:
 	para "El traje y la capa"
 	line "azul brillante de"
 	cont "Débora la han"
-	cont "convertido en la"
-	cont "última moda."
+	cont "convertido en un"
+	cont "icono de la moda."
 	done
 
 ProfOaksAide4Script:

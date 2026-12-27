@@ -384,12 +384,12 @@ CherrygroveRivalText_Seen:
 	done
 
 RivalCherrygroveWinText:
-	text "¡Hmpf! ¿Te crees"
+	text "¡Hum! ¿Te crees"
 	line "genial por ganar?"
 	done
 
 RivalCherrygroveLossText:
-	text "¡Hmpf! Ha sido una"
+	text "¡Hum! Ha sido una"
 	line "pérdida de tiempo."
 	done
 

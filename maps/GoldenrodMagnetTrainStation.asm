@@ -135,7 +135,8 @@ GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
 
 GoldenrodMagnetTrainStationOfficerRightThisWayText:
 	text "¿Me dejas ver el"
-	line "Pase, por favor?"
+	line "Magnetopase, por"
+	cont "favor?"
 
 	para "Vale. Por aquí,"
 	line "por favor."
@@ -143,7 +144,7 @@ GoldenrodMagnetTrainStationOfficerRightThisWayText:
 
 GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText:
 	text "Perdona, no tienes"
-	line "el Pase."
+	line "el Magnetopase."
 	done
 
 GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:

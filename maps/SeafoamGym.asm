@@ -244,7 +244,7 @@ BlaineIntroText:
 	cont "Medalla."
 
 	para "¡Ja! ¡Lleva algún"
-	line "Antiquemaduras!"
+	line "Antiquemar!"
 	done
 
 BlaineWinLossText:

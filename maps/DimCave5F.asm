@@ -220,6 +220,6 @@ GenericTrainerSuper_nerdDave:
 	done
 
 .BeatenText:
-	text "Pero no las de"
+	text "Pero no el de"
 	line "combate…"
 	done

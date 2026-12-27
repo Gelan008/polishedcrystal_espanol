@@ -292,8 +292,8 @@ OlivinePortFlashTicketText:
 
 OlivinePortNoTicketText:
 	text "<PLAYER> intentó"
-	line "mostrar el Ticket"
-	cont "Barco…"
+	line "mostrar el"
+	cont "S.S. Ticket…"
 
 	para "…¡Pero no lo"
 	line "tiene!"

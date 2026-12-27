@@ -39,7 +39,7 @@ ArnieBattleRematchText:
 	para "¡No perderé contra"
 	line "ti ni aquí ni en"
 	cont "el Concurso de"
-	cont "Bichos!"
+	cont "Captura de Bichos!"
 
 	para "¡Te espero en"
 	line ""

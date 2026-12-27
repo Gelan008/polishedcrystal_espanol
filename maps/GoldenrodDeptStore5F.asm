@@ -67,7 +67,7 @@ GoldenrodDeptStore5FReceptionistScript:
 	jumpthisopenedtext
 
 	text "Seguro que hay"
-	line "MTs perfectas"
+	line "MT perfectas"
 	cont "para tus #mon."
 	done
 
@@ -126,7 +126,7 @@ GoldenrodDeptStore5FLassText:
 	cont "#mon."
 
 	para "¡Incluso regala"
-	line "MTs!"
+	line "MT!"
 	done
 
 GoldenrodDeptStore5FPokefanMText:

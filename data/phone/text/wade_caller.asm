@@ -59,7 +59,8 @@ WadeHangUpText:
 
 WadeBugCatchingContestText:
 	text "Hoy es el Concurso"
-	line "de Bichos en el"
+	line "de Captura de"
+	cont "Bichos en el"
 	cont "Parque Nacional."
 
 	para "¿Vas a ir tú,"

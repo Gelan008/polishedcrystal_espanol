@@ -150,7 +150,7 @@ Route36FloriaScript:
 	cont "de su escondite!"
 
 	para "¡Le pediré la"
-	line "Regadera a mi"
+	line "Squirgadera a mi"
 	cont "hermana!"
 	done
 
@@ -527,18 +527,18 @@ Route36SuicuneMovement:
 
 UseSquirtbottleText:
 	text "Es un árbol raro."
-	line "¿Usar Regadera?"
+	line "¿Usar Squirgadera?"
 	done
 
 UsedSquirtbottleText:
 	text "¡<PLAYER> usó la"
-	line "Regadera!"
+	line "Squirgadera!"
 	done
 
 SudowoodoAttackedText:
 	text "¡Al árbol raro no"
 	line "le gusta nada la"
-	cont "Regadera!"
+	cont "Squirgadera!"
 
 	para "¡El árbol raro"
 	line "atacó!"
@@ -555,7 +555,7 @@ FloriaTextAfterSquirtBottle:
 	cont "muy peligroso."
 
 	para "¡Anda, te prestó"
-	line "la Regadera!"
+	line "la Squirgadera!"
 
 	para "¡Debes de ser muy"
 	line "buen entrenador!"

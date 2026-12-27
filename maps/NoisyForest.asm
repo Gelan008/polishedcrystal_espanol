@@ -264,5 +264,5 @@ NoisyForestPikabluScript:
 	step_end
 
 NoisyForestSignpostText:
-	text "Bosque Ruidoso"
+	text "Bosque Murmullos"
 	done

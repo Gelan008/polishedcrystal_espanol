@@ -316,9 +316,8 @@ OakMightBeReadyText:
 	line "Alto Mando por"
 	cont "segunda vez!"
 
-	para "Puede que ya"
-	line "estés a punto para"
-	cont "subir al Monte"
+	para "Creo que ya puedes"
+	line "subir al Monte"
 	cont "Plateado."
 	done
 
@@ -336,14 +335,14 @@ OakChallengeText:
 	para "Tendré que medir"
 	line "tu nivel yo mismo."
 
-	para "¿A punto para"
-	line "un combate?"
+	para "¿Empezamos"
+	line "el combate?"
 	done
 
 OakRefusedText:
 	text "Oak: Vuelve"
-	line "cuando estés a"
-	cont "punto."
+	line "cuando quieras"
+	cont "empezar."
 	done
 
 OakSeenText:

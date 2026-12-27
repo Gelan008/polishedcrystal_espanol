@@ -37,8 +37,8 @@ GenericTrainerBug_maniacDoug:
 	cont "peluches si les"
 	cont "estrujas la tripa."
 
-	para "¡Me encanta como"
-	line "se siente!"
+	para "¡Me encanta"
+	line "su tacto!"
 	done
 
 Bug_maniacRobSeenText:

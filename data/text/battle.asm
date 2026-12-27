@@ -49,12 +49,12 @@ PokemonFellFromTreeText:
 
 WantsToBattleText::
 	text "<ENEMY>"
-	line "¡Quiere luchar!"
+	line "quiere luchar."
 	prompt
 
 WantToBattleText::
 	text "<ENEMY>"
-	line "¡Quieren luchar!"
+	line "quieren luchar."
 	prompt
 
 BattleText_WildFled:
@@ -442,10 +442,10 @@ BattleText_EnemyAreAboutToSwitchWillPlayerSwitchPkmn:
 
 BattleText_EnemySentOut:
 	text "<ENEMY>"
-	line "¡envió a"
+	line "envió a"
 	cont ""
 	text_ram wEnemyMonNickname
-	text "!"
+	text "."
 	done
 
 BattleText_TheresNoWillToBattle:
@@ -1348,7 +1348,7 @@ ProtectingItselfText:
 	done
 
 SpikesText:
-	text "¡Espinas alrededor"
+	text "¡Púas alrededor"
 	line "de <TARGET>!"
 	prompt
 
@@ -1382,7 +1382,8 @@ SandstormBrewedText:
 	prompt
 
 HailStartedText:
-	text "Empezó a granizar."
+	text "¡Empezó a"
+	line "granizar!"
 	prompt
 
 BracedItselfText:
@@ -1666,10 +1667,10 @@ SuckedUpOozeText:
 
 BattleText_EnemyWithdrew::
 	text "<ENEMY>"
-	line "¡retiró a"
+	line "retiró a"
 	cont ""
 	text_ram wEnemyMonNickname
-	text "!"
+	text "."
 	prompt
 
 BattleText_WentBackToPlayer:
@@ -1988,8 +1989,8 @@ ProfElmFinalPkmnText:
 	prompt
 
 ProfIvyFinalPkmnText:
-	text "¡Estoy cayendo,"
-	line "pero no hundida!"
+	text "¡Tocada, pero no"
+	line "hundida!"
 	prompt
 
 MysticalManFinalPkmnText:

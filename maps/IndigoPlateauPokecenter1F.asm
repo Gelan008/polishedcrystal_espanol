@@ -473,7 +473,7 @@ IndigoPlateauTeleportGuyScript:
 .Text:
 	text "¡Ah! ¿Vas a retar"
 	line "al Alto Mando?"
-	cont "¿Estás a punto?"
+	cont "¿Te ves capaz?"
 
 	para "Si te hace falta"
 	line "entrenar más, mi"

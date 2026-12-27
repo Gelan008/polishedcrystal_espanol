@@ -121,7 +121,7 @@ GenericTrainerFirebreatherBurt:
 	done
 
 .SeenText:
-	text "¡Miren el gran"
+	text "¡Mirad qué gran"
 	line "espectáculo!"
 	done
 

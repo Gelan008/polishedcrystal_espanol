@@ -418,7 +418,7 @@ HappinessText1:
 	line "a tu #mon."
 
 	para "Si no lo tratas"
-	line "bien, se enojará."
+	line "bien, se enfadará."
 	done
 
 RegisteredNumber1Text:

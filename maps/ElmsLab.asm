@@ -1396,7 +1396,8 @@ ElmGiveTicketText2:
 	line "has recorrido todo"
 	cont "con tus #mon."
 
-	para "¡Ah, casi olvido!"
+	para "¡Ah, casi se me"
+	line "olvida!"
 
 	para "La Torre Batalla"
 	line "ha abierto cerca"

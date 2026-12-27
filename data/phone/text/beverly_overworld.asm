@@ -2,8 +2,9 @@ BeverlyAskNumber1Text:
 	text "¡Tu Marill es muy"
 	line "mono y adorable!"
 
-	para "¡Amas tanto a los"
-	line "#mon como yo!"
+	para "¡Te gustan los"
+	line "#mon tanto como"
+	cont "a mí!"
 
 	para "¿Nos damos los"
 	line "números para poder"

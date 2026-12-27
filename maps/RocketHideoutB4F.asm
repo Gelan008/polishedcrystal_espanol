@@ -308,8 +308,8 @@ RocketHideoutB4FCandelaScript:
 	jumpopenedtext .RefusedText
 
 .GreetingText:
-	text "Candela: ¿A punto"
-	line "para probar tu"
+	text "Candela: ¿Quieres"
+	line "poner a prueba tu"
 	cont "fuerza?"
 	done
 
@@ -345,7 +345,7 @@ RocketHideoutB4FCandelaScript:
 
 .RefusedText:
 	text "¿No? Se ve que aún"
-	line "no estás a punto."
+	line "te falta valor."
 
 	para "¡Vuelve cuando"
 	line "tengas más chispa!"

@@ -290,7 +290,7 @@ GenericTrainerGruntM23:
 GenericTrainerGruntM26:
 	generictrainer GRUNTM, 26, EVENT_BEAT_ROCKET_GRUNTM_26, GruntM26SeenText, GruntM26BeatenText
 
-	text "¡Cómo tratemos a"
+	text "¡Cómo tratamos a"
 	line "los #mon no es"
 	cont "asunto tuyo!"
 	done

@@ -23,7 +23,7 @@ GoldenrodDeptStore6FLassText:
 
 	para "Para ganar, cambia"
 	line "#mon con mucha"
-	cont "gente y reúne IDs"
+	cont "gente y reúne ID"
 	cont "diferentes."
 	done
 

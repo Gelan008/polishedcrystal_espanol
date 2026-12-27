@@ -131,7 +131,7 @@ ViridianCityCoffeeGrampsDoubtedText:
 	para "¡Si fuera más"
 	line "joven, te iba a"
 	cont "enseñar un par de"
-	cont "cosas! ¡Humph!"
+	cont "cosas! ¡Hum!"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:

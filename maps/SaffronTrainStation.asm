@@ -121,7 +121,8 @@ SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
 
 SaffronMagnetTrainStationOfficerRightThisWayText:
 	text "¿Me dejas ver el"
-	line "Pase, por favor?"
+	line "Magnetopase, por"
+	cont "favor?"
 
 	para "Vale. Por aquí,"
 	line "por favor."
@@ -129,7 +130,8 @@ SaffronMagnetTrainStationOfficerRightThisWayText:
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
 	text "Perdona, pero no"
-	line "tienes el Pase."
+	line "tienes el"
+	cont "Magnetopase."
 	done
 
 SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
@@ -166,10 +168,12 @@ SaffronMagnetTrainStationTeacherText:
 
 SaffronMagnetTrainStationLassText:
 	text "Hola. ¿Tienes un"
-	line "Pase? ¡Yo sí!"
+	line "Magnetopase?"
+	cont "¡Yo sí!"
 
 	para "Todos los que usan"
 	line "el Magnetotrén en"
 	cont "Azafrán tienen"
-	cont "su propio Pase."
+	cont "su propio"
+	cont "Magnetopase."
 	done

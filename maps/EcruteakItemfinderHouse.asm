@@ -94,8 +94,8 @@ EcruteakItemfinderTrueSpiritText:
 	line "auténtico espíritu"
 	cont "de la aventura."
 
-	para "¡Me gusta! ¡Toma"
-	line "esto contigo!"
+	para "¡Me gusta!"
+	line "¡Llévate esto!"
 	done
 
 EcruteakItemfinderToEachHisOwnText:

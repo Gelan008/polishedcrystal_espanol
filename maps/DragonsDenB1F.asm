@@ -204,7 +204,7 @@ DragonsDenB1FRivalScript:
 	done
 
 .DescribeEggText:
-	text "Mpf. ¿Ya has"
+	text "Hum. ¿Ya has"
 	line "terminado aquí?"
 
 	para "Entonces quítate"
@@ -212,7 +212,7 @@ DragonsDenB1FRivalScript:
 	done
 
 .PartyAndBoxFullText:
-	text "Mpf. No tienes"
+	text "Hum. No tienes"
 	line "espacio…"
 	cont "Ni en tu Caja…"
 	done

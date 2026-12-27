@@ -77,7 +77,7 @@ RadioTower1FLuckyNumberManScript:
 	jumpthisopenedtext
 
 	text "Vaya, ninguno de"
-	line "tus IDs coincide."
+	line "tus ID coincide."
 	done
 
 .FirstPlace:
@@ -376,7 +376,7 @@ RadioTower1FRadioCardWomanQuestion3Text:
 	line "3a pregunta:"
 
 	para "¿Puede Magikarp"
-	line "aprender MTs?"
+	line "aprender MT?"
 	done
 
 RadioTower1FRadioCardWomanQuestion4Text:

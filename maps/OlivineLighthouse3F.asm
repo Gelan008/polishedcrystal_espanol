@@ -107,8 +107,8 @@ OlivineLighthouse3FBattleGirlEmy:
 	line "rival: la alumna"
 	cont "de Aníbal… ¡yo!"
 
-	para "¿A punto para un"
-	line "asalto?"
+	para "¿Echamos"
+	line "un asalto?"
 	done
 
 .RefusedText:

@@ -1043,19 +1043,19 @@ _BuenaOffTheAirText::
 SECTION "Text_EnemyUsed", ROMX
 Text_EnemyUsed::
 	text "<ENEMY>"
-	line "¡usó "
+	line "usó "
 	text_ram wMonOrItemNameBuffer
-	text "!"
+	text "."
 	prompt
 
 SECTION "Text_EnemyUsedOn", ROMX
 Text_EnemyUsedOn::
 	text "<ENEMY>"
-	line "¡usó "
+	line "usó "
 	text_ram wMonOrItemNameBuffer
 	cont "en "
 	text_ram wEnemyMonNickname
-	text "!"
+	text "."
 	prompt
 
 SECTION "_AskFloorElevatorText", ROMX
@@ -2791,7 +2791,7 @@ _PokecenterBillsPCText::
 	line "PC de Bill."
 
 	para "Sistema de Almac."
-	line "de #mon abierto"
+	line "de #mon activo."
 	prompt
 
 SECTION "_PokecenterPlayersPCText", ROMX
@@ -2799,7 +2799,7 @@ _PokecenterPlayersPCText::
 	text "Accediste a tu PC."
 
 	para "Sistema de Almac."
-	line "de Objetos abierto"
+	line "de Objetos activo."
 	prompt
 
 SECTION "_PokecenterOaksPCText", ROMX
@@ -2903,7 +2903,7 @@ SECTION "_OakRating08", ROMX
 _OakRating08::
 	text "¡Excelente! Parece"
 	line "que te gusta"
-	cont "coleccionar cosas"
+	cont "coleccionar cosas."
 	done
 
 SECTION "_OakRating09", ROMX
@@ -2960,7 +2960,7 @@ SECTION "_OakRating15", ROMX
 _OakRating15::
 	text "¡Guau! ¡Llegaste"
 	line "a 200! ¡Tu #dex"
-	cont "se ve genial!"
+	cont "va genial!"
 	done
 
 SECTION "_OakRating16", ROMX
@@ -3713,7 +3713,8 @@ BTMartInsufficientFundsText::
 SECTION "BTMartBagFullText", ROMX
 BTMartBagFullText::
 	text "Lo siento, tu"
-	line "Mochila está llena"
+	line "Mochila está"
+	cont "llena."
 	done
 
 SECTION "BTMartComeAgainText", ROMX
@@ -4289,7 +4290,7 @@ _DeleterAskWhichMoveText::
 SECTION "_DeleterIntroText", ROMX
 _DeleterIntroText::
 	text "Eh… Ah, sí, soy el"
-	line "Quita-Movimientos."
+	line "Quitamovimientos."
 
 	para "Hago olvidar sus"
 	line "ataques a los"

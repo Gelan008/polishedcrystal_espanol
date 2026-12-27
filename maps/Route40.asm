@@ -209,7 +209,7 @@ MonicaDoneScript:
 SwimmermSimonSeenText:
 	text "Hay que calentar"
 	line "antes de entrar"
-	cont "al agua."
+	cont "en el agua."
 
 	para "Es lo básico."
 	done

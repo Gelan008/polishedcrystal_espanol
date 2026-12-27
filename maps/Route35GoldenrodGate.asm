@@ -110,7 +110,7 @@ Route35GoldenrodGatePokefanFScript:
 	para "Dicen que se puso"
 	line "furioso cuando le"
 	cont "echaron agua con"
-	cont "la Regadera."
+	cont "la Squirgadera."
 	done
 
 .aftersudowoodo

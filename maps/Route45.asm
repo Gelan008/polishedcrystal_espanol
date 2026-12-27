@@ -104,8 +104,8 @@ Route45Dragon_tamerScript:
 	done
 
 .QuestionText:
-	text "¡Ah, ya estás a"
-	line "punto! Es hora de"
+	text "¡Ah, has vencido a"
+	line "todos! Es hora de"
 	cont "un duelo: tus"
 	cont "#mon contra mis"
 	cont "dragones."
@@ -207,8 +207,8 @@ BlackbeltKenji1Script:
 	text "Hemos descansado"
 	line "mucho al comer,"
 
-	para "¡así que estamos"
-	line "a punto otra vez!"
+	para "¡así que tenemos"
+	line "fuerzas de nuevo!"
 
 	para "¡Vamos a volver a"
 	line "entrenar!"

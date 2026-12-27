@@ -85,6 +85,7 @@ Route16GateCannotPassText:
 	line "carro!"
 
 	para "No puedes entrar"
-	line "al Camino de Bicis"
+	line "en el Camino de"
+	cont "Bicis"
 	cont "sin una Bicicleta."
 	done

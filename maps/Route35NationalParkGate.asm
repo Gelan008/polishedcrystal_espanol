@@ -251,8 +251,8 @@ Route35NationalParkGateOfficer1AskToParticipateText:
 	line "Eso significa que"
 
 	para "hoy hay Concurso"
-	line "de la Caza del"
-	cont "Bicho."
+	line "de Captura de"
+	cont "Bichos."
 
 	para "Las reglas son"
 	line "muy sencillas."
@@ -425,14 +425,14 @@ Route35NationalParkGateOfficer1ContestIsOverText:
 Route35NationalParkGateYoungsterText:
 	text "¿Cuándo será el"
 	line "próximo Concurso"
-	cont "de la Caza del"
-	cont "Bicho?"
+	cont "de Captura de"
+	cont "Bichos?"
 	done
 
 BugCatchingContestExplanationText:
-	text "El Concurso de la"
-	line "Caza del Bicho se"
-	cont "celebra martes,"
+	text "El Concurso de"
+	line "Captura de Bichos"
+	cont "se celebra martes,"
 	cont "jueves y sábados."
 
 	para "Te darán un premio"

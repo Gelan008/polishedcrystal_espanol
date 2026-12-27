@@ -181,7 +181,7 @@ GenericTrainerCoupleVicandtara2:
 
 .BeatenText:
 	text "Tara: ¡Oh, no!"
-	line "¡Oh, no!…"
+	line "¡Oh, no…!"
 	done
 
 Route12SignText:

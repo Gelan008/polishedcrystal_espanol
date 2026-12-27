@@ -246,7 +246,7 @@ LanceScript:
 	line "<PLAYER>!"
 
 	para "¡Cuánto tiempo!"
-	line "Te ves genial."
+	line "¡Qué buen aspecto!"
 
 	para "¡Tu victoria en la"
 	line "Liga es soberbia!"
@@ -273,9 +273,10 @@ LanceScript:
 	para "¡Tu revancha en la"
 	line "Liga fue genial!"
 
-	para "Se nota que amas"
-	line "y confías en tus"
-	cont "#mon de veras."
+	para "Se nota que de"
+	line "verdad quieres a"
+	cont "tus #mon y"
+	cont "confías en ellos."
 
 	para "El poder de tu"
 	line "equipo lo muestra."

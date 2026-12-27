@@ -136,8 +136,9 @@ ProfIvyScript:
 	text "Ivy: ¡Gracias,"
 	line "<PLAYER>!"
 
-	para "¡Nidorino se ve"
-	line "mucho más sano!"
+	para "¡Nidorino tiene"
+	line "mucho mejor"
+	cont "aspecto!"
 
 	para "Por favor, toma"
 	line "esto como muestra"

@@ -211,7 +211,7 @@ BattleTower1FReceptionistScript:
 	; Setscene here in case the player aborted a quicksave prompted by challenge
 	setscene SCENE_BATTLETOWER1F_NOOP
 	writethistext
-		text "¿Quieres entrar a"
+		text "¿Quieres entrar en"
 		line "la Sala de"
 		cont "combates?"
 		done
@@ -235,7 +235,7 @@ BattleTower1FReceptionistScript:
 	iffalse .BattleTowerMenu
 	writethistext
 		text "Antes de entrar"
-		line "a la Sala de"
+		line "en la Sala de"
 		cont "combates,"
 
 		para "se guardará tu"

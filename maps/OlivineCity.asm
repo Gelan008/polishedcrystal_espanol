@@ -386,7 +386,8 @@ OlivineCityLass1Text:
 OlivineCityYoungster2Text:
 	text "Tanto marineros"
 	line "como campistas"
-	cont "amamos cantar."
+	cont "nos encanta"
+	cont "cantar."
 
 	para "¡Aunque sus cantos"
 	line "son muy distintos!"

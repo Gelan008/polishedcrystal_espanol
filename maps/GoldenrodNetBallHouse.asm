@@ -48,8 +48,9 @@ GoldenrodNetBallHouseYoungsterScript:
 
 GoldenrodNetBallHouseBugCatcherText:
 	text "Hay Concursos de"
-	line "Bichos en el"
-	cont "Parque Nacional,"
+	line "Captura de Bichos"
+	cont "en el Parque"
+	cont "Nacional,"
 	cont "en la Ruta 35."
 
 	para "¡A veces hasta"

@@ -223,8 +223,8 @@ MystriStageCynthiaNotNowText:
 	line "creo que debamos"
 	cont "luchar ahora."
 
-	para "Aún no estás a"
-	line "punto."
+	para "Aún no ha llegado"
+	line "tu momento."
 
 	para "Vuelve cuando"
 	line "hayas vencido al"
@@ -239,8 +239,8 @@ MystriStageCynthiaChallengeText:
 
 MystriStageCynthiaNoText:
 	text "Cintia: Vuelve"
-	line "cuando estés a"
-	cont "punto."
+	line "cuando quieras"
+	cont "empezar."
 	done
 
 MystriStageCynthiaYesText:

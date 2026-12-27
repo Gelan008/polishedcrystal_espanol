@@ -697,8 +697,8 @@ ContraryDescription:
 	done
 
 UnnerveDescription:
-	text "Evita que el"
-	next "enemigo coma Bayas"
+	text "El enemigo no"
+	next "puede comer Bayas."
 	done
 
 DefiantDescription:
@@ -937,11 +937,11 @@ ArmorTailDescription:
 	done
 
 MindsEyeDescription:
-	text "Ignora evasión e"
-	next "inmunidad Fantasma"
+	text "Golpea Fantasmas e"
+	next "ignora la evasión."
 	done
 
 MegaSolDescription:
 	text "Ataca como si"
-	next "hubiera sol fuerte"
+	next "hiciera sol."
 	done

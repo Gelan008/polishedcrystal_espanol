@@ -195,8 +195,8 @@ CeladonGameCornerRichBoyTobin:
 	done
 
 .BeatenText:
-	text "No me vi venir"
-	line "eso…"
+	text "Eso no me lo"
+	line "esperaba…"
 	done
 
 .AfterScript
@@ -341,7 +341,7 @@ FisherNotEnoughText:
 	line "está casi vacío,"
 	cont "chico."
 
-	para "Tu suerte debe"
+	para "Tu suerte debe de"
 	line "estar acabándose."
 	done
 
@@ -390,9 +390,9 @@ CeladonGameCornerPosterScript:
 .PushSwitchText
 	text "¡Eh!"
 
-	para "¿¡Un interruptor"
+	para "¡¿Un interruptor"
 	line "detrás del"
-	cont "póster!?"
+	cont "póster?!"
 	cont "¡Vamos a pulsarlo!"
 	done
 

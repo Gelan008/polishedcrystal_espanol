@@ -97,13 +97,13 @@ RichBoyGeraldAfterText:
 	done
 
 RichBoyGeraldNoBattleText:
-	text "¡Hmph! Vale."
+	text "¡Hum! Vale."
 	done
 
 CeladonHotel1FSignpost1Text:
 	text "Hotel Azulona"
 
-	para "¡Disfrute su"
+	para "¡Disfrute de su"
 	line "estancia!"
 	done
 

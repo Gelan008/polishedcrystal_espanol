@@ -92,7 +92,7 @@ KukuiScript:
 	line "nuevo Campeón?"
 
 	para "¡Ujuuu! ¡Con razón"
-	line "te ves con tanto"
+	line "tienes tanto"
 	cont "estilo!"
 
 	para "¡Mi equipo y yo"
@@ -162,7 +162,7 @@ Route22AdvancedTipsSignText:
 	cont "conservará el"
 	cont "dinero anterior,"
 
-	para "los Puntos Batalla"
-	line "y los #mon del"
-	cont "PC!"
+	para "los Puntos de"
+	line "Batalla y los"
+	cont "#mon del PC!"
 	done

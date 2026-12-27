@@ -157,12 +157,12 @@ VictoryRoadRivalAfterText:
 	cont "aplastaré con todo"
 	cont "mi poder."
 
-	para "…¡Humph! Mejora"
+	para "…¡Hum! Mejora"
 	line "hasta entonces."
 	done
 
 VictoryRoadRivalVictoryText:
-	text "…¡Humph!"
+	text "…¡Hum!"
 
 	para "Al fin y al cabo,"
 	line "nada supera al"

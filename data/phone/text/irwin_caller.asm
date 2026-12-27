@@ -114,14 +114,14 @@ IrwinVermilionCityGossipText:
 
 IrwinTrainPassGossipText:
 	text "¡Lo oí, lo oí!"
-	line "¡Tienes un Pase de"
-	cont "Magnetotrén!"
+	line "¡Tienes un"
+	cont "Magnetopase!"
 
 	para "Al verte partir en"
 	line "el barco me dio"
 	cont "mucha pena."
 
-	para "¡Pero con el Pase"
+	para "¡Pero con él"
 	line "puedes volver al"
 	cont "instante! ¡Genial!"
 

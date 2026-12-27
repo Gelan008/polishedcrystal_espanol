@@ -109,7 +109,7 @@ Route44VeteranmScript:
 	para "Tus #mon son de"
 	line "lo más duros."
 
-	para "¿Todo a punto?"
+	para "¿Empezamos?"
 	done
 
 .RefusedText:
@@ -374,7 +374,8 @@ GenericTrainerFisherEdgar:
 	line "y 101 derrotas."
 
 	para "No voy a luchar en"
-	line "un buen tiempo."
+	line "una buena"
+	cont "temporada."
 	done
 
 GenericTrainerCooltrainerfCybil:

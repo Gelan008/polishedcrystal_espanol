@@ -660,7 +660,7 @@ Route43AdvancedTipsText:
 	para "el potencial de su"
 	line "característica!"
 
-	para "¡Y una Cápsula de"
+	para "¡Y una Cápsula"
 	line "Habilidad aumenta"
 
 	para "la opción de crías"

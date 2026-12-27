@@ -135,7 +135,7 @@ PokemonFanClubChairmanRapidashText:
 
 	para "Abrazarlo… al…"
 	line "dormir… calentito…"
-	cont "mimoso… ¡Ah, sí!…"
+	cont "mimoso… ¡Ah, sí…!"
 	cont "espectacular…"
 	cont "fascinante… algo"
 	cont "divino…"
@@ -209,7 +209,8 @@ PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
 	text "¡Ya lo verás! Me"
 	line "haré amigo de un"
-	cont "Clefairy real."
+	cont "Clefairy de"
+	cont "verdad."
 	done
 
 PokemonFanClubTeacherText:

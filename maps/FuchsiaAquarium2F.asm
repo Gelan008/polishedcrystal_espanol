@@ -229,8 +229,9 @@ FuchsiaAquarium2FPokefanMScript:
 	line "el cristal sin"
 	cont "lanzarles nada…"
 
-	para "Extraño tirar cebo"
-	line "y piedras en el"
+	para "Echo de menos"
+	line "tirar cebo y"
+	cont "piedras en el"
 	cont "Juego Safari…"
 
 	para "Hasta que decían"

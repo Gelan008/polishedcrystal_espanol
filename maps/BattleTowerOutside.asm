@@ -184,9 +184,9 @@ BattleTowerOutsideYoungsterScript:
 	text "¡Guau, la Torre"
 	line "Batalla es enorme!"
 
-	para "¡Debe haber muchos"
-	line "tipos de #mon"
-	cont "ahí dentro!"
+	para "¡Debe de haber"
+	line "muchos tipos de"
+	cont "#mon dentro!"
 	done
 
 BattleTowerOutsideBeautyScript:

@@ -103,8 +103,8 @@ BlackthornGymClairScript:
 	text "¿He perdido?"
 
 	para "No me lo creo."
-	line "Debe haber algún"
-	cont "error…"
+	line "Debe de haber"
+	cont "algún error…"
 	done
 
 .GoToDragonsDenText:

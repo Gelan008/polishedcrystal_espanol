@@ -212,7 +212,7 @@ BurnedTowerRival_BeforeText:
 	done
 
 BurnedTowerRival_WinText:
-	text "…¡Humpf!"
+	text "…¡Hum!"
 
 	para "Por esto odio"
 	line "luchar con"
@@ -233,7 +233,7 @@ BurnedTowerRival_AfterText1:
 	done
 
 BurnedTowerRival_LossText:
-	text "…¡Humpf!"
+	text "…¡Hum!"
 
 	para "Por esto odio"
 	line "luchar con"
@@ -245,7 +245,7 @@ BurnedTowerRival_LossText:
 	done
 
 BurnedTowerRival_AfterText2:
-	text "¡Humpf!"
+	text "¡Hum!"
 
 	para "¿Qué haces"
 	line "cayéndote en un"

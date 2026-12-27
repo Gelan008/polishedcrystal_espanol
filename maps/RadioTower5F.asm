@@ -205,12 +205,12 @@ FakeDirectorTextBefore2:
 
 FakeDirectorTextBefore3:
 	text "Me hice pasar por"
-	line "el real y así"
+	line "el auténtico para"
 	cont "tomar la torre."
 
 	para "¿Quieres saber"
 	line "dónde está el"
-	cont "Director real?"
+	cont "auténtico?"
 
 	para "Vale, te lo diré."
 	line "¡Pero solo si me"
@@ -223,8 +223,9 @@ FakeDirectorWinText:
 	done
 
 FakeDirectorTextAfter:
-	text "El Director real"
-	line "está en el Almacén"
+	text "El Director de"
+	line "verdad está en el"
+	cont "Almacén"
 	cont "Subterráneo."
 
 	para "Está al final del"

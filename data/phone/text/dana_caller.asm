@@ -17,8 +17,9 @@ DanaDefeatedMonText:
 	text " salvaje"
 	cont "en un instante."
 
-	para "¡Debe ser gracias"
-	line "a tus consejos de"
+	para "¡Debe de ser"
+	line "gracias a tus"
+	cont "consejos de"
 	cont "combate!"
 	done
 

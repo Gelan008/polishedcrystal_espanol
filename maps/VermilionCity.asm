@@ -306,9 +306,10 @@ LawrenceIntroText:
 	line "legendarios son mi"
 	cont "gran pasión."
 
-	para "Fui en ferri hasta"
-	line "Isla Shamouti, mas"
-	cont "no hallé nada."
+	para "Fui en ferri a"
+	line "Isla Shamouti,"
+	cont "pero no encontré"
+	cont "nada."
 
 	para "¡Vaya! ¿Has visto"
 	line "a los #mon de"

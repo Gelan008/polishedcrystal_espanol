@@ -36,7 +36,7 @@ OlivineLighthouseJasmine:
 
 	text "…¿Podrías traerme"
 	line "esa medicina?"
-	cont "¡Por favor!…"
+	cont "¡Por favor…!"
 	done
 
 .BroughtSecretpotion:
@@ -205,7 +205,7 @@ JasmineAmphyHowAreYouFeelingText:
 
 JasmineThankYouText:
 	text "Yasmina: …¡Uf, qué"
-	line "alivio!…"
+	line "alivio…!"
 
 	para "¡Es maravilloso…!"
 

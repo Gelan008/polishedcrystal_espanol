@@ -149,7 +149,7 @@ CinnabarIslandVolcanoWarningSignText:
 	line "Canela duerme,"
 	cont "¡pero está activo!"
 
-	para "¡No entres al"
+	para "¡No entres en el"
 	line "volcán sin forma"
 	cont "de escapar!"
 	done

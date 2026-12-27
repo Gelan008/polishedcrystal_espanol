@@ -362,7 +362,8 @@ Bug_catcherArnie1BeatenText:
 
 BugCatcherArnieAfterBattleText:
 	text "Gané el Concurso"
-	line "de Bichos del"
+	line "de Captura de"
+	cont "Bichos del"
 	cont "Parque Nacional"
 	cont "con mi Venonat."
 	done

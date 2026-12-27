@@ -212,7 +212,7 @@ CoupleMoeandlulu1SeenText:
 	done
 
 CoupleMoeandlulu1BeatenText:
-	text "Moe: ¡Buaaaah!…"
+	text "Moe: ¡Buaaaah…!"
 	done
 
 CoupleMoeandlulu2SeenText:

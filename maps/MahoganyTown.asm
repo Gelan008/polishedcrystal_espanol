@@ -65,7 +65,8 @@ RageCandyBarMerchantScript:
 	special PlaceMoneyTopRight
 	jumpthisopenedtext
 
-	text "¡Bien! ¡Gózalo!"
+	text "¡Bien!"
+	line "¡Que aproveche!"
 	done
 
 .NotEnoughMoney:

@@ -16,12 +16,12 @@ SaffronOrreSpeechHouse_MapScriptHeader:
 	object_event  5,  4, SPRITE_COOL_DUDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, SaffronOrreSpeechHouseCooltrainerMText, -1
 
 SaffronOrreSpeechHouseSilphEmployeeText:
-	text "Oí sobre un método"
-	line "para cerrar el"
-	cont "corazón de los"
-	cont "#mon y hacer"
-	cont "que ataquen a la"
-	cont "gente."
+	text "He oído hablar de"
+	line "un método para"
+	cont "cerrar el corazón"
+	cont "de los #mon y"
+	cont "hacer que ataquen"
+	cont "a la gente."
 
 	para "¡¿Cómo pueden"
 	line "hacerles algo tan"

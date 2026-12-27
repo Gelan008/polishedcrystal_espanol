@@ -96,8 +96,9 @@ SaffronHitmontopKidHouseTeacherScript:
 	line "poco vergonzoso."
 
 	para "Quizá si viera a"
-	line "un Hitmontop real,"
-	cont "se calmaría…"
+	line "un Hitmontop de"
+	cont "verdad, se"
+	cont "calmaría…"
 	done
 
 .Text2:

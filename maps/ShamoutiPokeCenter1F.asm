@@ -183,7 +183,7 @@ ShamoutiPokeCenter1FIvyScript:
 	text "."
 
 	para "En fin, tomaré el"
-	line "ferry de vuelta a"
+	line "ferri de vuelta a"
 	cont "mi laboratorio en"
 	cont "Isla Valencia."
 

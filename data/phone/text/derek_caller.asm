@@ -51,8 +51,9 @@ DerekHangUpText:
 
 DerekBugCatchingContestText:
 	text "¿Te acordaste?"
-	line "¡Hoy es el torneo"
-	cont "de los Bichos!"
+	line "¡Hoy es el"
+	cont "Concurso de"
+	cont "Captura de Bichos!"
 
 	para "Vas a ir, ¿verdad?"
 

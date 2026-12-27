@@ -111,8 +111,7 @@ CeladonUniversityClassroom2BlackboardText:
 	cont "# Ball moderna."
 
 	para "Hace 27 años:"
-	line "Primer alunizaje"
-	cont "en la Luna."
+	line "Primer alunizaje."
 
 	para "Hace tres años:"
 	line "Se creó el primer"

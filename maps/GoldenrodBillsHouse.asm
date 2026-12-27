@@ -336,7 +336,7 @@ BillsGrandpaIntroText:
 	line "Bill? Es mi nieto."
 
 	para "Está en Kanto con"
-	line "sus PCs, y yo me"
+	line "sus PC, y yo me"
 	cont "ocupo de la casa."
 	done
 

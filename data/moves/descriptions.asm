@@ -377,7 +377,7 @@ FireBlastDescription:
 SacredFireDescription:
 ScaldDescription:
 	text "Ataque que puede"
-	next "quemar"
+	next "quemar."
 	done
 
 BodySlamDescription:
@@ -387,18 +387,18 @@ ThunderDescription:
 LickDescription:
 SparkDescription:
 	text "Ataque que puede"
-	next "paralizar"
+	next "paralizar."
 	done
 
 ZapCannonDescription:
 	text "Un ataque que"
-	next "siempre paraliza"
+	next "siempre paraliza."
 	done
 
 IceBeamDescription:
 BlizzardDescription:
 	text "Ataque que puede"
-	next "congelar"
+	next "congelar."
 	done
 
 PsybeamDescription:
@@ -407,7 +407,7 @@ DizzyPunchDescription:
 WaterPulseDescription:
 HurricaneDescription:
 	text "Ataque que puede"
-	next "confundir"
+	next "confundir."
 	done
 
 DynamicpunchDescription:
@@ -437,7 +437,7 @@ AncientpowerDescription:
 
 CloseCombatDescription:
 	text "Baja la Def. y la"
-	next "DefEsp del usuario"
+	next "DefEsp propias."
 	done
 
 AuroraBeamDescription:
@@ -528,7 +528,7 @@ WillOWispDescription:
 
 ThunderWaveDescription:
 	text "Movimiento que"
-	next "paraliza al rival"
+	next "paraliza al rival."
 	done
 
 StunSporeDescription:
@@ -578,7 +578,7 @@ FocusEnergyDescription:
 
 SwordsDanceDescription:
 	text "Sube mucho el"
-	next "Ataque del usuario"
+	next "Ataque propio."
 	done
 
 BarrierDescription:
@@ -593,7 +593,7 @@ AgilityDescription:
 
 NastyPlotDescription:
 	text "Sube mucho el"
-	next "At.Esp del #mon"
+	next "At.Esp propio."
 	done
 
 AmnesiaDescription:
@@ -738,23 +738,23 @@ FalseSwipeDescription:
 
 SolarBeamDescription:
 	text "1er turno: Carga"
-	next "Después: Ataca"
+	next "Después: Ataca."
 	done
 
 FlyDescription:
 	text "1er turno: Vuela"
-	next "Después: Ataca"
+	next "Después: Ataca."
 	done
 
 HyperBeamDescription:
 GigaImpactDescription:
 	text "1er turno: Ataca"
-	next "Después: Descansa"
+	next "Después: Descansa."
 	done
 
 DigDescription:
 	text "1er turno: Cava"
-	next "Después: Ataca"
+	next "Después: Ataca."
 	done
 
 AcrobaticsDescription:
@@ -763,8 +763,8 @@ AcrobaticsDescription:
 	done
 
 HexDescription:
-	text "Duplica daño si el"
-	next "rival sufre estado"
+	text "Daño doble contra"
+	next "estados alterados."
 	done
 
 AvalancheDescription:
@@ -795,8 +795,8 @@ HailDescription:
 
 UTurnDescription:
 VoltSwitchDescription:
-	text "Cambia tras"
-	next "realizar el ataque"
+	text "Ataca y después"
+	next "cambia de #mon."
 	done
 
 FirePunchDescription:
@@ -841,12 +841,12 @@ QuickAttackDescription:
 
 AquaJetDescription:
 	text "Rápida embestida."
-	next "Siempre va primero"
+	next "Siempre va antes."
 	done
 
 IceShardDescription:
 	text "Lanza carámbanos."
-	next "Siempre va primero"
+	next "Siempre va antes."
 	done
 
 MachPunchDescription:
@@ -912,8 +912,8 @@ TackleDescription:
 	done
 
 HornAttackDescription:
-	text "Ataque usando un"
-	next "cuerno para hincar"
+	text "Clava el cuerno"
+	next "en el rival."
 	done
 
 DoubleKickDescription:
@@ -933,7 +933,7 @@ SuckerPunchDescription:
 
 DazzlingleamDescription:
 	text "Deslumbra con"
-	next "un destello brutal"
+	next "un gran destello."
 	done
 
 RoarDescription:
@@ -997,8 +997,8 @@ TeleportDescription:
 	done
 
 DragonPulseDescription:
-	text "Ataca al rival"
-	next "con onda expansiva"
+	text "Ataca con una"
+	next "onda expansiva."
 	done
 
 AquaTailDescription:
@@ -1072,13 +1072,13 @@ StruggleDescription:
 	done
 
 SketchDescription:
-	text "Copia el mov. del"
-	next "rival para siempre"
+	text "Copia para siempre"
+	next "un mov. del rival."
 	done
 
 ThiefDescription:
-	text "Un ataque que"
-	next "puede robar objeto"
+	text "Puede robar el"
+	next "objeto al rival."
 	done
 
 FacadeDescription:
@@ -1172,8 +1172,8 @@ SleepTalkDescription:
 	done
 
 HealBellDescription:
-	text "Elimina todo"
-	next "problema de estado"
+	text "Cura todos los"
+	next "estados alterados."
 	done
 
 ReturnDescription:
@@ -1223,7 +1223,7 @@ EncoreDescription:
 
 PursuitDescription:
 	text "Golpea con fuerza"
-	next "antes de cambiar"
+	next "antes de cambiar."
 	done
 
 RapidSpinDescription:
