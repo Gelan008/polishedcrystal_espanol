@@ -264,7 +264,7 @@ MomErrandText:
 	done
 
 MomDoItText:
-	text "¡Animo, <PLAYER>!"
+	text "¡Ánimo, <PLAYER>!"
 
 	para "¡Te apoyaré en"
 	line "todo momento!"

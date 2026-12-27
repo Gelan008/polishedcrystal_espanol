@@ -117,14 +117,14 @@ CherrygroveBayGalarianBirdsScript:
 	waitbutton
 	endtext
 .GreatTreeText
-	text "¡Es el Gran Arbol"
+	text "¡Es el Gran Árbol"
 	line "de Ciudad Cerezo!"
 	done
 
 .LikeToUseItemText
 	text "¿Quieres usar un"
 	line "Cebo en el Gran"
-	cont "Arbol?"
+	cont "Árbol?"
 	done
 
 .WhichLureText
@@ -229,7 +229,7 @@ TrainerSwimmerfTara:
 	jumpthistextfaceplayer
 
 	text "Al norte de aquí"
-	line "está el Gran Arbol"
+	line "está el Gran Árbol"
 	cont "de Ciudad Cerezo."
 
 	para "Dicen que aves"

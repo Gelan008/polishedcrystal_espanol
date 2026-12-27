@@ -192,7 +192,7 @@ CeladonMansionManagerScript:
 	db 5 ; items
 	; this order is meaningful to calculate the new nature
 	db "Picante@" ; atk
-	db "Acido@" ; def
+	db "Ácido@" ; def
 	db "Dulce@" ; spe
 	db "Seco@" ; sat
 	db "Amargo@" ; sdf

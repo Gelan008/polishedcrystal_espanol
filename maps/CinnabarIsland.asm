@@ -143,7 +143,7 @@ CinnabarIslandSignText:
 	done
 
 CinnabarIslandVolcanoWarningSignText:
-	text "PRECAUCION"
+	text "PRECAUCIÓN"
 
 	para "El Volcán de Isla"
 	line "Canela duerme,"

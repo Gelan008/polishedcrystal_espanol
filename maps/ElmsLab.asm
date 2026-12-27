@@ -1203,7 +1203,7 @@ ElmAfterTheftText7:
 	done
 
 ElmStudyingEggText:
-	text "Elm: ¡Animo! ¡Te"
+	text "Elm: ¡Ánimo! ¡Te"
 	line "llamaré si sé algo"
 	cont "sobre el Huevo!"
 	done

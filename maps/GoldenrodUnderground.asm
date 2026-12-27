@@ -792,7 +792,7 @@ GoldenrodUndergroundWeAreNotOpenTodayText:
 
 GoldenrodUndergroundNoEntryText: ; text > text
 	text "PROHIBIDO EL PASO"
-	line "A PARTIR DE AQUI"
+	line "A PARTIR DE AQUÍ"
 	done
 
 PiersMicrophoneText:

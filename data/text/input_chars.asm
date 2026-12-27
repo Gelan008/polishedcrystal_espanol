@@ -5,7 +5,7 @@ NameInputLower:
 	rawchar "abcdefghi"
 	rawchar "jklmnopqr"
 	rawchar "stuvwxyz-"
-	rawchar "é'dñÑúÚüë0"
+	rawchar "éñÑúÚü&%0"
 	rawchar "123456789"
 	assert_table_length 9 * 5
 
@@ -14,8 +14,8 @@ NameInputUpper:
 	rawchar "ABCDEFGHI"
 	rawchar "JKLMNOPQR"
 	rawchar "STUVWXYZ "
-	rawchar "/()¥<PK><MN>★♥♪"
-	rawchar "?!♂♀.,:&%"
+	rawchar "/()ÁÍÓ★♥♪"
+	rawchar "?!♂♀.,:<PK><MN>"
 	assert_table_length 9 * 5
 
 MailEntry_Uppercase:
@@ -24,7 +24,7 @@ MailEntry_Uppercase:
 	rawchar "KLMNOPQRST"
 	rawchar "UVWXYZ?!…:"
 	rawchar "1234567890"
-	rawchar "<PK><MN><PO><KE>&♂♀¥×/"
+	rawchar "<PK><MN>ÁÍÓ&♂♀×/"
 	assert_table_length 10 * 5
 
 MailEntry_Lowercase:
@@ -32,7 +32,7 @@ MailEntry_Lowercase:
 	rawchar "abcdefghij"
 	rawchar "klmnopqrst"
 	rawchar "uvwxyz -.,"
-	rawchar "é'dñÑúÚüë()"
+	rawchar "é'dñÑúÚü¥()"
 	rawchar "“”'%↑↓№★♥♪"
 	assert_table_length 10 * 5
 
@@ -41,7 +41,7 @@ NameInputLowerQwerty:
 	rawchar "qwertyuio"
 	rawchar "asdfghjkl"
 	rawchar "zxcvbnmp-"
-	rawchar "éÑÚú'düëñ0"
+	rawchar "éÑÚú&ü%ñ0"
 	rawchar "123456789"
 	assert_table_length 9 * 5
 
@@ -50,8 +50,8 @@ NameInputUpperQwerty:
 	rawchar "QWERTYUIO"
 	rawchar "ASDFGHJKL"
 	rawchar "ZXCVBNMP "
-	rawchar "/()¥<PK><MN>★♥♪"
-	rawchar "?!♂♀.,:&%"
+	rawchar "/()ÁÍÓ★♥♪"
+	rawchar "?!♂♀.,:<PK><MN>"
 	assert_table_length 9 * 5
 
 MailEntryQwerty_Uppercase:
@@ -60,7 +60,7 @@ MailEntryQwerty_Uppercase:
 	rawchar "ASDFGHJKL:"
 	rawchar "ZXCVBNM?!…"
 	rawchar "1234567890"
-	rawchar "<PK><MN><PO><KE>&♂♀¥×/"
+	rawchar "<PK><MN>ÁÍÓ&♂♀×/"
 	assert_table_length 10 * 5
 
 MailEntryQwerty_Lowercase:
@@ -68,6 +68,6 @@ MailEntryQwerty_Lowercase:
 	rawchar "qwertyuiop"
 	rawchar "asdfghjkl-"
 	rawchar "zxcvbnm,. "
-	rawchar "éÑÚú'düëñ()"
+	rawchar "éÑÚú'dü¥ñ()"
 	rawchar "“”'%↑↓№★♥♪"
 	assert_table_length 10 * 5

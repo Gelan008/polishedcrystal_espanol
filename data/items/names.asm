@@ -311,7 +311,7 @@ endc
 
 	li "Fósil Hélix"
 	li "Fósil Domo"
-	li "Ambar Viejo"
+	li "Ámbar Viejo"
 
 	li "Carta Flor"
 	li "Carta Surf"

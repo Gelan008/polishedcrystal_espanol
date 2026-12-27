@@ -167,7 +167,7 @@ Text_SafariZoneNorthTutorQuestion:
 
 SafariZoneNorthAreaSignText:
 	text "Zona Safari"
-	line "Area Norte"
+	line "Área Norte"
 	done
 
 SafariZoneNorthRestHouseSignText:

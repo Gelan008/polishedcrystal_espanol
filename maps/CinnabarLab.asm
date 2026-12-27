@@ -376,10 +376,10 @@ CinnabarLabRoom3SignText:
 
 CinnabarLabRoom4SignText:
 	text "Sala de Pruebas"
-	line "del Proyecto Ambar"
+	line "del Proyecto Ámbar"
 
 	para "PROHIBIDO EL PASO"
-	line "SIN AUTORIZACION"
+	line "SIN AUTORIZACIÓN"
 	cont "DE NIVEL 5"
 	done
 

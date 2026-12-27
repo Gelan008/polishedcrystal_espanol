@@ -178,7 +178,7 @@ StartMenu::
 .SaveString:     db "Guardar@"
 .OptionString:   db "Opciones@"
 .ExitString:     db "Salir@"
-.PokegearString: db "<PO><KE>gear@"
+.PokegearString: db "#gear@"
 .QuitString:     db "Terminar@"
 
 .OpenMenu:

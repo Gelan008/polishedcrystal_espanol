@@ -127,7 +127,7 @@ PluralTable:
 	plural "Piedra Oval",    "PiedrasOvales"
 	plural "Seta Grande",    "Setas Grandes"
 	plural "Fósil Hélix",    "Fósiles Hélix"
-	plural "Ambar Viejo",    "Ambares Viejo"
+	plural "Ámbar Viejo",    "Ámbares Viejo"
 	plural "Piedra Dura",    "Piedras Duras"
 	plural "Antiparaliz",    "Antiparaliz"
 	plural "Exp.Caram S",    "Exp.Caram S"

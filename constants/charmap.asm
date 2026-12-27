@@ -160,7 +160,7 @@ DEF FIRST_REGULAR_TEXT_CHAR EQU $7f
 	charmap "Ñ",        $c4
 	charmap "ú",        $c5
 	charmap "Ú",        $c6
-	charmap "ë",        $c7
+	charmap "Á",        $c7
 
 	charmap "é",        $c8
 	charmap "É",        $c9
@@ -172,8 +172,8 @@ DEF FIRST_REGULAR_TEXT_CHAR EQU $7f
 	charmap "¿",        $ce
 	charmap "¡",        $cf
 
-	charmap "<PO>",     $d0
-	charmap "<KE>",     $d1
+	charmap "Í",        $d0
+	charmap "Ó",        $d1
 	charmap "<PK>",     $d2
 	charmap "<MN>",     $d3
 

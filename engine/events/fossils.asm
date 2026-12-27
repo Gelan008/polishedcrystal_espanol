@@ -98,7 +98,7 @@ HelixAmberMenuDataHeader:
 	db $80 ; flags
 	db 3 ; items
 	db "Fósil Hélix@"
-	db "Ambar Viejo@"
+	db "Ámbar Viejo@"
 	db "Cancelar@"
 
 DomeAmberMenuDataHeader:
@@ -111,7 +111,7 @@ DomeAmberMenuDataHeader:
 	db $80 ; flags
 	db 3 ; items
 	db "Fósil Domo@"
-	db "Ambar Viejo@"
+	db "Ámbar Viejo@"
 	db "Cancelar@"
 
 HelixDomeAmberMenuDataHeader:
@@ -125,7 +125,7 @@ HelixDomeAmberMenuDataHeader:
 	db 4 ; items
 	db "Fósil Hélix@"
 	db "Fósil Domo@"
-	db "Ambar Viejo@"
+	db "Ámbar Viejo@"
 	db "Cancelar@"
 
 ResurrectHelixFossil:
@@ -187,7 +187,7 @@ AskDomeFossilText:
 
 AskOldAmberText:
 	text "¿Quieres revivir"
-	line "el Ambar Viejo?"
+	line "el Ámbar Viejo?"
 	done
 
 ResurrectingPokemonText:

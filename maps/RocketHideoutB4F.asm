@@ -164,7 +164,7 @@ RocketHideoutB4FMeetLeadersScript:
 
 	para "¿Qué hay del"
 	line "proyecto del"
-	cont "Gran Arbol?"
+	cont "Gran Árbol?"
 	done
 
 .SparkIntro2Text:
@@ -598,7 +598,7 @@ RocketHideoutB4FDefeatedAllLeadersScript:
 
 	para "Por eso es"
 	line "importante el"
-	cont "Gran Arbol."
+	cont "Gran Árbol."
 
 	para "Candela: El árbol"
 	line "es muy antiguo,"
