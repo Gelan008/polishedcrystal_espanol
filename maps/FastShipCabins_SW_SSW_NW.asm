@@ -57,10 +57,10 @@ GenericTrainerBeautyCassie:
 	line "para curar un mal"
 	cont "de amores."
 
-	para "Pero este viaje en"
-	line "el S.S. Aqua es"
-	cont "muy corto para"
-	cont "llorar."
+	para "Pero el S.S. Aqua"
+	line "va tan rápido que"
+	cont "no da tiempo a"
+	cont "olvidar."
 	done
 
 TrainerGuitaristmClyde:
