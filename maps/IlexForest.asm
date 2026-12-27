@@ -1124,9 +1124,9 @@ Text_IlexForestLyraGoodbye:
 	para "Estoy exhausta,"
 	line "¡mejor me marcho!"
 
-	para "Deberías descansar"
-	line "tú también,"
-	cont "<PLAYER>!"
+	para "¡Deberías"
+	line "descansar tú"
+	cont "también, <PLAYER>!"
 
 	para "¡Nos vemos!"
 	done

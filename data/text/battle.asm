@@ -162,7 +162,7 @@ BattleText_UserHurtByItem:
 	line "sufrió daño por"
 	cont ""
 	text_ram wStringBuffer1
-	text "."
+	text "!"
 	prompt
 
 BattleText_UserItemLetItMoveFirst::
@@ -1409,7 +1409,7 @@ SafeguardProtectText:
 	prompt
 
 MagnitudeText:
-	text "Magnitud "
+	text "¡Magnitud "
 	text_decimal wTextDecimalByte, 1, 2
 	text "!"
 	prompt

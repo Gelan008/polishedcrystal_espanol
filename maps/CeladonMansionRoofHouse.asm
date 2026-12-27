@@ -76,7 +76,7 @@ CeladonMansionRoofHousePharmacistScript:
 	line "muy pesados!"
 
 	para "¡Y cuando dejó de"
-	line "pedalear, ¡la bici"
+	line "pedalear, la bici"
 	cont "iba hacia atrás!"
 
 	para "¡Era como si"

@@ -50,16 +50,18 @@ TreeItemEncounter:
 	ld a, [wCurWingQuantity]
 	dec a
 	jr z, .no_plural
-	push hl
-.find_terminator
-	ld a, [hli]
-	cp '@'
-	jr nz, .find_terminator
-	dec hl
-	ld a, 's'
-	ld [hli], a
-	ld [hl], '@'
-	pop hl
+	; "Pluma Vigor" -> "Plumas Vigor"
+	ld hl, wStringBuffer1 + ITEM_NAME_LENGTH
+	ld de, wStringBuffer1 + ITEM_NAME_LENGTH - 1
+	ld b, ITEM_NAME_LENGTH - STRLEN("Pluma")
+.shift_loop
+	ld a, [de]
+	dec de
+	ld [hld], a
+	dec b
+	jr nz, .shift_loop
+	ld [hl], 's'
+	ld hl, wStringBuffer1
 .no_plural
 	ld de, wStringBuffer4
 	ld bc, ITEM_NAME_LENGTH

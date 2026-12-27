@@ -435,7 +435,12 @@ TextCommand_PLURAL:
 	dec a
 	ret z
 
-	; Try to pattern match the previous string with the plural table below.
+	; Try to pattern match the previous string with the plural table.
+	; The strings to pluralize are always in RAM, so it is safe to switch banks.
+	ldh a, [hROMBank]
+	push af
+	ld a, BANK(PluralTable)
+	rst Bankswitch
 	push hl
 	push bc
 
@@ -476,6 +481,8 @@ TextCommand_PLURAL:
 	pop bc
 	rst PlaceString
 	pop hl
+	pop af
+	rst Bankswitch
 	ret
 
 .no_match
@@ -489,8 +496,6 @@ TextCommand_PLURAL:
 	pop bc
 	push bc
 	jr .check_match_loop
-
-INCLUDE "data/text/plural_table.asm"
 
 TextScroll::
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY

@@ -338,7 +338,7 @@ VermilionMachokeOwnerText:
 
 	para "Era un Machop hace"
 	line "tres años, pero"
-	cont "ya evolucionó!"
+	cont "¡ya evolucionó!"
 	done
 
 VermilionMachokeText:

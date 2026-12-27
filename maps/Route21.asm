@@ -112,9 +112,9 @@ GenericTrainerSwimmermDuane:
 	done
 
 .SeenText:
-	text "¡Nadar entrena todo"
-	line "el cuerpo y te"
-	cont "pone fuerte!"
+	text "¡Nadar entrena"
+	line "todo el cuerpo y"
+	cont "te pone fuerte!"
 	done
 
 .BeatenText:

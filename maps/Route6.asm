@@ -53,15 +53,16 @@ PokefanmRexBeatenText:
 GenericTrainerPokefanmAllan:
 	generictrainer POKEFANM, ALLAN, EVENT_BEAT_POKEFANM_ALLAN, PokefanmAllanSeenText, PokefanmAllanBeatenText
 
-	text "¡Mira mi Teddiursa!"
-	line "¿A que te derrite"
-	cont "el corazón?"
+	text "¡Mira mi"
+	line "Teddiursa! ¿A que"
+	cont "te derrite el"
+	cont "corazón?"
 	done
 
 PokefanmAllanSeenText:
-	text "¡Mi Teddiursa es el"
-	line "más mono de todo"
-	cont "el mundo!"
+	text "¡Mi Teddiursa es"
+	line "el más mono de"
+	cont "todo el mundo!"
 	done
 
 PokefanmAllanBeatenText:

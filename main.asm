@@ -726,6 +726,11 @@ SECTION "Weather System", ROMX
 INCLUDE "engine/overworld/weather.asm"
 
 
+SECTION "Plural Table", ROMX
+
+INCLUDE "data/text/plural_table.asm"
+
+
 SECTION "Exp Candy Names", ROMX
 
 INCLUDE "data/items/exp_candy_names.asm"

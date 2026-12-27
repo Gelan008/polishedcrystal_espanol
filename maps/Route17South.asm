@@ -140,7 +140,8 @@ GenericTrainerBikerAiden:
 BikerAidenSeenText:
 	text "¡Brum, brum!"
 	line "¿Qué tal mi"
-	cont "imitación de motor?"
+	cont "imitación de una"
+	cont "moto?"
 	done
 
 BikerAidenBeatenText:
@@ -151,8 +152,9 @@ BikerAidenBeatenText:
 GenericTrainerBikerDan:
 	generictrainer BIKER, DAN, EVENT_BEAT_BIKER_DAN, BikerDanSeenText, BikerDanBeatenText
 
-	text "Esta triste melodía"
-	line "va mucho conmigo…"
+	text "Esta melodía tan"
+	line "triste va mucho"
+	cont "conmigo…"
 	done
 
 BikerDanSeenText:

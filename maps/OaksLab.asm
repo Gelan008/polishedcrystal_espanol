@@ -424,7 +424,7 @@ OakYesKantoBadgesText:
 	cont "experiencia."
 
 	para "Con las ocho,"
-	line "podrás desafíar al"
+	line "podrás desafiar al"
 	cont "Alto Mando de"
 	cont "nuevo."
 

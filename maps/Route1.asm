@@ -28,7 +28,8 @@ GenericTrainerSchoolboyDanny:
 GenericTrainerSchoolboySherman:
 	generictrainer SCHOOLBOY, SHERMAN, EVENT_BEAT_SCHOOLBOY_SHERMAN, SchoolboyShermanSeenText, SchoolboyShermanBeatenText
 
-	text "Anotaré mis fallos."
+	text "Anotaré mis"
+	line "fallos."
 	done
 
 GenericTrainerCooltrainermFrench:
@@ -59,7 +60,8 @@ SchoolboyShermanSeenText:
 	done
 
 SchoolboyShermanBeatenText:
-	text "Revisaré la teoría."
+	text "Revisaré la"
+	line "teoría."
 	done
 
 CooltrainermFrenchSeenText:

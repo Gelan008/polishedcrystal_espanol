@@ -106,7 +106,7 @@ NurseTheUsualText:
 	text "¡Me alegra volver"
 	line "a verte, <PLAYER>!"
 
-	para "¿Lo de siempre,"
+	para "Lo de siempre,"
 	line "¿verdad?"
 	done
 
@@ -286,8 +286,7 @@ ContestResults_ConsolationPrizeText:
 	text "¡Los demás ganan"
 	line ""
 	text_ram wStringBuffer4
-	text " como pre-"
-	cont "mio consuelo!"
+	cont "de consolación!"
 	done
 
 ContestResults_DidNotWinText:

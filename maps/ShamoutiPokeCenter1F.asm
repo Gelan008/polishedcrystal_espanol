@@ -178,7 +178,7 @@ ShamoutiPokeCenter1FIvyScript:
 
 	para "así que sé que"
 	line "cuidarás muy bien"
-	cont "de este "
+	cont "de "
 	text_ram wStringBuffer3
 	text "."
 

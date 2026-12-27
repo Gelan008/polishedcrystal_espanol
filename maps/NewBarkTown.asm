@@ -324,8 +324,8 @@ Text_LyraIntro:
 	line "pero estabas"
 	cont "durmiendo."
 
-	para "¿Sabes que a veces"
-	line "ayudo al Prof. Elm"
+	para "Sabes que a veces"
+	line "ayudo al Prof.Elm,"
 	cont "¿verdad?"
 
 	para "Empezará un nuevo"

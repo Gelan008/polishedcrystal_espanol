@@ -44,12 +44,12 @@ FuchsiaAquarium1FRemoraidSign:
 .RemoraidText:
 	text "Nombre: Remoraid"
 
-	para "Usa su aleta dorsal"
-	line "como ventosa para"
-	cont "adherirse a un"
+	para "Usa la aleta de la"
+	line "cabeza como una"
+	cont "ventosa para ir"
 
-	para "Mantine y comer"
-	line "sus sobras."
+	para "sobre un Mantine y"
+	line "comer sus sobras."
 	done
 
 FuchsiaAquarium1FMantineSign:
@@ -149,7 +149,7 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 
 	para "Cambia de forma al"
 	line "morder a Slowpoke"
-	cont "para coevolucionar."
+	cont "y coevolucionan."
 	done
 
 .KrabbyText:
@@ -181,14 +181,15 @@ FuchsiaAquarium1FStaryuSign:
 .StaryuText:
 	text "Nombre: Staryu"
 
-	para "En series de héroes"
-	line "usan poderes que"
+	para "En las series de"
+	line "héroes usan"
+	cont "poderes que"
 	cont "emulan su gema."
 	done
 
 FuchsiaAquarium2FPosterText:
 	text "Rotamos #mon"
-	line "los fines de semana"
+	line "cada fin de semana"
 	cont "para variar."
 	done
 
@@ -225,8 +226,9 @@ FuchsiaAquarium2FPokefanMScript:
 	cont "Juego Safari…"
 
 	para "Hasta que decían"
-	line "tiempo y me echaban"
-	cont "por megafonía."
+	line "que era la hora y"
+	cont "me echaban por"
+	cont "megafonía."
 
 	para "Toma esto."
 	done

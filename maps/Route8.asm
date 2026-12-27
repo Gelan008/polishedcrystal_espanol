@@ -103,7 +103,7 @@ GenericTrainerCoupleMoeandlulu2:
 	generictrainer COUPLE, MOEANDLULU2, EVENT_BEAT_COUPLE_MOE_AND_LULU, CoupleMoeandlulu2SeenText, CoupleMoeandlulu2BeatenText
 
 	text "Lulu: Moe no es"
-	line "débil, tu tienes"
+	line "débil, ¡tú tienes"
 	cont "mucha fuerza!"
 	done
 

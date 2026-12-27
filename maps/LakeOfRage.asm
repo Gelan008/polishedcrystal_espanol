@@ -89,7 +89,7 @@ LakeOfRageAdvancedTipsSignText:
 	para "Poder Oculto puede"
 	line "ser de cualquier"
 if DEF(FAITHFUL)
-	cont "tipo, menos del"
+	cont "tipo, ¡menos del"
 	cont "tipo Hada!"
 else
 	cont "tipo, ¡incluido el"
@@ -241,7 +241,8 @@ LakeOfRageRedGyaradosScript:
 	end
 
 .GyaradosText:
-	text "Gyarados: Gyashaa!"
+	text "Gyarados:"
+	line "¡Gyashaa!"
 	done
 
 .RedScaleText:

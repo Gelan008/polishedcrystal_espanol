@@ -217,7 +217,7 @@ IvysLabNidorinoScript:
 	end
 
 IvysLabNidorinoText:
-	text "Nidorino: Gyun!"
+	text "Nidorino: ¡Gyun!"
 	done
 
 IvysLabWindowText:

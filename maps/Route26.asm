@@ -136,8 +136,8 @@ GenericTrainerCooltrainerfJoyce:
 	generictrainer COOLTRAINERF, JOYCE, EVENT_BEAT_COOLTRAINERF_JOYCE, CooltrainerfJoyceSeenText, CooltrainerfJoyceBeatenText
 
 	text "Vencí a 8 Líderes,"
-	line "pero la próxima vez"
-	cont "lo daré todo."
+	line "pero la próxima"
+	cont "vez lo daré todo."
 	done
 
 TrainerCooltrainerfBeth1:
@@ -237,9 +237,10 @@ GenericTrainerPsychicRichard:
 GenericTrainerBattleGirlRonda:
 	generictrainer BATTLE_GIRL, RONDA, EVENT_BEAT_BATTLE_GIRL_RONDA, BattleGirlRondaSeenText, BattleGirlRondaBeatenText
 
-	text "¡Por aquí pasan los"
-	line "más fuertes y puedo"
-	cont "luchar con todos!"
+	text "¡Por aquí pasan"
+	line "los más fuertes y"
+	cont "puedo luchar con"
+	cont "todos!"
 	done
 
 GenericTrainerFisherScott:
@@ -355,7 +356,8 @@ BattleGirlRondaBeatenText:
 FisherScottSeenText:
 	text "¡Hoy me siento con"
 	line "tanta energía que"
-	cont "vencería al Campeón!"
+	cont "podría vencer al"
+	cont "Campeón!"
 	done
 
 FisherScottBeatenText:

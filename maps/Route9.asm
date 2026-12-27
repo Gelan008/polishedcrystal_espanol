@@ -121,8 +121,9 @@ HikerTimBeatenText:
 	done
 
 HikerSidneySeenText:
-	text "¡Te diré un secreto"
-	line "si luchas conmigo!"
+	text "¡Te diré un"
+	line "secreto si luchas"
+	cont "conmigo!"
 	done
 
 HikerSidneyBeatenText:

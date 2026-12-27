@@ -14,7 +14,7 @@ BethExhilaratingRideText:
 
 BethDefeatedMonText:
 	text "¿Has visto antes"
-	line "a algún "
+	line "algún "
 	text_ram wStringBuffer4
 	text "?"
 
@@ -33,7 +33,7 @@ BethLostAMonText:
 	text "Acabo de ver a un"
 	line ""
 	text_ram wStringBuffer4
-	text " salvaje."
+	cont "salvaje."
 
 	para "Iba a atraparlo y"
 	line "vi que no me"

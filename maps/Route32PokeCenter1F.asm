@@ -143,7 +143,7 @@ Route32PokeCenter1FPokefanMScript:
 
 .Text3:
 	text "¡Youpi! ¡Así se"
-	line "hace! Me alegro"
+	line "hace! ¡Me alegro"
 	cont "tanto que voy a"
 	cont "darte esto!"
 	done

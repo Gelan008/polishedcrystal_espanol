@@ -54,6 +54,7 @@ TiffanyBattleRematchText:
 	done
 
 TiffanyItsAwfulText:
+	text "¡"
 	text_ram wStringBuffer4
 	text "!"
 

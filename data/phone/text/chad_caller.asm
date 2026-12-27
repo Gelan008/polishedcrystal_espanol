@@ -2,8 +2,8 @@ ChadObservingWildText:
 	text "Empecé a observar"
 	line ""
 	text_ram wStringBuffer4
-	text " salvajes"
-	cont "hace poco."
+	cont "salvajes hace"
+	cont "poco."
 
 	para "¡He aprendido un"
 	line "montón de cosas"
@@ -18,8 +18,8 @@ ChadDefeatedMonText:
 	text "Logré derrotar a"
 	line "un "
 	text_ram wStringBuffer4
-	text " salvaje"
-	cont "hace poco."
+	cont "salvaje hace"
+	cont "poco."
 
 	para "Con todo lo que"
 	line "estudio, ¡era de"
@@ -30,8 +30,8 @@ ChadLostAMonText:
 	text "Casi atrapo a un"
 	line ""
 	text_ram wStringBuffer4
-	text " salvaje,"
-	cont "pero se escapó."
+	cont "salvaje, pero"
+	cont "se escapó."
 
 	para "¡Tenía tantas"
 	line "ganas de poder"

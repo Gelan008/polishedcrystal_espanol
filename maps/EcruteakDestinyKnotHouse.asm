@@ -63,7 +63,7 @@ EcruteakDestinyKnotHouseCooltrainerFScript:
 	done
 
 .Text3:
-	text "¿Qué? ¿Los has"
+	text "¿Qué? ¡¿Los has"
 	line "visto y hasta los"
 	cont "has atrapado?!"
 

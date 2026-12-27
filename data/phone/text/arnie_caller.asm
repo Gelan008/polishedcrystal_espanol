@@ -83,7 +83,7 @@ ArnieReminderText:
 	text "Oye, ¿dónde estás"
 	line "ahora?"
 
-	para "¡Luchemos! Te"
+	para "¡Luchemos! ¡Te"
 	line "espero en"
 	cont ""
 	text_ram wStringBuffer5

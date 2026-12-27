@@ -20,8 +20,9 @@ InitialOptionDescriptions:
 	line "un stat y bajan"
 	cont "otro un 10%."
 
-	para "Introducidas en"
-	line "3 Generación."
+	para "Introducidas en la"
+	line "tercera"
+	cont "generación."
 	prompt
 
 .Abilities:
@@ -31,8 +32,9 @@ InitialOptionDescriptions:
 	para "dentro y fuera"
 	line "del combate."
 
-	para "Introducidas en"
-	line "3 Generación."
+	para "Introducidas en la"
+	line "tercera"
+	cont "generación."
 	prompt
 
 .PSS:
@@ -133,9 +135,11 @@ InitialOptionDescriptions:
 	line "y a variocolor sin"
 	cont "alterar sus stats."
 
-	para "No quita shinies."
-	line "Inspirado en"
-	cont "#mon Stadium."
+	para "No quita los"
+	line "variocolores."
+
+	para "Inspirado en"
+	line "#mon Stadium."
 	prompt
 
 

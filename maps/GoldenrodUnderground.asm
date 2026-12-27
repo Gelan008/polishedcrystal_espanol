@@ -145,7 +145,7 @@ GenericTrainerSupernerdTeru:
 	text "Me sé bien los"
 	line "tipos de #mon."
 
-	para "Pero yo sólo uso"
+	para "Pero yo solo uso"
 	line "un tipo de"
 	cont "#mon."
 	done

@@ -69,7 +69,7 @@ MrFujiText:
 	line "la bienvenida."
 
 	para "Mmm… Se nota que"
-	line "crias a tus"
+	line "crías a tus"
 	cont "#mon con mucho"
 	cont "amor y dedicación."
 

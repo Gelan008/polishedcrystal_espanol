@@ -203,7 +203,7 @@ NoisyForestPikabluScript:
 	sjump .Leave
 
 .PikabluText:
-	text "Marill: Rill!"
+	text "Marill: ¡Rill!"
 	done
 
 .OwnerText1:

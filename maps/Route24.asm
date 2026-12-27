@@ -167,7 +167,7 @@ Route24RocketAfterBattleText:
 	text "Vale. Decirte mi"
 	line "secreto voy yo."
 
-	para "Pieza Maquina"
+	para "Pieza Máquina"
 	line "robada por mí, en"
 	cont "Gimnasio Celeste"
 	cont "esconderla yo."

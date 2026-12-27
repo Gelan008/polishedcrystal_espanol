@@ -89,7 +89,7 @@ CeladonUniversity2FCooltrainerfScript:
 	done
 
 .Text3:
-	text "<PLAYER> le dió"
+	text "<PLAYER> le dio"
 	line "el Agua Fresca."
 	done
 

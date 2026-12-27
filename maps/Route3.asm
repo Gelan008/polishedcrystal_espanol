@@ -90,8 +90,9 @@ GenericTrainerYoungsterWarren:
 GenericTrainerFirebreatherOtis:
 	generictrainer FIREBREATHER, OTIS, EVENT_BEAT_FIREBREATHER_OTIS, .SeenText, .BeatenText
 
-	text "Si llueve cuesta un"
-	line "montón hacer fuego."
+	text "Si llueve, cuesta"
+	line "un montón hacer"
+	cont "fuego."
 	done
 
 .SeenText:

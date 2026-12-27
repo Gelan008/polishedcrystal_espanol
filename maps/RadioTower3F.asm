@@ -69,7 +69,7 @@ RadioTower3FCooltrainerFScript:
 	line "cuarto piso."
 
 	para "¡Por favor,"
-	line "¡sálvalo!"
+	line "sálvalo!"
 	done
 
 .NoRockets:

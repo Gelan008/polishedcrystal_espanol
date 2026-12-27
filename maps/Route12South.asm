@@ -94,8 +94,9 @@ GenericTrainerFisherKyler:
 	generictrainer FISHER, KYLER, EVENT_BEAT_FISHER_KYLER, .SeenText, .BeatenText
 
 	text "¿Es mejor entrenar"
-	line "#mon en vez de"
-	cont "capturar sin parar?"
+	line "#mon que andar"
+	cont "capturando sin"
+	cont "parar?"
 	done
 
 .SeenText:
@@ -149,8 +150,8 @@ GenericTrainerCoupleVicandtara1:
 	done
 
 .SeenText:
-	text "Vic: ¡Voy a lucirme"
-	line "ante Tara!"
+	text "Vic: ¡Voy a"
+	line "lucirme ante Tara!"
 	done
 
 .BeatenText:

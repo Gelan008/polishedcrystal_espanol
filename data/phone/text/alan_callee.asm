@@ -1,5 +1,5 @@
 AlanAnswerPhoneText:
-	text "Sí, soy "
+	text "¡Sí, soy "
 	text_ram wStringBuffer3
 	text "!"
 
@@ -8,7 +8,7 @@ AlanAnswerPhoneText:
 	done
 
 AlanAnswerPhoneDayText:
-	text "Sí, soy "
+	text "¡Sí, soy "
 	text_ram wStringBuffer3
 	text "!"
 
@@ -16,7 +16,7 @@ AlanAnswerPhoneDayText:
 	done
 
 AlanAnswerPhoneNiteText:
-	text "Sí, soy "
+	text "¡Sí, soy "
 	text_ram wStringBuffer3
 	text "!"
 
@@ -25,21 +25,21 @@ AlanAnswerPhoneNiteText:
 	done
 
 AlanGreetText:
-	text "¡Hola! Soy yo,"
+	text "¡Hola! ¡Soy yo,"
 	line ""
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 AlanGreetDayText:
-	text "¡Hola! Soy yo,"
+	text "¡Hola! ¡Soy yo,"
 	line ""
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 AlanGreetNiteText:
-	text "¡Hola! Soy yo,"
+	text "¡Hola! ¡Soy yo,"
 	line ""
 	text_ram wStringBuffer3
 	text "!"

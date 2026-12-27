@@ -314,7 +314,7 @@ LanceGetPasswordText:
 	done
 
 TeamRocketBaseB3FRocketText:
-	text "Urrggh… ¡El de la"
+	text "Urrggh… El de la"
 	line "capa es demasiado"
 	cont "fuerte…"
 	done

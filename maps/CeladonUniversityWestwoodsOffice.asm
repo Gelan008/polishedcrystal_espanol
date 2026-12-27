@@ -38,7 +38,8 @@ CeladonUniversityWestwoodsOfficeChildScript:
 
 .Text1:
 	text "¡Me dijeron que"
-	line "había pizza gratis"
+	line "habría pizza"
+	cont "gratis!"
 
 	para "¿Dónde está?"
 

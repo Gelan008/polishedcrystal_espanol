@@ -193,15 +193,16 @@ GenericTrainerYoungsterMikey:
 	generictrainer YOUNGSTER, MIKEY, EVENT_BEAT_YOUNGSTER_MIKEY, YoungsterMikeySeenText, YoungsterMikeyBeatenText
 
 	text "Lucharé contra más"
-	line "gente para mejorar."
+	line "gente y mejoraré."
 	done
 
 GenericTrainerBug_catcherDon:
 	generictrainer BUG_CATCHER, DON, EVENT_BEAT_BUG_CATCHER_DON, Bug_catcherDonSeenText, Bug_catcherDonBeatenText
 
-	text "Me quedé sin #"
-	line "Balls. Debí comprar"
-	cont "muchas más…"
+	text "Me he quedado sin"
+	line "# Balls. Debí"
+	cont "comprar muchas"
+	cont "más…"
 	done
 
 Route30_JoeysRattataAttacksMovement:
@@ -263,8 +264,9 @@ YoungsterMikeyBeatenText:
 	done
 
 Bug_catcherDonSeenText:
-	text "¡En vez de un bicho"
-	line "he encontrado a un"
+	text "¡En vez de un"
+	line "bicho, he"
+	cont "encontrado a un"
 	cont "entrenador!"
 	done
 
@@ -330,7 +332,7 @@ Route30TrainerTipsText:
 Route30AdvancedTipsText:
 	text "¡Consejo Avanzado!"
 
-	para "En combate, pulsa"
+	para "¡En combate, pulsa"
 	line "Select para elegir"
 	cont "a otro #mon!"
 

@@ -211,7 +211,7 @@ WiseTriosRoomSage3BlocksExitText:
 	cont "puede acceder a la"
 	cont "Torre Hojalata."
 
-	para "¡Pero ahora que"
+	para "Pero ahora que"
 	line "el trío legendario"
 	cont "ha despertado,"
 	cont "¡no puedes pasar!"

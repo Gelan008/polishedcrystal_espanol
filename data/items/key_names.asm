@@ -22,7 +22,7 @@ KeyItemNames::
 	li "Llave Magnét"
 	li "Llave Sótano"
 	li "Obj. Perdido"
-	li "PiezaMaquina"
+	li "PiezaMáquina"
 	li "Ala Arcoíris"
 	li "Ala Plateada"
 	li "Camp. Clara"

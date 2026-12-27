@@ -129,8 +129,8 @@ GenericTrainerHikerDent:
 	generictrainer HIKER, DENT, EVENT_BEAT_HIKER_DENT, .SeenText, .BeatenText
 
 	text "¡Encajaré genial"
-	line "con los del Gim."
-	cont "de Ciudad Plateada"
+	line "en el Gimnasio de"
+	cont "Ciudad Plateada!"
 	cont "¡Jo, jo, jo!"
 	done
 

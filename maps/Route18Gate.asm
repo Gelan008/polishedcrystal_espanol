@@ -79,5 +79,5 @@ Route17Route18GateCannotPassText:
 	para "Más adelante está"
 	line "el Camino de Bicis"
 	cont "y necesitas una"
-	cont "para poder pasar!"
+	cont "para poder pasar."
 	done

@@ -303,7 +303,7 @@ GenericTrainerAceDuoDanandcara1:
 
 .SeenText:
 	text "Dan: ¡No usaré"
-	line "dragones, ¡pero"
+	line "dragones, pero"
 	cont "soy muy fuerte!"
 	done
 

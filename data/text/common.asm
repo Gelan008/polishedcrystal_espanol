@@ -104,6 +104,7 @@ _HowManyDoYouWantToSellText::
 
 SECTION "_RecoveredSomeHPText", ROMX
 _RecoveredSomeHPText::
+	text "¡"
 	text_ram wStringBuffer1
 	line "recuperó "
 	text_decimal wCurHPAnimDeltaHP, 2, 3
@@ -154,6 +155,7 @@ _RevitalizedText::
 
 SECTION "_GrewToLevelText", ROMX
 _GrewToLevelText::
+	text "¡"
 	text_ram wStringBuffer1
 	text " subió"
 	line "al nivel "
@@ -1240,15 +1242,15 @@ _NPCTradeAfterText2::
 	text "¡Hola! ¡El"
 	line ""
 	text_ram wMonOrItemNameBuffer
-	text " que me"
-	cont "pasaste está bien!"
+	cont "que me pasaste"
+	cont "está bien!"
 	done
 
 SECTION "_NPCTradeIntroText3", ROMX
 _NPCTradeIntroText3::
 	text_ram wMonOrItemNameBuffer
-	text " es mono,"
-	line "pero no lo tengo."
+	line "es mono, pero"
+	cont "no lo tengo."
 
 	para "¿Tienes a"
 	line ""
@@ -2654,7 +2656,7 @@ _KarpGuruRecordText::
 	text "Récord Actual"
 	para ""
 	text_ram wStringBuffer1
-	text " atrapado por"
+	text ", por"
 	line ""
 	text_ram wMagikarpRecordHoldersName
 	text_promptbutton
@@ -3014,8 +3016,8 @@ _StartMenuContestEndText::
 
 SECTION "_ItemsTossOutHowManyText", ROMX
 _ItemsTossOutHowManyText::
-	text "¿Cuantos tiras?"
-	line ""
+	text "¿Cuántas unidades"
+	line "de "
 	text_ram wStringBuffer2
 	text_plural
 	text "?"
@@ -3666,7 +3668,7 @@ _MartBoughtText::
 
 SECTION "_SlotsBetHowManyCoinsText", ROMX
 _SlotsBetHowManyCoinsText::
-	text "¿Cuantas fichas"
+	text "¿Cuántas fichas"
 	line "vas a apostar?"
 	done
 
@@ -3809,9 +3811,10 @@ ResetInitialOptionsText::
 
 SECTION "_LearnedMoveText", ROMX
 _LearnedMoveText::
+	text "¡"
 	text_ram wMonOrItemNameBuffer
-	text " aprendió"
-	line ""
+	line "aprendió"
+	cont ""
 	text_ram wStringBuffer2
 	text "!"
 	text_sound SFX_DEX_FANFARE_50_79
@@ -3843,6 +3846,7 @@ _DidNotLearnMoveText::
 
 SECTION "_AskForgetMoveText", ROMX
 _AskForgetMoveText::
+	text "¡"
 	text_ram wMonOrItemNameBuffer
 	line "quiere aprender"
 	cont ""
@@ -3974,6 +3978,7 @@ _BuenaAskWhichPrizeText::
 
 SECTION "_BuenaIsThatRightText", ROMX
 _BuenaIsThatRightText::
+	text "¿"
 	text_ram wStringBuffer1
 	text "?"
 	line "¿Es eso?"
@@ -4042,7 +4047,7 @@ Text_Waitbutton_2::
 SECTION "_CurBoxFullText", ROMX
 _CurBoxFullText::
 	text_ram wStringBuffer1
-	text " está llena."
+	line "está llena."
 	prompt
 
 SECTION "_MonSentToPCText", ROMX
@@ -4081,20 +4086,18 @@ _ItemHappinessRoseButStatFellText::
 	text " se"
 	line "hizo más amigo."
 
-	para "¡La base "
+	para "¡Su base "
 	text_ram wStringBuffer2
-	line "de "
-	text_ram wStringBuffer1
-	text " bajó!"
+	line "bajó!"
 	prompt
 
 SECTION "_ItemStatRoseText", ROMX
 _ItemStatRoseText::
-	text "La "
-	text_ram wStringBuffer2
-	line "de "
+	text "¡"
 	text_ram wStringBuffer1
-	text " subió."
+	line "mejoró "
+	text_ram wStringBuffer2
+	text "!"
 	prompt
 
 SECTION "_ItemCantUseOnMonText", ROMX
@@ -4142,7 +4145,7 @@ Text_PPIsMaxedOut::
 	text "Los PP de"
 	line ""
 	text_ram wStringBuffer2
-	text " están al máximo."
+	cont "están al máximo."
 	prompt
 
 SECTION "Text_PPsIncreased", ROMX
@@ -4150,7 +4153,7 @@ Text_PPsIncreased::
 	text "Los PP de"
 	line ""
 	text_ram wStringBuffer2
-	text " aumentaron."
+	cont "aumentaron."
 	prompt
 
 SECTION "Text_PPsMaximized", ROMX
@@ -4158,7 +4161,7 @@ Text_PPsMaximized::
 	text "Los PP de"
 	line ""
 	text_ram wStringBuffer2
-	text " se maximizaron."
+	cont "se maximizaron."
 	prompt
 
 SECTION "_PPRestoredText", ROMX

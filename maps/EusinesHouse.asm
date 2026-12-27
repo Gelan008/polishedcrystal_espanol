@@ -210,8 +210,8 @@ EusineNoBeastsText:
 	line "<PLAYER>."
 
 	para "¿Has capturado ya"
-	line "a las perros"
-	cont "legendarias?"
+	line "a los perros"
+	cont "legendarios?"
 
 	para "………………"
 

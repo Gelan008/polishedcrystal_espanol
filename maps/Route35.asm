@@ -259,7 +259,7 @@ TrainerOfficerDirk:
 	text "La noche tiene su"
 	line "encanto, ¿sabes?"
 
-	para "¡Pero no te pases,"
+	para "Pero no te pases,"
 	line "¿vale?"
 	done
 

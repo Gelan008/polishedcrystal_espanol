@@ -1112,13 +1112,13 @@ PlacePartyMonBattleTower:
 	db "Primer@"
 
 .Second
-	db "Segun@"
+	db "Según@"
 
 .Third
 	db "Tercero@"
 
 .LastFoe
-	db "Ultimo@"
+	db "Último@"
 
 PartyMenuCheckEgg:
 	push hl
@@ -1326,7 +1326,7 @@ ChooseAMonString:
 UseOnWhichPKMNString:
 	db "¿Usar en <PK><MN>?@"
 WhichPKMNString:
-	db "¿Cual <PK><MN>?@"
+	db "¿Cuál <PK><MN>?@"
 TeachWhichPKMNString:
 	db "¿Enseñar a <PK><MN>?@"
 TutorWhichPKMNString:

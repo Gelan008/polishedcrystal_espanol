@@ -305,7 +305,7 @@ DayCareManText_GiveOddEgg:
 	line "tener este Huevo?"
 
 	para "¡Pues muy bien,"
-	line "¡te lo regalo!"
+	line "te lo regalo!"
 	done
 
 DayCareText_GotOddEgg:

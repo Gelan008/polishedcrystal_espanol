@@ -40,7 +40,7 @@ SaffronHitmontopKidHouseChildScript:
 	done
 
 .Text2:
-	text "¿Top… ¿Top? ¡TOP!"
+	text "¿Top…? ¿Top? ¡TOP!"
 	line "¡HITMONTOP! ♥"
 	done
 

@@ -103,7 +103,7 @@ OlivineLighthouse3FBattleGirlEmy:
 	line "a todos los de"
 	cont "la torre?"
 
-	para "¡Pues te queda una"
+	para "Pues te queda una"
 	line "rival: la alumna"
 	cont "de Aníbal… ¡yo!"
 

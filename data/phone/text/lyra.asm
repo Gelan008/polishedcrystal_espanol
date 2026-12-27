@@ -139,7 +139,7 @@ LyraPhoneSpecialText_LyrasEgg:
 	cont "de Kanto?"
 
 	para "¡Escucha, escucha!"
-	line "Dejé a mi"
+	line "¡Dejé a mi"
 	cont ""
 	text_ram wStringBuffer4
 	text " en la"

@@ -2263,7 +2263,7 @@ LugiaPokedexEntry::
 
 SECTION "HoOhPokedexEntry", ROMX
 HoOhPokedexEntry::
-	db "Arcoiris@"
+	db "Arcoíris@"
 	text "Se muestra ante"
 	next "entrenadores de"
 	next "corazón puro.@"

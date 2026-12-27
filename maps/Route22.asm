@@ -105,7 +105,7 @@ KukuiScript:
 	text "¡Hola de nuevo,"
 	line "<PLAYER>!"
 
-	para "¡He entrenado muy"
+	para "He entrenado muy"
 	line "duro desde nuestro"
 	cont "último combate,"
 	cont "¡sí señor!"

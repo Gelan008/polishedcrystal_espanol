@@ -133,8 +133,8 @@ CeladonUniversityClassroom1ImakuniScript:
 	line "bueno!"
 
 	para "Te daré una Baya,"
-	line "¡no digas a nadie"
-	cont "que perdí, ¿vale?"
+	line "pero no digas que"
+	cont "perdí, ¿vale?"
 	done
 
 CeladonUniversityClassroom1AndyText:

@@ -965,7 +965,7 @@ ElmText_Refused:
 	done
 
 ElmText_ResearchAmbitions:
-	text "Al anunciar mis"
+	text "¡Al anunciar mis"
 	line "hallazgos sabremos"
 	cont "más sobre los"
 	cont "misterios #mon!"
@@ -1100,7 +1100,7 @@ ElmDescribesMrPokemonText:
 	line "a todas partes y"
 	cont "encuentra rarezas."
 
-	para "Lástima que sólo"
+	para "Lástima que solo"
 	line "sean raras y no"
 	cont "muy útiles…"
 	done
@@ -1173,9 +1173,9 @@ if !DEF(DEBUG)
 	line "el desafío de los"
 	cont "Gimnasios #mon!"
 
-	para "¡El más cercano es"
-	line "el de Ciudad Malva"
-	cont "¡Pruébalo!"
+	para "¡El más cercano"
+	line "está en Ciudad"
+	cont "Malva! ¡Pruébalo!"
 endc
 	done
 

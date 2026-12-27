@@ -336,8 +336,9 @@ PokefanMDerekText_NotBragging:
 	done
 
 PokefanfRuthSeenText:
-	text "¡Mostremos nuestros"
-	line "#mon a la vez!"
+	text "¡Mostremos"
+	line "nuestros #mon"
+	cont "a la vez!"
 	done
 
 PokefanfRuthBeatenText:
@@ -376,7 +377,7 @@ Route39BeautyText:
 	line "la Torre Hojalata"
 	cont "de Ciudad Iris,"
 
-	para "¿o el Faro de"
+	para "o el Faro de"
 	line "Ciudad Olivo?"
 
 	para "¡La Torre Hojalata"

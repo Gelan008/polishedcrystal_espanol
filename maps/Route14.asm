@@ -116,8 +116,11 @@ GenericTrainerSchoolboyConnor:
 	generictrainer SCHOOLBOY, SCHOOLBOY_CONNOR, EVENT_BEAT_SCHOOLBOY_CONNOR, .SeenText, .BeatenText
 
 	text "Avanza paso a"
-	line "paso por el camino."
-	cont "Es un gran consejo"
+	line "paso por el"
+	cont "camino."
+
+	para "¡Es un gran"
+	line "consejo!"
 	done
 
 .SeenText:

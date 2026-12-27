@@ -155,7 +155,7 @@ CeruleanGymGuyScript:
 	line "ciernes!"
 
 	para "Como Misty no"
-	line "estaba, salí a"
+	line "estaba, ¡salí a"
 	cont "divertirme!"
 	cont "Je, je, je."
 	done
@@ -372,7 +372,7 @@ CeruleanGymGuyWinText:
 
 CeruleanGymFoundMachinePartText:
 	text "¡<PLAYER> halló"
-	line "la PiezaMaquina!"
+	line "la PiezaMáquina!"
 	done
 
 CeruleanGymSomethingUnderwaterText:

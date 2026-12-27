@@ -202,7 +202,7 @@ MystriStageCynthiaLeadText2:
 	para "Es de lo más"
 	line "intrigante."
 
-	para "Ese elegido será"
+	para "¿Ese elegido será"
 	line "un #mon?"
 	cont "¿O una persona?"
 	done

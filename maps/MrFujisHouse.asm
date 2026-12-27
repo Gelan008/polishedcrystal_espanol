@@ -39,13 +39,13 @@ MrFujisHouseLassText:
 	done
 
 MrFujisPsyduckText:
-	text "Psyduck: Gu-guwa?"
+	text "Psyduck: ¿Guguwa?"
 	done
 
 MrFujisNidorinoText:
-	text "Nidorino: Gyun!"
+	text "Nidorino: ¡Gyun!"
 	done
 
 MrFujisPidgeyText:
-	text "Pidgey: Pijji!"
+	text "Pidgey: ¡Pijji!"
 	done

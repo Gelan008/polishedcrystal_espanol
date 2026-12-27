@@ -1,9 +1,9 @@
 AlanGettingStrongerText:
 	text "¡Mi "
 	text_ram wStringBuffer4
-	text " se hace"
-	line "fuerte, tal como"
-	cont "había calculado!"
+	line "se hace fuerte,"
+	cont "tal como había"
+	cont "calculado!"
 	done
 
 AlanDefeatedMonText:

@@ -48,8 +48,9 @@ YoungsterOwenBeatenText:
 GenericTrainerYoungsterJason:
 	generictrainer YOUNGSTER, JASON, EVENT_BEAT_YOUNGSTER_JASON, YoungsterJasonSeenText, YoungsterJasonBeatenText
 
-	text "Atraparé más #mon"
-	line "en la hierba."
+	text "Atraparé más"
+	line "#mon en la"
+	cont "hierba."
 	done
 
 YoungsterJasonSeenText:

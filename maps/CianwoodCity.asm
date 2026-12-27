@@ -220,8 +220,8 @@ CianwoodCityFisherText:
 	cont "abierta más de"
 	cont "500 años."
 
-	para "¡Debe de ser algún"
-	line "récord, verdad?"
+	para "Debe de ser algún"
+	line "récord, ¿verdad?"
 	done
 
 EusineSuicuneText:

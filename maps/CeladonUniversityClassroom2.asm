@@ -47,7 +47,7 @@ CeladonUniversityClassroom2TeacherText:
 	done
 
 CeladonUniversityClassroom2YoungsterText:
-	text "¡Hojeando mis"
+	text "Hojeando mis"
 	line "apuntes a la"
 	cont "velocidad de…"
 

@@ -60,10 +60,12 @@ Route19ClearRocks:
 GenericTrainerSwimmerfDawn:
 	generictrainer SWIMMERF, DAWN, EVENT_BEAT_SWIMMERF_DAWN, SwimmerfDawnSeenText, SwimmerfDawnBeatenText
 
-	text "Se nada fácil hasta"
-	line "Islas Espuma…"
-	cont "¡Mi novio es un"
-	cont "quejica!"
+	text "Se nada fácil"
+	line "hasta las Islas"
+	cont "Espuma…"
+
+	para "¡Mi novio es un"
+	line "quejica!"
 	done
 
 GenericTrainerSwimmermTucker:

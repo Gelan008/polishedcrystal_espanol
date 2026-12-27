@@ -113,7 +113,7 @@ RageCandyBarMerchantTryOneText:
 
 	para "¡Deberías probar"
 if DEF(FAITHFUL)
-	line "un Caramelofuria!"
+	line "un Caramelo Furia!"
 else
 	line "un Pastel Furia!"
 endc
@@ -133,7 +133,7 @@ RageCandyBarMerchantNoRoomText:
 
 RageCandyBarMerchantSoldOutText:
 if DEF(FAITHFUL)
-	text "Caramelosfuria"
+	text "Caramelos Furia"
 else
 	text "Pasteles Furia"
 endc
@@ -179,7 +179,7 @@ MahoganyTownSignText:
 	done
 
 MahoganyTownSouvenirShopSignText1:
-	text "Sólo una tienda"
+	text "Solo una tienda"
 	line "de recuerdos"
 
 	para "Nada sospechoso"

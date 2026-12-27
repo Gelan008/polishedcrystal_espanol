@@ -123,7 +123,7 @@ GoldenrodHarborMagikarpScript:
 	text "¡Es un #mon"
 	line "Pez! ¿Eh?"
 
-	para "Sólo es un"
+	para "Solo es un"
 	line "muñeco…"
 	done
 

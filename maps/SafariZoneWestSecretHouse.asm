@@ -119,6 +119,6 @@ SafariZoneWestSecretHouseFlanneryScript:
 	text "Vale… Eh…"
 
 	para "¡No tengas corte"
-	line "en pedirmelo si"
+	line "en pedírmelo si"
 	cont "te apetece!"
 	done

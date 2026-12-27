@@ -446,7 +446,7 @@ Text_Route31ReadingMail:
 	done
 
 Text_Route31TutorSleepTalk:
-	text "¡Por solo una"
+	text "Por solo una"
 	line "Hoja Plata,"
 
 	para "¡puedo enseñar a"

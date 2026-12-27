@@ -32,7 +32,7 @@ GenericTrainerSwimmerfBarbara:
 	generictrainer SWIMMERF, BARBARA, EVENT_BEAT_SWIMMERF_BARBARA, .SeenText, .BeatenText
 
 	text "¡La marea me está"
-	line "arrastrando…"
+	line "arrastrando!"
 	done
 
 .SeenText:

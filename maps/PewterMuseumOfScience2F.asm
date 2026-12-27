@@ -156,7 +156,7 @@ Text_Museum2FTutorSeismicToss:
 
 Text_Museum2FTutorQuestion:
 	text "¿Quieres que le"
-	line "enseñe a alguíen"
+	line "enseñe a alguien"
 	cont "Mov. Sísmico?"
 	done
 

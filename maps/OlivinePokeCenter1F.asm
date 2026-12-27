@@ -33,7 +33,7 @@ PokemonJournalJasmineScript:
 	line "¡Líder Yasmina!"
 
 	para "Dicen que habla de"
-	line "moda con Érika, la"
+	line "moda con Erika, la"
 	cont "Líder de Azulona."
 	done
 

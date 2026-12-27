@@ -82,7 +82,7 @@ GenericTrainerSuperNerdMiguel:
 	done
 
 YoungsterJoshSeenText:
-	text "¿Has venido a"
+	text "Has venido a"
 	line "explorar la cueva,"
 	cont "¿verdad?"
 

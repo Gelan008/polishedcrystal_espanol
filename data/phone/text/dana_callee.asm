@@ -57,9 +57,9 @@ DanaGreetNiteText:
 DanaGenericText:
 	text "Mi "
 	text_ram wStringBuffer4
-	text " tiene"
-	line "tanta energía que"
-	cont "da hasta miedo."
+	line "tiene tanta"
+	cont "energía que da"
+	cont "hasta miedo."
 
 	para "¿Cómo están"
 	line "tus #mon?"

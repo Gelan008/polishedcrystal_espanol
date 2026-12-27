@@ -7,7 +7,8 @@ ReenaMonsIsAPerfectMatchText:
 	text "?"
 
 	para "Sí, exacto. Ese"
-	line "monisimo "
+	line "monísimo"
+	cont ""
 	text_ram wStringBuffer4
 	text "."
 
@@ -53,7 +54,7 @@ ReenaBattleRematchText:
 	text "!"
 
 	para "¡No me hagas"
-	line "esperar, ¿vale?"
+	line "esperar! ¿Vale?"
 	done
 
 ReenaHangUpText:

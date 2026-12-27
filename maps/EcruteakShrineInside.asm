@@ -187,7 +187,8 @@ EcruteakShrineInsideSageText:
 	done
 
 EcruteakShrineInsideFurretText:
-	text "Furret: ¡Dook-dook!"
+	text "Furret: ¡Dook,"
+	line "dook!"
 	done
 
 EcruteakShrineInsideAltarText:

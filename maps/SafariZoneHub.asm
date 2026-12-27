@@ -39,7 +39,7 @@ GenericTrainerBug_maniacKai:
 	done
 
 Bug_maniacKaiSeenText:
-	text "¿Mi Venonat ha"
+	text "¡¿Mi Venonat ha"
 	line "evolucionado a"
 	cont "un Venomoth?!"
 	done

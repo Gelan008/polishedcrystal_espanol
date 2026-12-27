@@ -291,9 +291,9 @@ RuinsOfAlphAdvancedTipsSignText:
 	para "¡La #dex es una"
 	line "gran herramienta!"
 
-	para "El mapa muestra un"
-	line "icono amarillo si"
-	cont "hay un #mon"
+	para "¡El mapa muestra"
+	line "un icono amarillo"
+	cont "si hay un #mon"
 	cont "justo donde estás!"
 	done
 

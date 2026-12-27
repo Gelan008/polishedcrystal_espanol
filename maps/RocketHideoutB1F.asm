@@ -124,7 +124,7 @@ RocketHideoutB1FPicnickerZane:
 	text "Tienes una buena"
 	line "chispa, sí."
 
-	para "¡Manténla viva!"
+	para "¡Mantenla viva!"
 	done
 
 RocketHideoutB1FBattleGirlSasha:

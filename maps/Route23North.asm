@@ -58,8 +58,8 @@ Route23NorthHealOfficerScript:
 	text "¡La Liga #mon"
 	line "te espera!"
 
-	para "¡No te rindas,"
-	line "¿vale?"
+	para "¡No te rindas!"
+	line "¿Vale?"
 	done
 
 .IntroText:

@@ -71,8 +71,8 @@ GenericTrainerSwimmermConrad:
 	generictrainer SWIMMERM, CONRAD, EVENT_BEAT_SWIMMERM_CONRAD, .SeenText, .BeatenText
 
 	text "Las olas reflejan"
-	line "los rayos UV. Ponte"
-	cont "crema solar."
+	line "los rayos UV."
+	cont "Ponte crema solar."
 	done
 
 .SeenText:

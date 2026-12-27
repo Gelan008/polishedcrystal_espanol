@@ -98,7 +98,7 @@ PewterCityPokefanMScript:
 	endtext
 
 .Text1:
-	text "¡La especialidad"
+	text "La especialidad"
 	line "de Plateada:"
 	cont "¡Rokikos!"
 

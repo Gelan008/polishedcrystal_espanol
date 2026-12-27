@@ -143,7 +143,7 @@ FastShipLazySailorLeavesMovement2:
 PILookerSeenText:
 	text "¡¿QUÉEE?!"
 
-	para "…¿Cómo supiste"
+	para "…¡¿Cómo supiste"
 	line "que soy de la"
 	cont "Policía"
 	cont "Internacional?!"

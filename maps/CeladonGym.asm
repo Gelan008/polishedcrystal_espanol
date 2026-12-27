@@ -223,7 +223,7 @@ TwinsJoandzoe1SeenText:
 	text "¡Te enseñaremos"
 	line "movimientos"
 	cont "#mon que Erika"
-	cont "nos enseñó."
+	cont "nos enseñó!"
 	done
 
 TwinsJoandzoe1BeatenText:

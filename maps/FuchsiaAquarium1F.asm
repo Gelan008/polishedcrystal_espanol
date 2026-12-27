@@ -89,7 +89,8 @@ FuchsiaAquarium1FGoldeenOrQwilfishSign:
 	line "tóxicos para crear"
 
 	para "veneno en su"
-	line "cuerpo y protegerse."
+	line "cuerpo y así"
+	cont "protegerse."
 	done
 
 FuchsiaAquarium1FMagikarpSign:
