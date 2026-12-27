@@ -1,5 +1,5 @@
 JackAnswerPhoneText:
-	text "Hola. Soy "
+	text "Hola. Soy"
 	line ""
 	text_ram wStringBuffer3
 	text "…"
@@ -9,7 +9,7 @@ JackAnswerPhoneText:
 	done
 
 JackAnswerPhoneDayText:
-	text "Hola. Soy "
+	text "Hola. Soy"
 	line ""
 	text_ram wStringBuffer3
 	text "…"
@@ -19,7 +19,7 @@ JackAnswerPhoneDayText:
 	done
 
 JackAnswerPhoneNiteText:
-	text "Hola. Soy "
+	text "Hola. Soy"
 	line ""
 	text_ram wStringBuffer3
 	text "…"

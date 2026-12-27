@@ -1819,7 +1819,7 @@ WingCase_MonSelected:
 	db "¿Cuántos usar?    @"
 
 OnlyXWillBeAppliedText:
-	text "Solo "
+	db "Solo "
 XWillBeAppliedText:
 	text_decimal wItemQuantityChangeBuffer, 1, 3
 	text " tendrán"

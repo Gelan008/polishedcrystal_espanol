@@ -1,5 +1,5 @@
 ErinAnswerPhoneText:
-	text "Sí, soy "
+	text "Sí, soy"
 	line ""
 	text_ram wStringBuffer3
 	text "…"
@@ -10,7 +10,7 @@ ErinAnswerPhoneText:
 	done
 
 ErinAnswerPhoneDayText:
-	text "Sí, soy "
+	text "Sí, soy"
 	line ""
 	text_ram wStringBuffer3
 	text "…"
@@ -21,7 +21,7 @@ ErinAnswerPhoneDayText:
 	done
 
 ErinAnswerPhoneNiteText:
-	text "Sí, soy "
+	text "Sí, soy"
 	line ""
 	text_ram wStringBuffer3
 	text "…"

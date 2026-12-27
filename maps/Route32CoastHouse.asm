@@ -61,7 +61,7 @@ GourmetManiacScript:
 	text "¡Huy, qué bien"
 	line "huele!"
 
-	para "¿Aceptarías "
+	para "¿Aceptarías"
 	line ""
 	text_decimal hMoneyTemp, 3, 7
 	text "¥ por ello?"

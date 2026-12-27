@@ -14,7 +14,7 @@ _HeyItsFruitText::
 
 SECTION "_ObtainedOneFruitText", ROMX
 _ObtainedOneFruitText::
-	text "¡Obtuviste "
+	text "¡Obtuviste"
 	line ""
 	text_ram wStringBuffer3
 	text "!"

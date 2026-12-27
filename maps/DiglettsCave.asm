@@ -83,7 +83,7 @@ DiglettsCaveFossilManiacScript:
 	text "¡Oye, genial! Deja"
 	line "que lo vea."
 
-	para "Te daré "
+	para "Te daré"
 	line ""
 	text_decimal hMoneyTemp, 3, 7
 	text "¥ por"

@@ -53,7 +53,7 @@ JoeyTopPercentageText: ; TODO: use this text from HGSS
 	text "."
 
 	para "¡Está entre los"
-	line "mejores "
+	line "mejores"
 	cont ""
 	text_ram wStringBuffer4
 	text "!"

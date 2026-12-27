@@ -1,5 +1,5 @@
 HueyAnswerPhoneText:
-	text "Sí, soy "
+	text "Sí, soy"
 	line ""
 	text_ram wStringBuffer3
 	text "."
@@ -9,7 +9,7 @@ HueyAnswerPhoneText:
 	done
 
 HueyAnswerPhoneDayText:
-	text "Sí, soy "
+	text "Sí, soy"
 	line ""
 	text_ram wStringBuffer3
 	text "."
@@ -19,7 +19,7 @@ HueyAnswerPhoneDayText:
 	done
 
 HueyAnswerPhoneNiteText:
-	text "Sí, soy "
+	text "Sí, soy"
 	line ""
 	text_ram wStringBuffer3
 	text "."

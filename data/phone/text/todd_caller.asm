@@ -14,7 +14,7 @@ ToddDefeatedMonText:
 	para "Ahora vencemos a"
 	line "los "
 	text_ram wStringBuffer4
-	text " "
+	text ""
 	cont "fácilmente."
 
 	para "Debería retar al"

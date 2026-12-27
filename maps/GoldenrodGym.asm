@@ -234,7 +234,7 @@ WhitneyWhatDoYouWantText:
 
 WhitneyPlainBadgeText:
 	text "La Medalla"
-	line "Planicie te "
+	line "Planicie te"
 	cont "permite usar"
 
 	para "Fuerza fuera del"

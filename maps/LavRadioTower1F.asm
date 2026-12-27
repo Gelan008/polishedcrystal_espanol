@@ -152,7 +152,7 @@ LavRadioTower1FDirectoryText:
 
 LavRadioTower1FPokeFluteSignText:
 	text "Anima a tus"
-	line "#mon con los "
+	line "#mon con los"
 	cont "suaves sonidos de"
 	cont "la # Flauta,"
 	cont "canal 20."
