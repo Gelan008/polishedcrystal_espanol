@@ -34,8 +34,9 @@ NationalParkBugContest_MapScriptHeader:
 BugCatchingContestant1AScript:
 	jumpthistextfaceplayer
 
-	text "Don: ¡Voy a ganar!"
-	line "No me molestes."
+	text "Rafa: ¡Voy a"
+	line "ganar! No me"
+	cont "molestes."
 	done
 
 BugCatchingContestant2AScript:
@@ -50,7 +51,7 @@ BugCatchingContestant2AScript:
 BugCatchingContestant3AScript:
 	jumpthistextfaceplayer
 
-	text "Nick: Entreno a"
+	text "Nano: Entreno a"
 	line "#mon rápidos"
 	cont "para combatir."
 	done
@@ -58,7 +59,7 @@ BugCatchingContestant3AScript:
 BugCatchingContestant4AScript:
 	jumpthistextfaceplayer
 
-	text "William: No me"
+	text "Guille: No me"
 	line "preocupa ganar."
 
 	para "Solo busco #mon"
@@ -68,7 +69,7 @@ BugCatchingContestant4AScript:
 BugCatchingContestant5AScript:
 	jumpthistextfaceplayer
 
-	text "Benny: ¡Ssh! Vas a"
+	text "Tino: ¡Ssh! Vas a"
 	line "asustar a Scyther."
 
 	para "Hablamos luego."
@@ -77,7 +78,7 @@ BugCatchingContestant5AScript:
 BugCatchingContestant6AScript:
 	jumpthistextfaceplayer
 
-	text "Barry: Debilita a"
+	text "Benito: Debilita a"
 	line "los #mon bicho"
 	cont "antes de lanzar"
 	cont "la # Ball."
@@ -96,7 +97,7 @@ BugCatchingContestant7AScript:
 BugCatchingContestant8AScript:
 	jumpthistextfaceplayer
 
-	text "Josh: Colecciono"
+	text "Kai: Colecciono"
 	line "#mon bicho"
 	cont "desde bebé."
 
@@ -107,7 +108,7 @@ BugCatchingContestant8AScript:
 BugCatchingContestant9AScript:
 	jumpthistextfaceplayer
 
-	text "Johnny: Si te da"
+	text "Juanma: Si te da"
 	line "tiempo a charlar,"
 	cont "¡busca bichos!"
 	done
@@ -115,9 +116,10 @@ BugCatchingContestant9AScript:
 BugCatchingContestant10AScript:
 	jumpthistextfaceplayer
 
-	text "Kipp: He estudiado"
-	line "mucho sobre los"
-	cont "#mon Bicho."
+	text "Koldo: He"
+	line "estudiado mucho"
+	cont "sobre los #mon"
+	cont "Bicho."
 
 	para "¡Ganaré seguro!"
 	done

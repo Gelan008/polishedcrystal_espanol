@@ -81,7 +81,7 @@ TullyNoItemText:
 
 TullyForwardText:
 	text "Sip, al habla"
-	line "Tully…"
+	line "Óscar…"
 
 	para "¿<PLAYER>? ¿Qué?"
 	line "¿Te has perdido?"

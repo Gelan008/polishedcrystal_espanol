@@ -551,8 +551,8 @@ TrainerCooltrainerfIrene:
 	iftrue_jumptext CooltrainerfIreneAfterText2
 	jumpthistext
 
-	text "Irene: ¡Mi hermana"
-	line "Kate te dará una"
+	text "Mar: ¡Mi hermana"
+	line "Lisa te dará una"
 	cont "lección por esto!"
 	done
 
@@ -565,8 +565,8 @@ TrainerCooltrainerfJenn:
 	iftrue_jumptext CooltrainerfJennAfterText2
 	jumpthistext
 
-	text "Jenn: ¡No te fíes!"
-	line "¡Mi hermana Kate"
+	text "Ilda: ¡No te fíes!"
+	line "¡Mi hermana Lisa"
 	cont "es muy dura!"
 	done
 
@@ -585,7 +585,7 @@ TrainerCooltrainerfKate:
 	jumpthisopenedtext
 
 CooltrainerfKateAfterText:
-	text "Kate: Siento que"
+	text "Lisa: Siento que"
 	line "te atacáramos así."
 
 	para "No creíamos que"
@@ -765,17 +765,17 @@ PokefanmBrandonBeatenText:
 	done
 
 CooltrainerfIreneSeenText:
-	text "Irene: ¡Kyaaah!"
+	text "Mar: ¡Kyaaah!"
 	line "¡Nos han pillado!"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "Irene: ¡Auuuch!"
+	text "Mar: ¡Auuuch!"
 	line "¡Qué fuerza!"
 	done
 
 CooltrainerfIreneAfterText2:
-	text "Irene: ¿A que esta"
+	text "Mar: ¿A que esta"
 	line "playa mola mucho?"
 
 	para "¡Es nuestro rincón"
@@ -783,36 +783,36 @@ CooltrainerfIreneAfterText2:
 	done
 
 CooltrainerfJennSeenText:
-	text "Jenn: ¡No vencerás"
-	line "a Irene y te irás"
+	text "Ilda: ¡No vencerás"
+	line "a Mar y te irás"
 	cont "de rositas!"
 	done
 
 CooltrainerfJennBeatenText:
-	text "Jenn: ¡Lo siento,"
-	line "Irene! ¡Hermana!"
+	text "Ilda: ¡Lo siento,"
+	line "Mar! ¡Hermana!"
 	done
 
 CooltrainerfJennAfterText2:
-	text "Jenn: La luz del"
+	text "Ilda: La luz del"
 	line "sol hace que el"
 	cont "cuerpo sea fuerte."
 	done
 
 CooltrainerfKateSeenText:
-	text "Kate: ¡Te pasaste"
+	text "Lisa: ¡Te pasaste"
 	line "un pelo con mis"
 	cont "hermanitas!"
 	done
 
 CooltrainerfKateBeatenText:
-	text "Kate: ¡No! No me"
+	text "Lisa: ¡No! No me"
 	line "creo que haya"
 	cont "perdido."
 	done
 
 CooltrainerfKateOfferPowerHerbText:
-	text "Kate: Qué fuerza"
+	text "Lisa: Qué fuerza"
 	line "tienes. No tuve"
 	cont "opción."
 

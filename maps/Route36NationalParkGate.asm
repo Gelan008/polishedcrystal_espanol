@@ -250,7 +250,7 @@ BugCatchingContestant1BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant1BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Don: ¡Me ganaste!"
+	text "Rafa: ¡Me ganaste!"
 	line "¡No lo haces nada"
 	cont "mal!"
 	done
@@ -270,7 +270,7 @@ BugCatchingContestant3BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant3BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Nick: ¡Bien hecho!"
+	text "Nano: ¡Bien hecho!"
 	line "Criaré mejor a"
 	cont "mis #mon."
 	done
@@ -280,7 +280,7 @@ BugCatchingContestant4BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant4BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "William: ¿Ganaste"
+	text "Guille: ¿Ganaste"
 	line "tú? ¿Qué has"
 	cont "atrapado?"
 	done
@@ -290,7 +290,7 @@ BugCatchingContestant5BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant5BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Benny: ¡Bravo!"
+	text "Tino: ¡Bravo!"
 	line "¡Te has ganado mi"
 	cont "respeto!"
 	done
@@ -300,9 +300,9 @@ BugCatchingContestant6BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant6BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Barry: Ese #mon"
-	line "que has atrapado…"
-	cont "¡es una pasada!"
+	text "Benito: ¡Lo que"
+	line "has atrapado es"
+	cont "una pasada!"
 	done
 
 BugCatchingContestant7BScript:
@@ -323,7 +323,7 @@ BugCatchingContestant8BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant8BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Josh: ¡No me creo"
+	text "Kai: ¡No me creo"
 	line "haber perdido al"
 	cont "cazar bichos…!"
 	done
@@ -333,7 +333,7 @@ BugCatchingContestant9BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant9BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Johnny: La próxima"
+	text "Juanma: La próxima"
 	line "vez ganaré yo."
 	done
 
@@ -342,7 +342,7 @@ BugCatchingContestant10BScript:
 	iffalse_jumptextfaceplayer BugCatchingContestant10BStillCompetingText
 	jumpthistextfaceplayer
 
-	text "Kipp: ¿Me darías"
+	text "Koldo: ¿Me darías"
 	line "algún consejo?"
 
 	para "Quiero aprender de"
@@ -370,7 +370,7 @@ Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText:
 
 
 BugCatchingContestant1BStillCompetingText:
-	text "Don: La suerte"
+	text "Rafa: La suerte"
 	line "cuenta mucho aquí."
 
 	para "Nunca sabes qué"
@@ -386,7 +386,7 @@ BugCatchingContestant2BStillCompetingText:
 
 
 BugCatchingContestant3BStillCompetingText:
-	text "Nick: A lo mejor"
+	text "Nano: A lo mejor"
 	line "te dan más puntos"
 
 	para "por un #mon de"
@@ -395,7 +395,7 @@ BugCatchingContestant3BStillCompetingText:
 
 
 BugCatchingContestant4BStillCompetingText:
-	text "William: Bueno,"
+	text "Guille: Bueno,"
 	line "yo me doy por"
 	cont "satisfecho,"
 
@@ -405,14 +405,14 @@ BugCatchingContestant4BStillCompetingText:
 
 
 BugCatchingContestant5BStillCompetingText:
-	text "Benny: Una vez"
+	text "Tino: Una vez"
 	line "atrapé un Scyther,"
 	cont "pero no gané."
 	done
 
 
 BugCatchingContestant6BStillCompetingText:
-	text "Barry: Es fácil"
+	text "Benito: Es fácil"
 	line "ganar con #mon"
 	cont "de nivel alto."
 
@@ -429,21 +429,21 @@ BugCatchingContestant7BStillCompetingText:
 
 
 BugCatchingContestant8BStillCompetingText:
-	text "Josh: ¡He oído que"
+	text "Kai: ¡He oído que"
 	line "alguien ganó con"
 	cont "un Caterpie!"
 	done
 
 
 BugCatchingContestant9BStillCompetingText:
-	text "Johnny: Creía que"
+	text "Juanma: Creía que"
 	line "sacaría una mejor"
 	cont "puntuación…"
 	done
 
 
 BugCatchingContestant10BStillCompetingText:
-	text "Kipp: Estudio un"
+	text "Koldo: Estudio un"
 	line "montón, pero no"
 	cont "basta para ganar."
 	done

@@ -2584,10 +2584,10 @@ ContestJudging_FirstPlaceText::
 	text_pause
 	text "…"
 
-	para "¡"
+	para ""
 	text_ram wBugContestWinnerName
 	text ","
-	line "que atrapó a"
+	line "¡que atrapó a"
 	cont ""
 	text_ram wStringBuffer1
 	text "!@"
@@ -2605,10 +2605,10 @@ ContestJudging_FirstPlaceScoreText::
 SECTION "ContestJudging_SecondPlaceText", ROMX
 ContestJudging_SecondPlaceText::
 	text "En segundo lugar,"
-	line "¡"
+	line ""
 	text_ram wBugContestWinnerName
 	text ","
-	para "que atrapó a"
+	para "¡que atrapó a"
 	line ""
 	text_ram wStringBuffer1
 	text "!@"
@@ -2625,10 +2625,10 @@ ContestJudging_SecondPlaceScoreText::
 SECTION "ContestJudging_ThirdPlaceText", ROMX
 ContestJudging_ThirdPlaceText::
 	text "En tercer lugar,"
-	line "¡"
+	line ""
 	text_ram wBugContestWinnerName
 	text ","
-	para "que atrapó a"
+	para "¡que atrapó a"
 	line ""
 	text_ram wStringBuffer1
 	text "!@"

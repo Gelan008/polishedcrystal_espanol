@@ -5,7 +5,7 @@ ErinAskNumber1Text:
 	para "¡Debo entrenar"
 	line "mucho más duro!"
 
-	para "Soy Erin. ¿Nos"
+	para "Soy Elisa. ¿Nos"
 	line "damos el número"
 	cont "para volver a"
 	cont "luchar pronto?"
@@ -29,8 +29,9 @@ ErinNumberDeclinedText:
 	text "Oh… Qué pena…"
 
 	para "Si quieres luchar,"
-	line "¡ven a ver a Erin!"
-	cont "¡Esa soy yo!"
+	line "¡ven a ver a"
+	cont "Elisa! ¡Esa soy"
+	cont "yo!"
 	done
 
 ErinPhoneFullText:

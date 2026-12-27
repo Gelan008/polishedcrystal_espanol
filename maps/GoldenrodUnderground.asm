@@ -167,8 +167,8 @@ GenericTrainerPokemaniacDonald:
 	cont "Tengo un consejo."
 
 	para "El Montañero de la"
-	line "Ruta 33, Anthony,"
-	cont "es un buen tipo."
+	line "Ruta 33, Luis, es"
+	cont "un buen tipo."
 
 	para "Te llamará si ve"
 	line "algún #mon"

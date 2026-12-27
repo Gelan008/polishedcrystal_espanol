@@ -36,7 +36,7 @@ GenericTrainerSupernerdHugh:
 	done
 
 SupernerdHughSeenText:
-	text "¡Ey, Markus!"
+	text "¡Ey, Marc!"
 	done
 
 SupernerdHughBeatenText:

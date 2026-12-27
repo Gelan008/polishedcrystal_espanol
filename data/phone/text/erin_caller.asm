@@ -31,8 +31,9 @@ ErinLostAMonText:
 	done
 
 ErinBattleRematchText:
-	text "Soy Erin. ¿Quieres"
-	line "luchar de nuevo?"
+	text "Soy Elisa."
+	line "¿Quieres luchar"
+	cont "de nuevo?"
 
 	para "¡Esta vez no voy"
 	line "a perder!"

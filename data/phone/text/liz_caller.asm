@@ -53,7 +53,7 @@ LizBattleRematchText:
 
 LizWrongNumberText:
 	text "Hola, Tania. ¿Cómo"
-	line "estás? Soy Liz."
+	line "estás? Soy Lisi."
 
 	para "¡Me aburro mucho!"
 

@@ -68,7 +68,7 @@ PokemaniacMillerBeatenText:
 	done
 
 SupernerdMarkusSeenText:
-	text "¡Eh, Hugh!"
+	text "¡Eh, Toni!"
 	done
 
 SupernerdMarkusBeatenText:
