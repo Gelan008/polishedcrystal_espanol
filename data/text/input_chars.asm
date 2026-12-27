@@ -5,7 +5,7 @@ NameInputLower:
 	rawchar "abcdefghi"
 	rawchar "jklmnopqr"
 	rawchar "stuvwxyz-"
-	rawchar "éñÑúÚü&%0"
+	rawchar "éñÑúÚü&'d0"
 	rawchar "123456789"
 	assert_table_length 9 * 5
 
@@ -41,7 +41,7 @@ NameInputLowerQwerty:
 	rawchar "qwertyuio"
 	rawchar "asdfghjkl"
 	rawchar "zxcvbnmp-"
-	rawchar "éÑÚú&ü%ñ0"
+	rawchar "éÑÚú&ü'dñ0"
 	rawchar "123456789"
 	assert_table_length 9 * 5
 
