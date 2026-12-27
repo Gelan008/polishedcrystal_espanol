@@ -14,8 +14,8 @@ MonMenuOptionStrings:
 	li "Cambiar"
 	li "Objeto"
 	li "Salir"
-	li "Mail"
-	li "Error!"
+	li "Carta"
+	li "¡Error!"
 	assert_list_length NUM_MONMENUVALUES
 
 MonMenuOptions:

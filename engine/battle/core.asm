@@ -8426,7 +8426,7 @@ ReadAndPrintLinkBattleRecord:
 	text "Récord <PLAYER>"
 	done
 .Result:
-	text "Result  Vic  Der Emp"
+	text "Result. Vic  Der Emp"
 	done
 .Total:
 	text "Total   Vic  Der Emp"

@@ -78,10 +78,10 @@ BattleText_EnemyCantEscape:
 
 if DEF(DEBUG)
 DealtXDamageText:
-	text "Dealt "
+	text "Daño de "
 	text_decimal wCurDamage, 2, 5
-	text " dmg"
-	line "before roll."
+	text ","
+	line "antes del azar."
 	prompt
 endc
 

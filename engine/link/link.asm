@@ -1192,7 +1192,7 @@ LinkTrade_TradeSummaryMenu:
 	; If you trade that #MON, you won't be able to battle.
 	text_farend _LinkTradeCantBattleText
 .String_Summary_Trade:
-	text "Summary   Trade"
+	text "Datos     Cambio"
 	done
 
 .Text_Abnormal:
@@ -1785,7 +1785,7 @@ PlaceWaitingTextAndSyncAndExchangeNybble:
 	jmp ApplyAttrAndTilemapInVBlank
 
 .Waiting:
-	text "Waiting…!"
+	text "¡Espera…!"
 	done
 
 LoadTradeScreenGFX:
@@ -2757,7 +2757,7 @@ PlaceWaitingText::
 	jmp DelayFrames
 
 .Waiting:
-	db "Waiting…!@"
+	db "¡Espera…!@"
 
 Serial_SyncAndExchangeNybble::
 	vc_hook Wireless_WaitLinkTransfer

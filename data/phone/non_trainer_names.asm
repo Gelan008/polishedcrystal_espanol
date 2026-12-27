@@ -19,7 +19,7 @@ NonTrainerCallerNames:
 	done
 .elm:
 	text  "Prof.Elm:"
-	next1 "   #mon Prof."
+	next1 "   Prof. #mon"
 	done
 .bikeshop:
 	text  "Marabicicletas:"

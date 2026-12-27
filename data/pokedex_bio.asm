@@ -30,7 +30,7 @@ MediumSlow: db "MedioLento@"
 Slow:       db "Lenta@"
 Slower:     db "Más Lenta@"
 Slowest:    db "Muy Lenta@"
-Unknown:    db "Unknown@"
+Unknown:    db "Desconocida@"
 
 BodyColorNames:
 ; entries correspond to colors (see constants/pokemon_data_constants.asm)

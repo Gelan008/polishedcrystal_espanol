@@ -257,8 +257,8 @@ INCLUDE "gfx/stats/pink_page.pal"
 	done
 
 .Rental_OT:
-	text  "Rental"
-	next1 "  #mon"
+	text  "#mon"
+	next1 "alquilado"
 	done
 
 .ExpPointStr:

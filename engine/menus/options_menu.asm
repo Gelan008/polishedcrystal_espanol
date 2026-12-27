@@ -157,7 +157,7 @@ Options_TextSpeed:
 .Fast:
 	db "Rápido @"
 .Instant:
-	db "Instant@"
+	db "Al acto@"
 
 Options_BattleEffects:
 	ld hl, wOptions1

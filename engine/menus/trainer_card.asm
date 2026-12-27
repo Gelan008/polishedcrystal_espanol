@@ -411,8 +411,8 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 
 .Dex_PlayTime_BP:
 	text "#dex"
-	next "Tiemp Ju."
-	next "Battle Pts"
+	next "T. jugado"
+	next "Ptos. Bat."
 	next "        Medallas"
 	done
 

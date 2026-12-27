@@ -323,10 +323,10 @@ JudgeSystem::
 	jmp .restart
 
 .EVHeading:
-	db "Effort   @"
+	db "Esfuerzo @"
 
 .IVHeading:
-	db "Potential@"
+	db "Potencial@"
 
 .PrintStat:
 ; hl = coords, de = stat
