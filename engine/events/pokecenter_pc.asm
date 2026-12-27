@@ -48,7 +48,7 @@ PokemonCenterPC:
 .String_PlayersPC:  db "PC de <PLAYER>@"
 .String_BillsPC:    db "PC de Bill@"
 .String_OaksPC:     db "PC Prof.Oak@"
-.String_HallOfFame: db "Hall de la Fama@"
+.String_HallOfFame: db "Hall Fama@"
 .String_TurnOff:    db "Desconectar@"
 
 .WhichPC:
