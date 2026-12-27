@@ -1,9 +1,9 @@
 TrainerClassNames::
 	list_start
-	li "Entre. <PK><MN>" ; CAL
-	li "Entre. <PK><MN>" ; CARRIE
-	li "Entre. <PK><MN>" ; JACKY
-	li "Entre. <PK><MN>" ; EUNA
+	li "Entrenador"      ; CAL
+	li "Entrenadora"     ; CARRIE
+	li "Entrenador"      ; JACKY
+	li "Entrenadora"     ; EUNA
 	li "Líder"           ; FALKNER
 	li "Líder"           ; BUGSY
 	li "Líder"           ; WHITNEY
@@ -25,13 +25,13 @@ TrainerClassNames::
 	li "Líder"           ; SABRINA
 	li "Líder"           ; BLAINE
 	li "Líder"           ; BLUE
-	li "Entre. <PK><MN>" ; RED
-	li "Entre. <PK><MN>" ; LEAF
+	li "Entrenador"      ; RED
+	li "Entrenadora"     ; LEAF
 	li "Transeúnte"       ; RIVAL0
 	li "Rival"            ; RIVAL1
 	li "Rival"            ; RIVAL2
-	li "Entre. <PK><MN>" ; LYRA1
-	li "Entre. <PK><MN>" ; LYRA2
+	li "Entrenadora"     ; LYRA1
+	li "Entrenadora"     ; LYRA2
 	li "Joven"            ; YOUNGSTER
 	li "Cazabichos"      ; BUG_CATCHER
 	li "Campista"        ; CAMPER
@@ -61,7 +61,7 @@ TrainerClassNames::
 	li "Médium"           ; PSYCHIC_T
 	li "Bruja"            ; HEX_MANIAC
 	li "Pensador"         ; SAGE
-	li "Médium"           ; MEDIUM
+	li "Mentalista"       ; MEDIUM
 	li "Chica Kimono"     ; KIMONO_GIRL
 	li "Anciano"          ; ELDER
 	li "Alumnas"          ; SR_AND_JR
@@ -79,9 +79,9 @@ TrainerClassNames::
 	li "Agente"           ; PI
 	li "Científ."         ; SCIENTIST
 	li "Científ."         ; ROCKET_SCIENTIST
-	li "Viajero"          ; BOARDER
-	li "Esquiador"        ; SKIER
-	li "Kárateka"         ; BLACKBELT_T
+	li "Snowboarder"      ; BOARDER
+	li "Esquiadora"       ; SKIER
+	li "Karateka"         ; BLACKBELT_T
 	li "Luchadora"        ; BATTLE_GIRL
 	li "Domadragón"       ; DRAGON_TAMER
 	li "Ingeniero"        ; ENGINEER
@@ -123,12 +123,12 @@ TrainerClassNames::
 	li "Campeón"          ; STEVEN
 	li "Campeona"         ; CYNTHIA
 	li "Psíquico"         ; INVER
-	li "Entre. <PK><MN>"  ; CHERYL
-	li "Entre. <PK><MN>"  ; RILEY
-	li "Entre. <PK><MN>"  ; BUCK
-	li "Entre. <PK><MN>"  ; MARLEY
-	li "Entre. <PK><MN>"  ; MIRA
-	li "Entre. <PK><MN>"  ; ANABEL
+	li "Entrenadora"      ; CHERYL
+	li "Entrenador"       ; RILEY
+	li "Entrenador"       ; BUCK
+	li "Entrenadora"      ; MARLEY
+	li "Entrenadora"      ; MIRA
+	li "Entrenadora"      ; ANABEL
 	li "Galán"            ; DARACH
 	li "Señorita"         ; CAITLIN
 	li "Líder"            ; CANDELA
@@ -138,7 +138,7 @@ TrainerClassNames::
 	li "Luchadora"        ; MAYLENE
 	li "Nadador"          ; MARLON
 	li "Diseñadora"       ; VALERIE
-	li "Entre. <PK><MN>"  ; KUKUI
+	li "Entrenador"       ; KUKUI
 	li "Vocalista"        ; PIERS
 	li "Empleado"         ; LARRY
 	li "Surfista"         ; VICTOR
