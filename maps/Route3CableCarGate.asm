@@ -79,21 +79,21 @@ Route3CableCarGateReceptionistScript:
 	end
 
 .ReadyToGoUpText:
-	text "The cable car is"
-	line "ready to go up."
+	text "El teleférico está"
+	line "listo para subir."
 
-	para "Would you like"
-	line "to be on it?"
+	para "¿Quieres montar?"
 	done
 
 .AnotherTimeText:
-	text "Please ride with"
-	line "us another time."
+	text "Esperamos verte a"
+	line "bordo en otra"
+	cont "ocasión."
 	done
 
 .StepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Pasa por aquí, por"
+	line "favor."
 	done
 
 .ApproachCableCarMovement:
@@ -123,60 +123,58 @@ Route3CableCarGateNurseScript:
 	special RestartMapMusic
 	jumpthistext
 
-	text "Your #mon"
-	line "are fully healed."
+	text "¡Tus #mon están"
+	line "como nuevos!"
 	done
 
 .IntroText:
-	text "Hello!"
-	line "Welcome to our"
-	cont "#mon Ce--"
+	text "¡Hola!"
+	line "Te damos la"
+	cont "bienvenida al"
+	cont "Centro #m…"
 
-	para "Oops! Sorry,"
-	line "force of habit."
+	para "¡Uy! Perdona, es"
+	line "la costumbre."
 
-	para "This used to be"
-	line "the #mon Center"
-	cont "where I worked."
+	para "Esto era antes el"
+	line "Centro #mon"
+	cont "donde trabajaba."
 
-	para "It's a cable car"
-	line "station now,"
-	cont "but even so,"
+	para "Ahora es una"
+	line "estación de"
+	cont "teleférico, pero"
+	cont "aun así…"
 	prompt
 
 .HealText:
-	text "I can heal your"
-	line "#mon to perfect"
-	cont "health."
+	text "Puedo dejar a tus"
+	line "#mon en plena"
+	cont "forma."
 	done
 
 Route3CableCarGatePokefanMText:
-	text "A few years ago"
-	line "I sold a weird-"
+	text "Hace unos años"
+	line "le vendí a un"
+	cont "chico un Magikarp"
+	cont "de color raro…"
 
-	para "colored Magikarp"
-	line "to this boy…"
+	para "Creí que estaba"
+	line "enfermo, pero era"
+	cont "un #mon valioso"
+	cont "¡y era variocolor!"
 
-	para "I thought there"
-	line "was something"
-	cont "wrong with it."
-
-	para "Turns out it was"
-	line "a rare shiny"
-	cont "#mon!"
-
-	para "I could have made"
-	line "a lot more money!"
+	para "¡Habría ganado un"
+	line "montón de dinero!"
 	done
 
 Route3CableCarGateYoungsterText:
-	text "Many trainers are"
-	line "on the mountain."
+	text "Hay muchos"
+	line "entrenadores en"
+	cont "la montaña."
 
-	para "Many wild #mon"
-	line "too."
+	para "Y también muchos"
+	line "#mon salvajes."
 
-	para "You never know who"
-	line "or what you'll en-"
-	cont "counter."
+	para "¡Nunca sabes qué"
+	line "o a quién verás!"
 	done

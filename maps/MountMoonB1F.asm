@@ -25,7 +25,8 @@ MountMoonB1F_MapScriptHeader:
 MountMoonB1FPokefanmText:
 	text "Excavo en busca"
 	line "de fósiles aquí,"
-	cont "bajo el Mt. Moon."
+	cont "bajo el"
+	cont "Monte Moon."
 
 	para "A veces, Brock,"
 	line "Líder de Plateada,"

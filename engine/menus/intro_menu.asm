@@ -423,17 +423,17 @@ Continue:
 	jmp PrintText
 
 .GoDownstairsText:
-	text "Your save was"
-	line "successfully"
-	cont "patched."
+	text "Tu partida se ha"
+	line "actualizado"
+	cont "correctamente."
 
-	para "Please go straight"
-	line "downstairs."
+	para "Baja directamente"
+	line "por las escaleras."
 	prompt
 
 .NewDestinationText:
-	text "The stairs now"
-	line "lead to"
+	text "Las escaleras"
+	line "ahora llevan a:"
 	cont ""
 	text_ram wStringBuffer1
 	text "."

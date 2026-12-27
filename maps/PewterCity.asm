@@ -131,15 +131,14 @@ PewterCityPokefanMScript:
 	done
 
 PewterCitySuperNerdText:
-	text "Since Pewter City"
-	line "is surrounded by"
-	cont "mountains,"
+	text "Como Ciudad"
+	line "Plateada está"
+	cont "rodeada de"
+	cont "montañas,"
 
-	para "we plant lots of"
-	line "flowers to make"
-
-	para "things feel more"
-	line "lively."
+	para "plantamos muchas"
+	line "flores para darle"
+	cont "más alegría."
 	done
 
 PewterCityCooltrainerFText:
@@ -170,7 +169,8 @@ PewterCityCooltrainermText:
 PewterCityBugCatcherText:
 	text "Por la noche, los"
 	line "Clefairy salen a"
-	cont "jugar al Mt. Moon."
+	cont "jugar en el"
+	cont "Monte Moon."
 
 	para "Pero no todas las"
 	line "noches."
@@ -250,7 +250,7 @@ PewterCityMtMoonGiftShopSignText:
 	text "Hay un aviso aquí…"
 
 	para "Tienda de regalos"
-	line "del Mt. Moon"
+	line "del Monte Moon"
 	cont "¡Ya abierta!"
 	done
 

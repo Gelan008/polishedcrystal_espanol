@@ -241,7 +241,7 @@ MrPokemonsHouse_MrPokemonHealText:
 
 MrPokemonText_OddSouvenir:
 	text "¡Oh! ¡Esa"
-	line "Estatua Rara!"
+	line "Estatuilla Rara!"
 
 	para "Conseguí una igual"
 	line "en mi viaje a las"

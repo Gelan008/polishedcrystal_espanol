@@ -362,7 +362,8 @@ ElmPhoneEvoText_Pikachu:
 	text_ram wStringBuffer3
 	line "evoluciona al"
 	cont "usar PiedraTrueno"
-	cont "o Estatua Rara."
+	cont "o Estatuilla"
+	cont "Rara."
 	prompt
 
 ElmPhoneEvoText_Gloom:
@@ -412,7 +413,8 @@ ElmPhoneEvoText_Exeggcute:
 	text_ram wStringBuffer3
 	line "evoluciona al"
 	cont "usar PiedraHoja"
-	cont "o Estatua Rara."
+	cont "o Estatuilla"
+	cont "Rara."
 	prompt
 
 ElmPhoneEvoText_Koffing:
@@ -429,7 +431,8 @@ ElmPhoneEvoText_Cubone:
 	text_ram wStringBuffer3
 	line "evoluciona al"
 	cont "nivel 28 o con"
-	cont "una Estatua Rara."
+	cont "una Estatuilla"
+	cont "Rara."
 	prompt
 
 ElmPhoneEvoText_Scyther:

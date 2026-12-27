@@ -5,7 +5,7 @@
 
 ItemNames::
 	list_start
-	li "Park Ball"
+	li "Parque Ball"
 
 	li "Poké Ball"
 	li "Super Ball"
@@ -41,7 +41,7 @@ ItemNames::
 	li "Hiperpoción"
 	li "Max Poción"
 
-	li "Antidoto"
+	li "Antídoto"
 	li "Antiquemar"
 	li "Antiparaliz"
 	li "Despertar"
@@ -72,9 +72,9 @@ ItemNames::
 	li "Limonada"
 	li "Leche Mu-mu"
 if DEF(FAITHFUL)
-	li "Carmel Furia"
+	li "Caram. Furia"
 else
-	li "Carmel Furia"
+	li "Caram. Furia"
 endc
 	li "Rokikos"
 
@@ -170,7 +170,7 @@ endc
 	li "Repartir Exp"
 
 	li "Pañuelo Seda"
-	li "Cinturon Neg"
+	li "Cinturón Neg"
 	li "Pico Afilado"
 	li "FlechaVeneno"
 	li "Arena Fina"
@@ -285,10 +285,10 @@ endc
 	li "Electrizador"
 	li "Magmatizador"
 	li "Colmillagudo"
-	li "Garrafilada "
+	li "Garrafilada"
 	li "Piedra Oval"
-	li "Estatua Rara"
-	li "Cable Link"
+	li "Estat. Rara"
+	li "Cordón Unión"
 
 	li "Hoja Plata"
 	li "Hoja Oro"
@@ -307,7 +307,7 @@ endc
 	li "Tr. Estrella"
 	li "Ladrillo"
 	li "Hueso Raro"
-	li "Cola Slowpoke"
+	li "ColaSlowpoke"
 
 	li "Fósil Hélix"
 	li "Fósil Domo"

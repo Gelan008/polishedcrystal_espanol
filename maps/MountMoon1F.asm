@@ -103,7 +103,7 @@ GenericTrainerBugManiacKenta:
 GenericTrainerLassMiriam:
 	generictrainer LASS, MIRIAM, EVENT_BEAT_LASS_MIRIAM, LassMiriamSeenText, LassMiriamBeatenText
 
-	text "El Mt. Moon es"
+	text "El Monte Moon es"
 	line "grande, pero te"
 	cont "acostumbrarás."
 	done

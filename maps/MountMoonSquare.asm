@@ -100,6 +100,6 @@ ClefairyFleeMovement:
 	step_end
 
 DontLitterSignText:
-	text "Plaza Mt. Moon"
+	text "Plaza Monte Moon"
 	line "No tirar basura"
 	done

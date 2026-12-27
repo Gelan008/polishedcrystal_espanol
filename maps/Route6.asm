@@ -187,7 +187,7 @@ Route6AdvancedTipsSignText:
 
 	para "como la Bola"
 	line "Férrea o el"
-	cont "Pañuelo Elegido."
+	cont "Pañuelo Elección."
 
 	para "¡Pero con Truco,"
 	line "el usuario puede"

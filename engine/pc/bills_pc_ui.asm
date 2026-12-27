@@ -3464,8 +3464,8 @@ BillsPC_LastPartyMon:
 	prompt
 
 BillsPC_MysteriousEgg:
-	text "That's a mysterious"
-	line "#mon Egg!"
+	text "¡Es un misterioso"
+	line "Huevo #mon!"
 	prompt
 
 BillsPC_MustSaveToContinue:

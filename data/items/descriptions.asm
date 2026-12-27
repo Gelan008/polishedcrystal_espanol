@@ -1356,7 +1356,7 @@ StarPieceDesc:
 	done
 
 BrickPieceDesc:
-	text "Trozo de azulejo."
+	text "Trozo de ladrillo."
 	next "Se vende barato."
 	done
 

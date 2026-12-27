@@ -163,10 +163,11 @@ ElmEggHatchedScript:
 	iffalsefwd ElmCheckGotEggAgain
 	jumpthisopenedtext
 
-	text "<PLAYER>? I thought"
-	line "the Egg hatched."
+	text "¿<PLAYER>? Creía"
+	line "que el Huevo ya"
+	cont "había nacido."
 
-	para "Where is the"
+	para "¿Dónde está el"
 	line "#mon?"
 	done
 

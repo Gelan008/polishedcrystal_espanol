@@ -66,26 +66,25 @@ RuggedRoadNorthFixBridgeCallback:
 GenericTrainerBattleGirlMei:
 	generictrainer BATTLE_GIRL, MEI, EVENT_BEAT_BATTLE_GIRL_MEI, .SeenText, .BeatenText
 
-	text "Pushing yourself"
-	line "a little further"
-	cont "every day."
+	text "Esforzarse un poco"
+	line "más cada día."
 
-	para "That's my training"
-	line "style."
+	para "Así es como yo"
+	line "entreno."
 	done
 
 .SeenText:
-	text "Training in harsh"
-	line "environments like"
+	text "Entrenar en sitios"
+	line "tan duros como"
+	cont "este es esencial"
 
-	para "this is essential"
-	line "if you want to be"
-	cont "your best."
+	para "para sacar lo"
+	line "mejor de ti."
 	done
 
 .BeatenText:
-	text "I see you've done"
-	line "your training."
+	text "Ya veo que has"
+	line "entrenado mucho."
 	done
 
 RuggedRoadNorthHikerScript:
@@ -100,28 +99,31 @@ RuggedRoadNorthHikerScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "When you reach the"
-	line "top, don't forget"
+	text "Cuando llegues a"
+	line "la cima, ¡dale las"
+	cont "gracias a tu"
 
-	para "to thank your"
-	line "lucky stone!"
+	para "piedra de la"
+	line "suerte!"
 	done
 
 .Text1:
-	text "It's not just your"
-	line "skills that get"
+	text "Para llegar a la"
+	line "cima de una dura"
+	cont "montaña,"
 
-	para "you to the top of"
-	line "a tough mountain."
+	para "no basta solo con"
+	line "tu habilidad."
 
-	para "Luck must be on"
-	line "your side to reach"
-	cont "the top!"
+	para "¡La suerte también"
+	line "tiene que estar de"
+	cont "tu lado!"
 
-	para "This Oval Stone I"
-	line "found feels lucky."
+	para "Encontré esta"
+	line "Piedra Oval y creo"
+	cont "que da suerte."
 
-	para "Here, take it!"
+	para "¡Toma, para ti!"
 	done
 
 RuggedRoadNorthFirebreatherScript:
@@ -129,29 +131,29 @@ RuggedRoadNorthFirebreatherScript:
 	iftrue_jumptextfaceplayer .FireText
 	jumpthistextfaceplayer
 
-	text "Huff… puff…"
+	text "Uf… Uf…"
 
-	para "Gathering wood for"
-	line "a fire tonight is"
-	cont "hard work,"
+	para "Recoger leña para"
+	line "la hoguera de esta"
+	cont "noche agota,"
 
-	para "but without it,"
-	line "I'd turn into a"
-	cont "NeverMeltIce."
+	para "pero, sin ella,"
+	line "acabaría hecho un"
+	cont "Antiderretir."
 	done
 
 .FireText:
-	text "Huff… puff…"
+	text "Uf… Uf…"
 
-	para "Keeping this fire"
-	line "lit is hard work,"
+	para "Mantener viva esta"
+	line "hoguera agota,"
 
-	para "but without it,"
-	line "I'd turn into a"
-	cont "NeverMeltIce."
+	para "pero, sin ella,"
+	line "acabaría hecho un"
+	cont "Antiderretir."
 	done
 
 RuggedRoadNorthCampfireText:
-	text "The campfire"
-	line "burns steadily."
+	text "La hoguera arde"
+	line "con calma."
 	done

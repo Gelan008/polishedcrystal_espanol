@@ -19,11 +19,12 @@ SafariZoneWestRestHouse_MapScriptHeader:
 	object_event  4,  2, SPRITE_PICNICKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, SafariZoneWestRestHouseTamerText, -1
 
 SafariZoneWestRestHouseTamerText:
-	text "Nobody's maintain-"
-	line "ing these rest"
-	cont "houses any more,"
+	text "Ya nadie cuida de"
+	line "estas Casas de"
+	cont "Descanso,"
 
-	para "so I'm catching up"
-	line "on the old #mon"
-	cont "Journal issues."
+	para "así que me pongo"
+	line "al día con los"
+	cont "números viejos de"
+	cont "Revista #mon."
 	done

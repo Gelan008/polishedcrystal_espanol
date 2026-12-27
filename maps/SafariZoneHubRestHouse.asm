@@ -21,19 +21,21 @@ SafariZoneHubRestHouse_MapScriptHeader:
 GenericTrainerBurglarPierce:
 	generictrainer BURGLAR, PIERCE, EVENT_BEAT_BURGLAR_PIERCE, .SeenText, .BeatenText
 
-	text "There's nothing"
-	line "worth stealing"
-	cont "here anyway."
+	text "De todas formas,"
+	line "aquí no hay nada"
+	cont "que valga la pena"
+	cont "robar."
 	done
 
 .SeenText:
-	text "Hey!"
-	line "Get outta here!"
-	cont "This is my turf!"
+	text "¡Eh!"
+	line "¡Largo de aquí!"
+	cont "¡Este es mi"
+	cont "territorio!"
 	done
 
 .BeatenText:
-	text "I'm sorry!"
+	text "¡Lo siento!"
 	done
 
 PokemonJournalKogaScript:

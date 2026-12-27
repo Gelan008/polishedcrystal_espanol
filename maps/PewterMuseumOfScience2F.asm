@@ -79,14 +79,14 @@ Museum2FMoonStoneSignpostScript:
 	jumpthistext
 
 	text "Meteorito caído"
-	line "en el Mt. Moon."
+	line "en el Monte Moon."
 	cont "(Piedra Lunar)"
 	done
 
 Museum2FScientistText:
 	text "Unos meteoritos"
 	line "cayeron junto al"
-	cont "Mt. Moon."
+	cont "Monte Moon."
 
 	para "Tenemos uno aquí"
 	line "en exposición."

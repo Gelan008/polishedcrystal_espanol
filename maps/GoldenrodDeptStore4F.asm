@@ -37,7 +37,7 @@ GoldenrodDeptStore4FCooltrainerMText:
 GoldenrodDeptStore4FBugCatcherText:
 	text "Hay 4 #mon que"
 	line "evolucionan con el"
-	cont "Cable Link:"
+	cont "Cordón Unión:"
 
 	para "¡Machoke, Kadabra,"
 	line "Graveler y"

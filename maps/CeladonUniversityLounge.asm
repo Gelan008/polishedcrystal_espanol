@@ -145,7 +145,7 @@ CeladonUniversityLoungeNeeshaScript:
 CeladonUniversityLoungeLassText:
 	text "El mes que viene"
 	line "iremos de viaje"
-	cont "al Mt. Moon."
+	cont "al Monte Moon."
 
 	para "¡Tal vez vea un"
 	line "Clefairy!"

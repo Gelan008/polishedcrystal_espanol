@@ -108,8 +108,8 @@ CeladonUniversityLibrary1FCooltrainermScript:
 .Text2:
 	text "Si quieres que tus"
 	line "#mon aguanten,"
-	cont "dales una"
-	cont "Cinta Focus."
+	cont "dales esa"
+	cont "Cinta Aguante."
 	done
 
 CeladonUniversityLibrary1FTeacherText:

@@ -40,8 +40,9 @@ Route5AdvancedTipsSignText:
 	done
 
 HouseForSaleSignText:
-	text "What's this?"
+	text "¿Qué es esto?"
 
-	para "House for Sale…"
-	line "Nobody lives here."
+	para "Casa en Venta…"
+	line "Aquí no vive"
+	cont "nadie."
 	done

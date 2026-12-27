@@ -38,7 +38,7 @@ ProfOaksAide2Script:
 .Explain
 	jumpthisopenedtext
 
-	text "Ese Cable Link"
+	text "Ese Cordón Unión"
 	line "les da los #mon"
 	cont "una sensación de"
 	cont "conexión que los"

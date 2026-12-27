@@ -78,21 +78,21 @@ MountMoonSquareCableCarGateReceptionistScript:
 	end
 
 .ReadyToGoDownText:
-	text "The cable car is"
-	line "ready to go down."
+	text "El teleférico está"
+	line "listo para bajar."
 
-	para "Would you like"
-	line "to be on it?"
+	para "¿Quieres montar?"
 	done
 
 .AnotherTimeText:
-	text "Please ride with"
-	line "us another time."
+	text "Esperamos verte a"
+	line "bordo en otra"
+	cont "ocasión."
 	done
 
 .StepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Pasa por aquí, por"
+	line "favor."
 	done
 
 .ApproachCableCarMovement:
@@ -114,43 +114,47 @@ MountMoonSquareCableCarGateHikerScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "If your #mon's"
-	line "stats get dropped,"
+	text "Si a tu #mon le"
+	line "bajan las"
+	cont "características,"
 
-	para "that Eject Pack"
-	line "will zip them back"
-	cont "out of the battle."
+	para "esa Mochila Escape"
+	line "lo sacará volando"
+	cont "del combate."
 	done
 
 .Text1:
-	text "The first time I"
-	line "climbed Mt.Moon,"
+	text "Cuando subí al"
+	line "Monte Moon por"
+	cont "primera vez,"
 
-	para "there was nothing"
-	line "at the top but"
-	cont "pure mountain air."
+	para "en la cima solo"
+	line "había aire puro de"
+	cont "montaña."
 
-	para "Now the cable car"
-	line "zips me back down."
+	para "Ahora el"
+	line "teleférico me baja"
+	cont "en un periquete."
 
-	para "I won't be needing"
-	line "this Eject Pack"
-	cont "after all."
+	para "Ya no voy a"
+	line "necesitar esta"
+	cont "Mochila Escape."
 	done
 
 MountMoonSquareCableCarGateLadyText:
-	text "Thanks to the"
-	line "cable car, people"
+	text "Gracias al"
+	line "teleférico, la"
+	cont "gente como yo,"
 
-	para "like me can appre-"
-	line "ciate this lovely"
+	para "que jamás habría"
+	line "podido subir a pie"
+	cont "al Monte Moon,"
 
-	para "square who could"
-	line "never have hiked"
+	para "puede disfrutar de"
+	line "esta plaza tan"
+	cont "bonita."
 
-	para "up Mt.Moon on our"
-	line "own."
-
-	para "Isn't technology"
-	line "useful?"
+	para "¿A que la"
+	line "tecnología es muy"
+	cont "útil?"
 	done
