@@ -29,7 +29,7 @@ GenericTrainerPILooker:
 	generictrainer PI, LOOKER, EVENT_BEAT_PI_LOOKER, PILookerSeenText, PILookerBeatenText
 
 	text "Mi nombre en clave"
-	line "es Looker."
+	line "es Handsome."
 
 	para "Así me llaman"
 	line "todos."

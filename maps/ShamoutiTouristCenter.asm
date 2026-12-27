@@ -85,7 +85,7 @@ endc
 
 .IntroText:
 	text "Buenas."
-	line "Soy Larry."
+	line "Soy Laureano."
 
 	para "Mi jefa me envió"
 	line "por negocios, pero"
@@ -118,8 +118,8 @@ endc
 
 .SeenText:
 	text "Un servidor,"
-	line "Laurel, queda a tu"
-	cont "disposición."
+	line "Laureano, queda a"
+	cont "tu disposición."
 	done
 
 .BeatenText:

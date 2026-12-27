@@ -1352,7 +1352,7 @@ SECTION "BlueGroup", ROMX
 BlueGroup:
 
 	def_trainer_class BLUE
-	def_trainer 1, "Blue"
+	def_trainer 1, "Azul"
 	tr_mon 67, PIDGEOT @ FOCUS_SASH, MALE
 		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
 		tr_evs 4 HP, 252 SAt, 252 Spe
@@ -1387,7 +1387,7 @@ else
 endc
 	end_trainer
 
-	def_trainer 2, "Blue"
+	def_trainer 2, "Azul"
 	tr_mon 73, PIDGEOT @ FOCUS_SASH, MALE
 		tr_extra NO_GUARD, SPE_UP_ATK_DOWN
 		tr_evs 4 HP, 252 SAt, 252 Spe
@@ -3484,28 +3484,28 @@ GruntMGroup:
 
 	; unused
 	def_trainer_class GRUNTM
-	def_trainer 1, "Grunt"
+	def_trainer 1, "Rocket"
 	end_trainer
 
-	def_trainer 2, "Grunt"
+	def_trainer 2, "Rocket"
 	tr_mon 8, RATTATA
 	tr_mon 10, ZUBAT
 	tr_mon 10, GASTLY
 	end_trainer
 
-	def_trainer 3, "Grunt"
+	def_trainer 3, "Rocket"
 	tr_mon 33, RATICATE, MALE | ALOLAN_FORM
 		tr_extra GLUTTONY
 	tr_mon 33, SNEASEL, MALE
 	end_trainer
 
-	def_trainer 4, "Grunt"
+	def_trainer 4, "Rocket"
 	tr_mon 32, GRIMER, MALE
 	tr_mon 33, HOUNDOUR, MALE
 	tr_mon 34, MUK, MALE | ALOLAN_FORM
 	end_trainer
 
-	def_trainer 5, "Grunt"
+	def_trainer 5, "Rocket"
 	tr_mon 31, RATTATA, MALE
 	tr_mon 33, HOUNDOUR, MALE
 	tr_mon 32, RATICATE, MALE
@@ -3513,140 +3513,140 @@ GruntMGroup:
 	tr_mon 33, MEOWTH, MALE
 	end_trainer
 
-	def_trainer 6, "Grunt"
+	def_trainer 6, "Rocket"
 	tr_mon 34, GOLBAT
 	tr_mon 34, VENOMOTH
 	end_trainer
 
-	def_trainer 7, "Grunt"
+	def_trainer 7, "Rocket"
 	tr_mon 33, KOFFING
 	tr_mon 33, GRIMER
 	tr_mon 34, GOLBAT
 	tr_mon 34, RATICATE
 	end_trainer
 
-	def_trainer 8, "Grunt"
+	def_trainer 8, "Rocket"
 	tr_mon 36, WEEZING
 	end_trainer
 
-	def_trainer 9, "Grunt"
+	def_trainer 9, "Rocket"
 	tr_mon 35, RATICATE
 	tr_mon 36, WEEZING
 	end_trainer
 
-	def_trainer 10, "Grunt"
+	def_trainer 10, "Rocket"
 	tr_mon 32, ZUBAT
 	tr_mon 35, GOLBAT
 	tr_mon 33, MUK
 	end_trainer
 
-	def_trainer 11, "Grunt"
+	def_trainer 11, "Rocket"
 	tr_mon 34, MUK
 	tr_mon 35, HAUNTER
 	tr_mon 36, RATICATE
 	end_trainer
 
-	def_trainer 12, "Grunt"
+	def_trainer 12, "Rocket"
 	tr_mon 23, RATICATE, MALE
 	tr_mon 24, PERSIAN, MALE | ALOLAN_FORM
 	end_trainer
 
-	def_trainer 13, "Grunt"
+	def_trainer 13, "Rocket"
 	tr_mon 37, RATICATE
 	end_trainer
 
-	def_trainer 14, "Grunt"
+	def_trainer 14, "Rocket"
 	tr_mon 35, RATICATE
 	tr_mon 35, GOLBAT
 	end_trainer
 
-	def_trainer 15, "Grunt"
+	def_trainer 15, "Rocket"
 	tr_mon 35, MUK
 	tr_mon 35, WEEZING
 	end_trainer
 
-	def_trainer 16, "Grunt"
+	def_trainer 16, "Rocket"
 	tr_mon 26, MEOWTH, MALE | ALOLAN_FORM
 	tr_mon 26, GASTLY, MALE
 	tr_mon 27, RATICATE, MALE
 	tr_mon 26, RATTATA, MALE | ALOLAN_FORM
 	end_trainer
 
-	def_trainer 17, "Grunt"
+	def_trainer 17, "Rocket"
 	tr_mon 32, GOLBAT
 	end_trainer
 
-	def_trainer 18, "Grunt"
+	def_trainer 18, "Rocket"
 	tr_mon 27, HOUNDOUR
 	tr_mon 28, GOLBAT
 	tr_mon 28, RATICATE
 	end_trainer
 
-	def_trainer 19, "Grunt"
+	def_trainer 19, "Rocket"
 	tr_mon 28, VENONAT
 	tr_mon 28, VENOMOTH
 	end_trainer
 
-	def_trainer 20, "Grunt"
+	def_trainer 20, "Rocket"
 	tr_mon 26, ZUBAT
 	tr_mon 27, GRIMER
 	tr_mon 28, MEOWTH
 	end_trainer
 
-	def_trainer 21, "Grunt"
+	def_trainer 21, "Rocket"
 	tr_mon 26, DROWZEE
 	tr_mon 27, ZUBAT
 	tr_mon 28, HAUNTER
 	end_trainer
 
-	def_trainer 22, "Grunt"
+	def_trainer 22, "Rocket"
 	tr_mon 23, GOLBAT
 	tr_mon 23, HAUNTER
 	tr_mon 23, GOLBAT
 	end_trainer
 
-	def_trainer 23, "Grunt"
+	def_trainer 23, "Rocket"
 	tr_mon 23, KOFFING
 	tr_mon 25, HOUNDOUR
 	tr_mon 23, TENTACOOL
 	end_trainer
 
-	def_trainer 24, "Grunt"
+	def_trainer 24, "Rocket"
 	tr_mon 37, HAUNTER
 	tr_mon 36, WEEZING
 	end_trainer
 
-	def_trainer 25, "Grunt"
+	def_trainer 25, "Rocket"
 	tr_mon 36, TENTACRUEL
 	tr_mon 35, MUK
 	end_trainer
 
-	def_trainer 26, "Grunt"
+	def_trainer 26, "Rocket"
 	tr_mon 23, ZUBAT
 	tr_mon 24, RATICATE
 	tr_mon 25, MURKROW
 	end_trainer
 
 	; unused
-	def_trainer 27, "Grunt"
+	def_trainer 27, "Rocket"
 	end_trainer
 
-	def_trainer 28, "Grunt"
+	def_trainer 28, "Rocket"
 	tr_mon 33, RATICATE
 	end_trainer
 
-	def_trainer 29, "Grunt"
+	def_trainer 29, "Rocket"
 	tr_mon 10, RATTATA
 	tr_mon 10, MEOWTH
 	end_trainer
 
-	def_trainer 30, "Grunt"
+	def_trainer 30, "Rocket"
 	tr_mon 25, GOLBAT
 	tr_mon 25, GOLBAT
 	tr_mon 30, ARBOK
 	end_trainer
 
-	def_trainer 31, "Grunt"
+	def_trainer 31, "Rocket"
 	tr_mon 51, GOLBAT
 	tr_mon 52, WEEZING
 	tr_mon 51, MUK
@@ -3657,28 +3657,28 @@ SECTION "GruntFGroup", ROMX
 GruntFGroup:
 
 	def_trainer_class GRUNTF
-	def_trainer 1, "Grunt"
+	def_trainer 1, "Rocket"
 	tr_mon 10, ZUBAT
 	tr_mon 12, EKANS
 	end_trainer
 
-	def_trainer 2, "Grunt"
+	def_trainer 2, "Rocket"
 	tr_mon 35, ARBOK
 	end_trainer
 
-	def_trainer 3, "Grunt"
+	def_trainer 3, "Rocket"
 	tr_mon 36, UMBREON
 	tr_mon 35, GLOOM
 	end_trainer
 
-	def_trainer 4, "Grunt"
+	def_trainer 4, "Rocket"
 	tr_mon 33, EKANS
 	tr_mon 34, ODDISH
 	tr_mon 35, ARBOK
 	tr_mon 36, GLOOM
 	end_trainer
 
-	def_trainer 5, "Grunt"
+	def_trainer 5, "Rocket"
 	tr_mon 29, ARBOK
 		tr_moves GLARE, SCREECH, ACID, CRUNCH
 	tr_mon 28, QWILFISH
@@ -3687,7 +3687,7 @@ GruntFGroup:
 		tr_moves GROWTH, STUN_SPORE, SLEEP_POWDER, MEGA_DRAIN
 	end_trainer
 
-	def_trainer 6, "Grunt"
+	def_trainer 6, "Rocket"
 	tr_mon 22, EKANS
 	tr_mon 23, ARBOK
 	tr_mon 23, GLOOM
@@ -5004,23 +5004,23 @@ SECTION "KimonoGirlGroup", ROMX
 KimonoGirlGroup:
 
 	def_trainer_class KIMONO_GIRL
-	def_trainer NAOKO, "Rika"
+	def_trainer NAOKO, "Isa"
 	tr_mon 20, FLAREON @ LUM_BERRY
 	end_trainer
 
-	def_trainer SAYO, "Sayo"
+	def_trainer SAYO, "Ico"
 	tr_mon 20, ESPEON @ LUM_BERRY
 	end_trainer
 
-	def_trainer ZUKI, "Zuki"
+	def_trainer ZUKI, "Zoe"
 	tr_mon 20, UMBREON @ LUM_BERRY
 	end_trainer
 
-	def_trainer KUNI, "Kuni"
+	def_trainer KUNI, "Kim"
 	tr_mon 20, VAPOREON @ LUM_BERRY
 	end_trainer
 
-	def_trainer MIKI, "Miki"
+	def_trainer MIKI, "Bea"
 	tr_mon 20, JOLTEON @ LUM_BERRY
 	end_trainer
 
@@ -5859,7 +5859,7 @@ SECTION "PIGroup", ROMX
 PIGroup:
 
 	def_trainer_class PI
-	def_trainer LOOKER, "Looker"
+	def_trainer LOOKER, "Handsome"
 	tr_mon 48, ARCANINE
 	tr_mon 48, ELECTABUZZ
 	tr_mon 50, POLITOED
@@ -7333,7 +7333,7 @@ SECTION "ProtonGroup", ROMX
 ProtonGroup:
 
 	def_trainer_class PROTON
-	def_trainer PROTON1, "Proton"
+	def_trainer PROTON1, "Protón"
 	tr_mon 39, GOLBAT @ KINGS_ROCK, MALE
 		tr_extra INNER_FOCUS
 		tr_evs 252 Spe
@@ -7352,7 +7352,7 @@ ProtonGroup:
 		tr_moves FIRE_BLAST, EXPLOSION, SLUDGE_BOMB, SMOKESCREEN
 	end_trainer
 
-def_trainer PROTON2, "Proton"
+def_trainer PROTON2, "Protón"
 	tr_mon 11, ZUBAT, MALE
 		tr_extra INNER_FOCUS
 		tr_evs 32 Spe
@@ -7463,7 +7463,7 @@ SECTION "ArianaGroup", ROMX
 ArianaGroup:
 
 	def_trainer_class ARIANA
-	def_trainer ARIANA1, "Ariana"
+	def_trainer ARIANA1, "Atenea"
 	tr_mon 40, ARBOK @ POISON_BARB, FEMALE | ARBOK_ARIANA_FORM
 		tr_extra INTIMIDATE
 		tr_evs 252 Atk
@@ -7478,7 +7478,7 @@ ArianaGroup:
 		tr_moves WING_ATTACK, NIGHT_SHADE, CONFUSE_RAY, FEINT_ATTACK
 	end_trainer
 
-	def_trainer ARIANA2, "Ariana"
+	def_trainer ARIANA2, "Atenea"
 	tr_mon 35, ARBOK @ BLACKGLASSES, FEMALE | ARBOK_ARIANA_FORM
 		tr_extra INTIMIDATE
 		tr_evs 216 Atk
@@ -7992,7 +7992,7 @@ SECTION "CynthiaGroup", ROMX
 CynthiaGroup:
 
 	def_trainer_class CYNTHIA
-	def_trainer 1, "Cynthia"
+	def_trainer 1, "Cintia"
 	tr_mon 60, TOGEKISS @ WISE_GLASSES, FEMALE
 		tr_extra SERENE_GRACE
 		tr_evs 252 HP, 164 SAt
@@ -8023,7 +8023,7 @@ endc
 		tr_moves SWORDS_DANCE, NIGHT_SLASH, X_SCISSOR, EARTHQUAKE
 	end_trainer
 
-	def_trainer 2, "Cynthia"
+	def_trainer 2, "Cintia"
 	tr_mon 77, TOGEKISS @ LEFTOVERS, FEMALE
 		tr_extra SERENE_GRACE, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
@@ -9015,7 +9015,7 @@ SECTION "LarryGroup", ROMX
 LarryGroup:
 
 	def_trainer_class LARRY
-	def_trainer 1, "Larry"
+	def_trainer 1, "Laureano"
 	tr_mon 55, TAUROS @ ASSAULT_VEST, MALE
 		tr_extra INTIMIDATE
 		tr_evs 252 Atk, 4 Def, 252 Spe
@@ -9057,7 +9057,7 @@ else
 endc
 	end_trainer
 
-	def_trainer 2, "Larry"
+	def_trainer 2, "Laureano"
 	tr_mon 73, TAUROS @ ASSAULT_VEST, MALE
 		tr_extra INTIMIDATE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
@@ -9104,7 +9104,7 @@ SECTION "VictorGroup", ROMX
 VictorGroup:
 
 	def_trainer_class VICTOR
-	def_trainer 1, "Victor"
+	def_trainer 1, "Víctor"
 	tr_mon 69, "Puka", PIKACHU @ LIGHT_BALL, MALE | PIKACHU_SURF_FORM
 		tr_extra LIGHTNING_ROD, SPE_UP_DEF_DOWN
 		tr_evs 252 SAt, 4 Atk, 252 Spe
@@ -9175,7 +9175,7 @@ YellowGroup:
 		tr_moves SURF, FLY, THUNDERBOLT, QUICK_ATTACK
 	end_trainer
 
-	def_trainer 2, "Amarill"
+	def_trainer 2, "Amarillo"
 	tr_mon 72, "Omny", OMASTAR @ FOCUS_SASH, FEMALE
 		tr_extra SHELL_ARMOR, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe

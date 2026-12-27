@@ -180,7 +180,7 @@ AcademyEarlSpinMovement:
 	step_end
 
 AcademyEarlIntroText:
-	text "¡Earl, yo soy!"
+	text "¡Primo, yo soy!"
 
 	para "Maravillosos son"
 	line "los #mon, ¡sí!"

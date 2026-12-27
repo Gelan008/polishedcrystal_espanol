@@ -283,11 +283,11 @@ TuscanyGivesGiftText:
 
 TuscanyTuesdayText:
 	text "Marta: ¿Conoces a"
-	line "Lune, mi hermana"
+	line "Luna, mi hermana"
 	cont "mayor?"
 
 	para "¿O a mi hermano"
-	line "pequeño, Merlín?"
+	line "pequeño, Miguel?"
 
 	para "Soy la segunda de"
 	line "siete hermanos."

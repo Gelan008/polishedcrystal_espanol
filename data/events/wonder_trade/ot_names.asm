@@ -67,29 +67,29 @@ WonderTradeOTNames1:
 	rawchar "Oak@@@@" ; $40
 	rawchar "Elm@@@@" ; $41
 	rawchar "Ivy@@@@" ; $42
-	rawchar "Birch@@" ; $43
-	rawchar "Rowan@@" ; $44
-	rawchar "Juniper" ; $45
-	rawchar "Sycamor" ; $46
+	rawchar "Abedul@" ; $43
+	rawchar "Serbal@" ; $44
+	rawchar "Encina@" ; $45
+	rawchar "Ciprés@" ; $46
 	rawchar "Kukui@@" ; $47
 	rawchar "Willow@" ; $48
 	rawchar "Samuel@" ; $49
-	rawchar "Samson@" ; $4a
+	rawchar "Gabriel" ; $4a
 	rawchar "Cozmo@@" ; $4b
-	rawchar "Fennel@" ; $4c
+	rawchar "Oryza@@" ; $4c
 	rawchar "Cedric@" ; $4d
 	rawchar "Silktre" ; $4e
 	rawchar "Burnet@" ; $4f
-	rawchar "Mohn@@@" ; $50
+	rawchar "Polo@@@" ; $50
 	rawchar "Krane@@" ; $51
 	rawchar "Bill@@@" ; $52
-	rawchar "Lanette" ; $53
-	rawchar "Brigett" ; $54
+	rawchar "Aredia@" ; $53
+	rawchar "Nereida" ; $54
 	rawchar "Celio@@" ; $55
-	rawchar "Bebe@@@" ; $56
-	rawchar "Amanita" ; $57
-	rawchar "Cassius" ; $58
-	rawchar "Molayne" ; $59
+	rawchar "Tecla@@" ; $56
+	rawchar "Trufa@@" ; $57
+	rawchar "Olivier" ; $58
+	rawchar "Lario@@" ; $59
 	rawchar "Brock@@" ; $5a
 	rawchar "Misty@@" ; $5b
 	rawchar "Surge@@" ; $5c
@@ -118,93 +118,93 @@ WonderTradeOTNames1:
 	rawchar "Mento@@" ; $73
 	rawchar "Koga@@@" ; $74
 	rawchar "Karen@@" ; $75
-	rawchar "Roxanne" ; $76
-	rawchar "Brawly@" ; $77
-	rawchar "Wattson" ; $78
-	rawchar "Flanery" ; $79
+	rawchar "Petra@@" ; $76
+	rawchar "Marcial" ; $77
+	rawchar "Erico@@" ; $78
+	rawchar "Candela" ; $79
 	rawchar "Norman@" ; $7a
-	rawchar "Winona@" ; $7b
-	rawchar "Liza@@@" ; $7c
-	rawchar "Tate@@@" ; $7d
-	rawchar "Wallace" ; $7e
-	rawchar "Juan@@@" ; $7f
-	rawchar "Sidney@" ; $80
-	rawchar "Phoebe@" ; $81
-	rawchar "Glacia@" ; $82
-	rawchar "Drake@@" ; $83
+	rawchar "Alana@@" ; $7b
+	rawchar "Leti@@@" ; $7c
+	rawchar "Vito@@@" ; $7d
+	rawchar "Plubio@" ; $7e
+	rawchar "Galano@" ; $7f
+	rawchar "Sixto@@" ; $80
+	rawchar "Fátima@" ; $81
+	rawchar "Nívea@@" ; $82
+	rawchar "Dracón@" ; $83
 	rawchar "Máximo@" ; $84
-	rawchar "Roark@@" ; $85
+	rawchar "Roco@@@" ; $85
 	rawchar "Garden@" ; $86
 	rawchar "Brega@@" ; $87
-	rawchar "Wake@@@" ; $88
+	rawchar "Mananti" ; $88
 	rawchar "Fantina" ; $89
-	rawchar "Byron@@" ; $8a
-	rawchar "Candice" ; $8b
-	rawchar "Volkner" ; $8c
-	rawchar "Aaron@@" ; $8d
-	rawchar "Bertha@" ; $8e
-	rawchar "Flint@@" ; $8f
-	rawchar "Lucian@" ; $90
+	rawchar "Acerón@" ; $8a
+	rawchar "Inverna" ; $8b
+	rawchar "Lectro@" ; $8c
+	rawchar "Alecrán" ; $8d
+	rawchar "Gaia@@@" ; $8e
+	rawchar "Fausto@" ; $8f
+	rawchar "Delos@@" ; $90
 	rawchar "Cintia@" ; $91
-	rawchar "Cilan@@" ; $92
-	rawchar "Chili@@" ; $93
-	rawchar "Cress@@" ; $94
-	rawchar "Roxie@@" ; $95
-	rawchar "Lenora@" ; $96
-	rawchar "Burgh@@" ; $97
-	rawchar "Elesa@@" ; $98
-	rawchar "Clay@@@" ; $99
-	rawchar "Skyla@@" ; $9a
-	rawchar "Brycen@" ; $9b
-	rawchar "Drayden" ; $9c
+	rawchar "Millo@@" ; $92
+	rawchar "Zeo@@@@" ; $93
+	rawchar "Maíz@@@" ; $94
+	rawchar "Hiedra@" ; $95
+	rawchar "Aloe@@@" ; $96
+	rawchar "Camus@@" ; $97
+	rawchar "Camila@" ; $98
+	rawchar "Yakón@@" ; $99
+	rawchar "Gerania" ; $9a
+	rawchar "Junco@@" ; $9b
+	rawchar "Lirio@@" ; $9c
 	rawchar "Iris@@@" ; $9d
 	rawchar "Ciprián" ; $9e
-	rawchar "Shantal" ; $9f
-	rawchar "Marshal" ; $a0
-	rawchar "Grimsly" ; $a1
+	rawchar "Anís@@@" ; $9f
+	rawchar "Lotto@@" ; $a0
+	rawchar "Aza@@@@" ; $a1
 	rawchar "Catleya" ; $a2
-	rawchar "Alder@@" ; $a3
-	rawchar "Viola@@" ; $a4
-	rawchar "Grant@@" ; $a5
-	rawchar "Korrina" ; $a6
-	rawchar "Ramos@@" ; $a7
-	rawchar "Clemont" ; $a8
+	rawchar "Mirto@@" ; $a3
+	rawchar "Violeta" ; $a4
+	rawchar "Lino@@@" ; $a5
+	rawchar "Corelia" ; $a6
+	rawchar "Amaro@@" ; $a7
+	rawchar "Lem@@@@" ; $a8
 	rawchar "Valeria" ; $a9
-	rawchar "Olympia" ; $aa
-	rawchar "Wulfric" ; $ab
+	rawchar "Ástrid@" ; $aa
+	rawchar "Édel@@@" ; $ab
 	rawchar "Malva@@" ; $ac
-	rawchar "Siebold" ; $ad
-	rawchar "Wiktrom" ; $ae
-	rawchar "Drasna@" ; $af
-	rawchar "Diantha" ; $b0
-	rawchar "Ilima@@" ; $b1
-	rawchar "Lana@@@" ; $b2
+	rawchar "Narciso" ; $ad
+	rawchar "Tileo@@" ; $ae
+	rawchar "Drácena" ; $af
+	rawchar "Dianta@" ; $b0
+	rawchar "Liam@@@" ; $b1
+	rawchar "Nereida" ; $b2
 	rawchar "Kiawe@@" ; $b3
-	rawchar "Mallow@" ; $b4
-	rawchar "Sophcls" ; $b5
-	rawchar "Acerola" ; $b6
-	rawchar "Mina@@@" ; $b7
-	rawchar "Hala@@@" ; $b8
-	rawchar "Olivia@" ; $b9
-	rawchar "Nanu@@@" ; $ba
-	rawchar "Hapu@@@" ; $bb
+	rawchar "Lulú@@@" ; $b4
+	rawchar "Chris@@" ; $b5
+	rawchar "Zarala@" ; $b6
+	rawchar "Rika@@@" ; $b7
+	rawchar "Kaudan@" ; $b8
+	rawchar "Mayla@@" ; $b9
+	rawchar "Denio@@" ; $ba
+	rawchar "Hela@@@" ; $bb
 	rawchar "Kahili@" ; $bc
-	rawchar "Noland@" ; $bd
-	rawchar "Greta@@" ; $be
+	rawchar "Sabino@" ; $bd
+	rawchar "Coro@@@" ; $be
 	rawchar "Tucker@" ; $bf
 	rawchar "Lucy@@@" ; $c0
-	rawchar "Spenser" ; $c1
-	rawchar "Brandon" ; $c2
+	rawchar "Aniceto" ; $c1
+	rawchar "Valente" ; $c2
 	rawchar "Destra@" ; $c3
 	rawchar "Jericor" ; $c4
 	rawchar "Espinal" ; $c5
-	rawchar "Dahlia@" ; $c6
+	rawchar "Delila@" ; $c6
 	rawchar "Kokuran" ; $c7
 	rawchar "Argenta" ; $c8
-	rawchar "Proton@" ; $c9
+	rawchar "Protón@" ; $c9
 	rawchar "Petrel@" ; $ca
 	rawchar "Atlas@@" ; $cb
-	rawchar "Ariana@" ; $cc
+	rawchar "Atenea@" ; $cc
 	rawchar "Jessie@" ; $cd
 	rawchar "James@@" ; $ce
 	rawchar "Cassidy" ; $cf
@@ -214,42 +214,42 @@ WonderTradeOTNames1:
 	rawchar "Attila@" ; $d3
 	rawchar "Hun@@@@" ; $d4
 	rawchar "Domino@" ; $d5
-	rawchar "Miror B" ; $d6
-	rawchar "Matt@@@" ; $d7
-	rawchar "Shelly@" ; $d8
-	rawchar "Archie@" ; $d9
-	rawchar "Tabitha" ; $da
-	rawchar "Courtny" ; $db
-	rawchar "Maxie@@" ; $dc
-	rawchar "Mars@@@" ; $dd
-	rawchar "Jupiter" ; $de
-	rawchar "Saturn@" ; $df
-	rawchar "Charon@" ; $e0
-	rawchar "Cyrus@@" ; $e1
+	rawchar "Discal@" ; $d6
+	rawchar "Matías@" ; $d7
+	rawchar "Silvina" ; $d8
+	rawchar "Aquiles" ; $d9
+	rawchar "Tatiano" ; $da
+	rawchar "Carola@" ; $db
+	rawchar "Magno@@" ; $dc
+	rawchar "Venus@@" ; $dd
+	rawchar "Ceres@@" ; $de
+	rawchar "Saturno" ; $df
+	rawchar "Plutón@" ; $e0
+	rawchar "Helio@@" ; $e1
 	rawchar "N@@@@@@" ; $e2
-	rawchar "Colress" ; $e3
-	rawchar "Gorm@@@" ; $e4
-	rawchar "Bronius" ; $e5
-	rawchar "Rood@@@" ; $e6
-	rawchar "Zinzoln" ; $e7
+	rawchar "Acromo@" ; $e3
+	rawchar "Blau@@@" ; $e4
+	rawchar "Sumra@@" ; $e5
+	rawchar "Ruga@@@" ; $e6
+	rawchar "Menek@@" ; $e7
 	rawchar "Giallo@" ; $e8
 	rawchar "Ryoku@@" ; $e9
-	rawchar "Ghetsis" ; $ea
+	rawchar "Ghechis" ; $ea
 	rawchar "Anthea@" ; $eb
 	rawchar "Concord" ; $ec
-	rawchar "Aliana@" ; $ed
+	rawchar "Amapola" ; $ed
 	rawchar "Begonia" ; $ee
 	rawchar "Celosia" ; $ef
-	rawchar "Mable@@" ; $f0
-	rawchar "Xerosic" ; $f1
-	rawchar "Lysandr" ; $f2
+	rawchar "Melia@@" ; $f0
+	rawchar "Xero@@@" ; $f1
+	rawchar "Lysson@" ; $f2
 	rawchar "Tupp@@@" ; $f3
 	rawchar "Zipp@@@" ; $f4
 	rawchar "Rapp@@@" ; $f5
 	rawchar "Plumera" ; $f6
-	rawchar "Guzma@@" ; $f7
-	rawchar "Faba@@@" ; $f8
-	rawchar "Wicke@@" ; $f9
+	rawchar "Guzmán@" ; $f7
+	rawchar "Fabio@@" ; $f8
+	rawchar "Zyra@@@" ; $f9
 	rawchar "Lusamin" ; $fa
 	rawchar "Candela" ; $fb
 	rawchar "Blanche" ; $fc
@@ -302,7 +302,7 @@ WonderTradeOTNames2:
 	rawchar "Mr.<PK><MN>@@" ; $27
 	rawchar "Eusine@" ; $28
 	rawchar "Cameron" ; $29
-	rawchar "Earl@@@" ; $2a
+	rawchar "Primo@@" ; $2a
 	rawchar "César@@" ; $2b
 	rawchar "Ben@@@@" ; $2c
 	rawchar "Rosa@@@" ; $2d
@@ -313,35 +313,35 @@ WonderTradeOTNames2:
 	rawchar "Randy@@" ; $32
 	rawchar "Maximo@" ; $33
 	rawchar "Felicty" ; $34
-	rawchar "Lune@@@" ; $35
+	rawchar "Luna@@@" ; $35
 	rawchar "Marta@@" ; $36
-	rawchar "Merlín@" ; $37
-	rawchar "Juan@@@" ; $38
-	rawchar "Vero@@@" ; $39
+	rawchar "Miguel@" ; $37
+	rawchar "Josué@@" ; $38
+	rawchar "Vicki@@" ; $39
 	rawchar "Sabino@" ; $3a
-	rawchar "Dominga" ; $3b
-	rawchar "Naoko@@" ; $3c
-	rawchar "Sayo@@@" ; $3d
-	rawchar "Zuki@@@" ; $3e
-	rawchar "Kuni@@@" ; $3f
-	rawchar "Miki@@@" ; $40
+	rawchar "Domingo" ; $3b
+	rawchar "Isa@@@@" ; $3c
+	rawchar "Ico@@@@" ; $3d
+	rawchar "Zoe@@@@" ; $3e
+	rawchar "Kim@@@@" ; $3f
+	rawchar "Bea@@@@" ; $40
 	rawchar "Li@@@@@" ; $41
 	rawchar "Kiyo@@@" ; $42
-	rawchar "Scott@@" ; $43
-	rawchar "Briney@" ; $44
-	rawchar "Stone@@" ; $45
+	rawchar "Treto@@" ; $43
+	rawchar "Arenque" ; $44
+	rawchar "Peñas@@" ; $45
 	rawchar "Wanda@@" ; $46
-	rawchar "Gabby@@" ; $47
-	rawchar "Ty@@@@@" ; $48
+	rawchar "Gabi@@@" ; $47
+	rawchar "Teo@@@@" ; $48
 	rawchar "Rydel@@" ; $49
-	rawchar "Stern@@" ; $4a
-	rawchar "Aarune@" ; $4b
-	rawchar "Lisia@@" ; $4c
+	rawchar "Babor@@" ; $4a
+	rawchar "Perico@" ; $4b
+	rawchar "Ariana@" ; $4c
 	rawchar "Zinnia@" ; $4d
 	rawchar "Inver@@" ; $4e
 	rawchar "Chaz@@@" ; $4f
 	rawchar "Kiri@@@" ; $50
-	rawchar "Johanna" ; $51
+	rawchar "Casilda" ; $51
 	rawchar "Looker@" ; $52
 	rawchar "Malta@@" ; $53
 	rawchar "Quinoa@" ; $54
@@ -350,19 +350,19 @@ WonderTradeOTNames2:
 	rawchar "Maiza@@" ; $57
 	rawchar "Rosanne" ; $58
 	rawchar "Julia@@" ; $59
-	rawchar "Jordan@" ; $5a
-	rawchar "Dexter@" ; $5b
-	rawchar "Keira@@" ; $5c
+	rawchar "Claus@@" ; $5a
+	rawchar "Salomón" ; $5b
+	rawchar "Telma@@" ; $5c
 	rawchar "Fuego@@" ; $5d
 	rawchar "Helena@" ; $5e
-	rawchar "Hawes@@" ; $5f
+	rawchar "Vero@@@" ; $5f
 	rawchar "Charles" ; $60
-	rawchar "Curtis@" ; $61
-	rawchar "Yancy@@" ; $62
-	rawchar "Ingo@@@" ; $63
-	rawchar "Emmet@@" ; $64
+	rawchar "Julián@" ; $61
+	rawchar "Belinda" ; $62
+	rawchar "Fero@@@" ; $63
+	rawchar "Caril@@" ; $64
 	rawchar "Grace@@" ; $65
-	rawchar "Alexa@@" ; $66
+	rawchar "Alexia@" ; $66
 	rawchar "Dexio@@" ; $67
 	rawchar "Sina@@@" ; $68
 	rawchar "Gurkinn" ; $69
@@ -372,8 +372,8 @@ WonderTradeOTNames2:
 	rawchar "Nita@@@" ; $6d
 	rawchar "Evelyn@" ; $6e
 	rawchar "Dana@@@" ; $6f
-	rawchar "Morgan@" ; $70
-	rawchar "Ryuki@@" ; $71
+	rawchar "Aurora@" ; $70
+	rawchar "Olano@@" ; $71
 	rawchar "Gester@" ; $72
 	rawchar "Imakuni" ; $73
 	rawchar "Richie@" ; $74

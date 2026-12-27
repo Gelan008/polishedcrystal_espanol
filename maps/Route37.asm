@@ -80,7 +80,7 @@ SunnyScript:
 	setevent EVENT_GOT_MAGNET_FROM_SUNNY
 	jumpthisopenedtext
 
-	text "Dominga: Eso…"
+	text "Domingo: Eso…"
 
 	para "Mmm…"
 
@@ -95,7 +95,7 @@ SunnyScript:
 	line "#mon con ataque"
 	cont "de tipo Eléctrico."
 
-	para "¡Mi hermana Lune"
+	para "¡Mi hermana Luna"
 	line "dice que potencia"
 	cont "los ataques de"
 	cont "tipo Eléctrico!"
@@ -110,7 +110,7 @@ SunnyDoneScript:
 SunnyNotSundayScript:
 	jumpthisopenedtext
 
-	text "Dominga: ¿No es"
+	text "Domingo: ¿No es"
 	line "hoy domingo?"
 	cont "¡Se me olvidó!"
 	done
@@ -161,9 +161,9 @@ PsychicGregBeatenText:
 	done
 
 MeetSunnyText:
-	text "Dominga: ¡Hola!"
+	text "Domingo: ¡Hola!"
 
-	para "¡Soy Dominga, la"
+	para "¡Soy Domingo, el"
 	line "del domingo!"
 
 	para "¡O sea que hoy es"
@@ -178,10 +178,10 @@ SunnyGivesGiftText:
 
 
 SunnySundayText:
-	text "Dominga: Mis seis"
-	line "hermanos son Lune,"
-	cont "Marta, Merlín,"
-	cont "Juan, Vero y"
+	text "Domingo: Mis seis"
+	line "hermanos son Luna,"
+	cont "Marta, Miguel,"
+	cont "Josué, Vicki y"
 	cont "Sabino."
 
 	para "Todos ellos son"

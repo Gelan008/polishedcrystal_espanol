@@ -40,8 +40,8 @@ TrainerClassNames::
 	li "Pescador"        ; FISHER
 	li "Ornitólogo"      ; BIRD_KEEPER
 	li "Montañero"       ; HIKER
-	li "Rocket"           ; GRUNTM
-	li "Rocket"           ; GRUNTF
+	li "Recluta"          ; GRUNTM
+	li "Recluta"          ; GRUNTF
 	li "#fan"             ; POKEFANM
 	li "#fan"             ; POKEFANF
 	li "Oficial"          ; OFFICERM
@@ -108,15 +108,15 @@ TrainerClassNames::
 	li "Ejecutivo"        ; PROTON
 	li "Ejecutivo"        ; PETREL
 	li "Ejecutivo"        ; ARCHER
-	li "Ejecutivo"        ; ARIANA
+	li "Ejecutiva"        ; ARIANA
 	li "Jefe"             ; GIOVANNI
 	li "Prof. #mon"       ; PROF_OAK
 	li "Prof. #mon"       ; PROF_ELM
 	li "Prof. #mon"       ; PROF_IVY
 	li "Erudito"          ; MYSTICALMAN
 	li "Rey Kárate"       ; KARATE_KING
-	li "As Torre"         ; TOWERTYCOON
-	li "As Fabril"        ; FACTORYHEAD
+	li "Amo Torre"        ; TOWERTYCOON
+	li "Jefe Fábr."       ; FACTORYHEAD
 	li "Jessie"           ; JESSIE_JAMES
 	li "Ex-Elite"         ; LORELEI
 	li "Ex-Elite"         ; AGATHA
@@ -140,7 +140,7 @@ TrainerClassNames::
 	li "Diseñadora"       ; VALERIE
 	li "Entre. <PK><MN>"  ; KUKUI
 	li "Vocalista"        ; PIERS
-	li "Empresario"       ; LARRY
+	li "Empleado"         ; LARRY
 	li "Surfista"         ; VICTOR
 	li "#Maniac"          ; BILL_T
 	li "Entre."           ; YELLOW

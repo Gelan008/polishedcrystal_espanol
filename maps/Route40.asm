@@ -187,7 +187,7 @@ MonicaScript:
 	setevent EVENT_GOT_SHARP_BEAK_FROM_MONICA
 	jumpthisopenedtext
 
-	text "Lune: Este objeto"
+	text "Luna: Este objeto"
 	line "potencia ataques"
 	cont "de tipo Volador."
 
@@ -198,7 +198,7 @@ MonicaScript:
 MonicaNotMondayScript:
 	jumpthistextfaceplayer
 
-	text "Lune: No creo que"
+	text "Luna: No creo que"
 	line "hoy sea lunes."
 	cont "Qué pena…"
 	done
@@ -294,8 +294,8 @@ Route40BeachGuyText2:
 	done
 
 MeetMonicaText:
-	text "Lune: Encantada."
-	line "Soy Lune, la del"
+	text "Luna: Encantada."
+	line "Soy Luna, la del"
 	cont "lunes."
 	done
 
@@ -307,7 +307,7 @@ MonicaGivesGiftText:
 
 
 MonicaMondayText:
-	text "Lune: Mis hermanos"
+	text "Luna: Mis hermanos"
 	line "están repartidos"
 	cont "por todas partes."
 

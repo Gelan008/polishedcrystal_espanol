@@ -463,7 +463,7 @@ ArthurScript:
 	setevent EVENT_GOT_HARD_STONE_FROM_ARTHUR
 	jumpthisopenedtext
 
-	text "Juan: Si un"
+	text "Josué: Si un"
 	line "#mon usa"
 	cont "ataques de tipo"
 	cont "Roca, dale este"
@@ -482,7 +482,7 @@ ArthurScript:
 ArthurNotThursdayScript:
 	jumpthisopenedtext
 
-	text "Juan: Hoy no es"
+	text "Josué: Hoy no es"
 	line "jueves. ¡Qué pena!"
 	done
 
@@ -645,10 +645,10 @@ SchoolboyAlanBooksText:
 	done
 
 MeetArthurText:
-	text "Juan: ¿Quién eres"
+	text "Josué: ¿Quién eres"
 	line "tú?"
 
-	para "Yo soy Juan, del"
+	para "Yo soy Josué, del"
 	line "jueves."
 	done
 
@@ -659,7 +659,7 @@ ArthurGivesGiftText:
 
 
 ArthurThursdayText:
-	text "Juan: Soy Juan,"
+	text "Josué: Soy Josué,"
 	line "del jueves. Soy el"
 
 	para "segundo de siete"

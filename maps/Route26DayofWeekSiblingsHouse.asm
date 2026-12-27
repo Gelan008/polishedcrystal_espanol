@@ -48,30 +48,30 @@ DayOfWeekSiblingsHousePokedexText2:
 	cont "algo útil."
 
 	para "Con cariño,"
-	line "Lune"
+	line "Luna"
 
 	para "¿Seguir leyendo?"
 	done
 
 DayOfWeekSiblingsHousePokedexText3:
-	text "Lunes, Lune"
+	text "Lunes, Luna"
 	line "Ruta 40"
 
 	para "Martes, Marta"
 	line "Ruta 29"
 
-	para "Miércoles, Merlín"
+	para "Miércoles, Miguel"
 	line "Lago de la Furia"
 
-	para "Jueves, Juan"
+	para "Jueves, Josué"
 	line "Ruta 36"
 
-	para "Viernes, Vero"
+	para "Viernes, Vicki"
 	line "Ruta 32"
 
 	para "Sábado, Sabino"
-	line "Ciudad Olivo"
+	line "Ciudad Endrino"
 
-	para "Domingo, Dominga"
+	para "Domingo, Domingo"
 	line "Ruta 37"
 	done

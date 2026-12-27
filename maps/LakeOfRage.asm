@@ -269,7 +269,7 @@ WesleyScript:
 	setevent EVENT_GOT_BLACK_BELT_FROM_WESLEY
 	jumpthisopenedtext
 
-	text "Merlín: Ese"
+	text "Miguel: Ese"
 	line "Cinturón Negro da"
 	cont "más poder a los"
 	cont "ataques de Lucha."
@@ -278,20 +278,20 @@ WesleyScript:
 .NotWednesday:
 	jumpthisopenedtext
 
-	text "Merlín: Hoy"
+	text "Miguel: Hoy"
 	line "no es miércoles."
 	cont "Qué pena."
 	done
 
 .MeetText:
-	text "Merlín: ¿Qué"
+	text "Miguel: ¿Qué"
 	line "tal?"
 
 	para "Dado que hoy"
 	line "es miércoles,"
 
-	para "soy Merlín,"
-	line "la de ese día."
+	para "soy Miguel,"
+	line "el de ese día."
 	done
 
 .GivesGiftText:
@@ -300,7 +300,7 @@ WesleyScript:
 	done
 
 .WednesdayText:
-	text "Merlín: Ya que me"
+	text "Miguel: Ya que me"
 	line "has encontrado,"
 	cont "habrás visto ya a"
 	cont "mis hermanos."

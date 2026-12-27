@@ -749,7 +749,7 @@ FriedaScript:
 	setevent EVENT_GOT_POISON_BARB_FROM_FRIEDA
 	jumpthisopenedtext
 
-	text "Vero: Dáselo a un"
+	text "Vicki: Dáselo a un"
 	line "#mon con ataque"
 	cont "de tipo Veneno."
 
@@ -764,7 +764,7 @@ FriedaScript:
 .NotFriday:
 	jumpthistextfaceplayer
 
-	text "Vero: ¿Hoy no es"
+	text "Vicki: ¿Hoy no es"
 	line "viernes?"
 
 	para "¡Qué rollo cuando"
@@ -950,10 +950,10 @@ Text_RoarOutro: ; text > text
 	done
 
 MeetFriedaText:
-	text "Vero: ¡Yuuuju!"
+	text "Vicki: ¡Yuuuju!"
 	line "¡Es viernes!"
 
-	para "¡Soy Vero, la del"
+	para "¡Soy Vicki, la del"
 	line "viernes!"
 
 	para "¡Mucho gusto en"
@@ -966,7 +966,7 @@ FriedaGivesGiftText:
 	done
 
 FriedaFridayText:
-	text "Vero: Hola, ¿qué"
+	text "Vicki: Hola, ¿qué"
 	line "día te gusta más?"
 
 	para "A mí me encanta"
