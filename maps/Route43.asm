@@ -663,7 +663,7 @@ Route43AdvancedTipsText:
 	para "¡Y una Cápsula"
 	line "Habilidad aumenta"
 
-	para "la opción de crías"
-	line "con una Habilidad"
-	cont "oculta!"
+	para "la probabilidad de"
+	line "crías con"
+	cont "Habilidad oculta!"
 	done

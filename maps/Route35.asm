@@ -267,8 +267,9 @@ TrainerOfficerDirk:
 .NotNight:
 	jumpthisopenedtext
 
-	text "Tus #mon se ven"
-	line "bastante fuertes."
+	text "Tus #mon"
+	line "parecen bastante"
+	cont "fuertes."
 
 	para "Podrías ir a donde"
 	line "sea sin peligro."

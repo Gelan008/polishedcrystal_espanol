@@ -53,7 +53,7 @@ Bug_maniacRobBeatenText:
 Bug_maniacDougSeenText:
 	text "¿Por qué a las"
 	line "chicas no les"
-	cont "agradan los"
+	cont "gustan los"
 	cont "#mon bicho?"
 	done
 

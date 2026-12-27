@@ -110,8 +110,8 @@ KukuiScript:
 	cont "último combate,"
 	cont "¡sí señor!"
 
-	para "¡Tú también te"
-	line "ves más fuerte!"
+	para "¡A ti también se"
+	line "te ve más fuerte!"
 
 	para "Dime, ¿qué tal una"
 	line "revancha?"

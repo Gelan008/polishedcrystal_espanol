@@ -131,8 +131,8 @@ BlackthornGymClairScript:
 
 	para "Si puedes probar"
 	line "que has superado"
-	cont "tus ideales"
-	cont "perezosos, te"
+	cont "tu actitud"
+	cont "perezosa, te"
 	cont "reconoceré como un"
 	cont "entrenador digno"
 	cont "de una Medalla."

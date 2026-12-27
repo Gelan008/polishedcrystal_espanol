@@ -59,8 +59,8 @@ ParryGreetNiteText:
 	done
 
 ParryGenericText:
-	text "¿Se ven bien tus"
-	line "#mon?"
+	text "¿Están en forma"
+	line "tus #mon?"
 
 	para "¡Mi "
 	text_ram wStringBuffer4

@@ -115,8 +115,8 @@ EcruteakGymMortyScript:
 	para "reducir la Defensa"
 	line "Especial."
 
-	para "Úsala si te parece"
-	line "atractiva."
+	para "Úsala si te"
+	line "convence."
 	done
 
 EcruteakGymClosed:

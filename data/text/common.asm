@@ -4087,9 +4087,10 @@ _ItemHappinessRoseButStatFellText::
 	text " se"
 	line "hizo más amigo."
 
-	para "¡Su base "
+	para "¡Bajó su"
+	line ""
 	text_ram wStringBuffer2
-	line "bajó!"
+	text " base!"
 	prompt
 
 SECTION "_ItemStatRoseText", ROMX

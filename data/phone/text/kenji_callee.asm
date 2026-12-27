@@ -2,7 +2,7 @@ KenjiAnswerPhoneText:
 	text_ram wStringBuffer3
 	text " al habla…"
 
-	para "¡<PLAYER>! Hermosa"
+	para "¡<PLAYER>! Bonita"
 	line "mañana, ¿eh?"
 	done
 
@@ -10,16 +10,16 @@ KenjiAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text " al habla…"
 
-	para "¡<PLAYER>! Hermoso"
-	line "clima, ¿eh?"
+	para "¡<PLAYER>! Buen"
+	line "tiempo, ¿eh?"
 	done
 
 KenjiAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text " al habla…"
 
-	para "¡<PLAYER>! Hermosa"
-	line "luz de luna, ¿eh?"
+	para "¡<PLAYER>! Bonita"
+	line "luna, ¿eh?"
 	done
 
 KenjiGreetText:

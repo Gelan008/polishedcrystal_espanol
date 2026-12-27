@@ -81,9 +81,8 @@ GenericTrainerCooltrainermCody:
 	done
 
 .BeatenText:
-	text "¡Rayos! ¡Si tan"
-	line "solo tuviera un"
-	cont "dragón!"
+	text "¡Rayos! ¡Ojalá"
+	line "tuviera un dragón!"
 	done
 
 GenericTrainerCooltrainerfFran:
@@ -96,8 +95,8 @@ GenericTrainerCooltrainerfFran:
 .SeenText:
 	text "¡No puedo"
 	line "permitir que pase"
-	cont "un entrenador sin"
-	cont "nombre!"
+	cont "un entrenador del"
+	cont "montón!"
 
 	para "¡Débora se pondría"
 	line "furiosa!"

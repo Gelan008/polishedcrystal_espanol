@@ -381,7 +381,8 @@ Route42LyraWhirlpoolText:
 	cont "por remolinos."
 
 	para "Debería irme ya."
-	line "¡Me alegró verte,"
+	line "¡Me alegro de"
+	cont "verte,"
 	cont "<PLAYER>!"
 
 	para "¡Hasta luego!"

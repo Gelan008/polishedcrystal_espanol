@@ -129,7 +129,8 @@ CeladonCityRichBoyText:
 	cont "contoneo por la"
 	cont "calle!"
 
-	para "¡La gente me ama!"
+	para "¡La gente me"
+	line "adora!"
 
 	para "Hoy estoy de humor"
 	line "generoso."
@@ -370,9 +371,9 @@ CeladonCityTrainerTips2Text:
 	line "#mon lleno de"
 	cont "potencial."
 
-	para "Prueba a llevarlo"
-	line "a varios lugares,"
+	para "Prueba con"
+	line "distintos lugares,"
 	cont "horas del día y"
-	cont "Piedras Evolutivas"
-	cont "para evolucionar."
+	cont "Piedras"
+	cont "Evolutivas."
 	done

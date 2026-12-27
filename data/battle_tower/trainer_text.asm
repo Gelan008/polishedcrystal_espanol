@@ -55,7 +55,7 @@ _BTWinM3Text:
 
 _BTGreetingM4Text:
 	text "Je, tus #mon"
-	line "se ven muy bien."
+	line "molan bastante."
 	done
 
 _BTLossM4Text:
@@ -421,7 +421,8 @@ _BTGreetingF1Text:
 _BTLossF1Text:
 	text "¡Bien!"
 	line "¡Pan comido!"
-	cont "¡O sea, imposible!"
+	cont "¡O sea, qué"
+	cont "fuerte!"
 	done
 
 _BTWinF1Text:

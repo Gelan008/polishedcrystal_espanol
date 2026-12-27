@@ -97,7 +97,7 @@ PhotoStudioPrestoText:
 
 	para "¡Tu "
 	text_ram wStringBuffer3
-	line "se ve más feliz!"
+	line "parece más feliz!"
 	done
 
 PhotoStudioAlreadyDoneText:

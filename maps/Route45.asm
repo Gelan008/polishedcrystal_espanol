@@ -446,8 +446,9 @@ HikerParry1SeenText:
 	done
 
 HikerParry1BeatenText:
-	text "¡Ja, ja, ja! ¡Vaya"
-	line "pique y qué palo!"
+	text "¡Ja, ja, ja!"
+	line "¡Menuda paliza me"
+	cont "has dado!"
 	done
 
 HikerParryAfterBattleText:

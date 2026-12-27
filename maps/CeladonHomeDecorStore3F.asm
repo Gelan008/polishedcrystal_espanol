@@ -207,8 +207,8 @@ CeladonHomeDecorStore3FAlreadyBoughtText:
 	done
 
 CeladonHomeDecorStore3FYoungsterText:
-	text "¡Esta alfombra se"
-	line "siente muy suave!"
+	text "¡Qué suave es esta"
+	line "alfombra!"
 	done
 
 CeladonHomeDecorStore3FBeautyText:

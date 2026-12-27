@@ -151,7 +151,7 @@ CeladonHomeDecorStore2FPokefanfText:
 
 	para "Pero el Edredón de"
 	line "Pikachu es tan"
-	cont "lindo…"
+	cont "mono…"
 	done
 
 CeladonHomeDecorStore2FDirectoryText:

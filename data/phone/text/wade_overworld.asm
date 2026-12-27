@@ -33,9 +33,9 @@ WadeNumberAcceptedText:
 	done
 
 WadeNumberDeclinedText:
-	text "Vaya. ¡No tengas"
-	line "vergüenza si te"
-	cont "apetece mi número!"
+	text "Vaya. ¡Que no te"
+	line "dé corte pedirme"
+	cont "el número!"
 	done
 
 WadePhoneFullText:

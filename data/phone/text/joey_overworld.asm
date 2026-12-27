@@ -86,7 +86,7 @@ JoeyRematchGiftText:
 	line "me sienta bien!"
 
 	para "Ten, toma esto."
-	line "¡Hazte con ello"
+	line "¡Úsalo para ser"
 	cont "aún más fuerte!"
 
 	para "¡Eso me obligará a"

@@ -124,8 +124,8 @@ CeladonUniversityClassroom1ImakuniScript:
 	done
 
 .Text4:
-	text "Incluso si perdí,"
-	line "¿es tan malo?"
+	text "He perdido, pero"
+	line "¿tan malo es?"
 	done
 
 .Text5:

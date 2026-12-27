@@ -188,7 +188,7 @@ CeladonHomeDecorStore1FAlreadyBoughtText:
 
 CeladonHomeDecorStore1FCooltrainerfText:
 	text "Esta nueva ala"
-	line "se ve más lujosa"
+	line "parece más lujosa"
 	cont "que el Centro"
 	cont "Comercial"
 	cont "principal."

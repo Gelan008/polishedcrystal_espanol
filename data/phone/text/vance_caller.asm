@@ -35,8 +35,8 @@ VanceBattleRematchText:
 	text_ram wStringBuffer5
 	text "."
 
-	para "Ya sabes, ¿donde"
-	line "te conocí?"
+	para "Ya sabes, donde"
+	line "nos conocimos."
 
 	para "¿Quieres luchar?"
 	line "Te espero aquí."

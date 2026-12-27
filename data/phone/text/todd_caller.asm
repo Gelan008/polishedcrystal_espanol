@@ -63,8 +63,8 @@ ToddDepartmentStoreBargainSaleText:
 	para "¿Buscas algo"
 	line "bueno y barato?"
 
-	para "¡No te pierdas tal"
-	line "oportunidad!"
+	para "¡No dejes pasar"
+	line "esta oportunidad!"
 
 	para "¿Eh? ¿Parezco un"
 	line "vendedor? ¡Jeje,"

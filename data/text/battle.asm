@@ -947,7 +947,7 @@ InvalidTypeChangeText:
 
 SketchedText:
 	text "¡<USER>"
-	line "bocetó"
+	line "copió"
 	cont ""
 	text_ram wStringBuffer1
 	text "!"
@@ -2023,8 +2023,8 @@ LoreleiFinalPkmnText:
 	prompt
 
 AgathaFinalPkmnText:
-	text "¡No te creas"
-	line "que ganaste, niño!"
+	text "¡No creas que has"
+	line "ganado, niño!"
 	prompt
 
 StevenFinalPkmnText:
@@ -2119,7 +2119,7 @@ MarlonFinalPkmnText:
 	prompt
 
 ValerieFinalPkmnText:
-	text "Vaya por dios…"
+	text "Vaya por Dios…"
 	prompt
 
 KukuiFinalPkmnText:

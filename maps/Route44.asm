@@ -503,13 +503,13 @@ BirdKeeperVance2BeatenText:
 	done
 
 PsychicPhilSeenText:
-	text "¡Voy a ganar, de"
-	line "forma segura!"
+	text "¡Voy a ganar,"
+	line "seguro!"
 	done
 
 PsychicPhilBeatenText:
-	text "¡Arg…! Una derrota"
-	line "muy impactante…"
+	text "¡Arg…! No me"
+	line "esperaba perder…"
 	done
 
 PokemaniacZachSeenText:

@@ -22,7 +22,7 @@ ArnieDefeatedMonText:
 
 ArnieLostAMonText:
 	text "¿Por casualidad"
-	line "tienes a un"
+	line "tienes un"
 	cont ""
 	text_ram wStringBuffer4
 	text "?"

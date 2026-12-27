@@ -194,8 +194,8 @@ BattleTowerOutsideBeautyScript:
 	iftrue_jumptextfaceplayer .OpenText
 	jumpthistextfaceplayer
 
-	text "¿Qué diablos"
-	line "hacen aquí?"
+	text "¿Qué harán aquí"
+	line "dentro?"
 
 	para "Si el nombre"
 	line "sirve de algo,"

@@ -25,6 +25,6 @@ CeladonOldManSpeechHouseLadyText:
 	text "Siento lo de mi"
 	line "abuelo."
 
-	para "La edad no ha sido"
-	line "amable con él."
+	para "Los años no pasan"
+	line "en balde."
 	done

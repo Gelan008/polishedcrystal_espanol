@@ -76,9 +76,10 @@ ElmPhoneDiscovery1Text:
 	para "¡He hecho un nuevo"
 	line "descubrimiento!"
 
-	para "El tiempo en abrir"
-	line "un Huevo depende"
-	cont "de cada #mon."
+	para "Lo que tarda un"
+	line "Huevo en abrirse"
+	cont "depende de cada"
+	cont "#mon."
 	prompt
 
 ElmPhoneDiscovery2Text:

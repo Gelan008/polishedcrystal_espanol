@@ -119,7 +119,7 @@ GenericTrainerTeacherKathryn:
 
 	text "Cuidar de todos"
 	line "en una excursión"
-	cont "es mucho trabajo."
+	cont "da mucho trabajo."
 	done
 
 GenericTrainerBreederSophie:

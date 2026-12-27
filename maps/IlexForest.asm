@@ -976,8 +976,8 @@ Text_IlexForestMossRock:
 	text "La roca está"
 	line "cubierta de musgo."
 
-	para "Se siente muy"
-	line "fresca al tacto."
+	para "Está fresquita al"
+	line "tacto."
 	done
 
 IlexForestSignpost:

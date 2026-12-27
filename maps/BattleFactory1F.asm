@@ -65,7 +65,7 @@ BattleFactory1FContinueChallenge:
 		cont "salir de la Sala"
 		cont "de Batalla."
 
-		para "Lo lamento mucho,"
+		para "Lo siento mucho,"
 		line "pero tu desafío"
 		cont "se declarará no"
 		cont "válido."
@@ -179,9 +179,9 @@ BattleFactory1FReceptionistScript:
 
 .Explanation:
 	writethistext
-		text "Fábrica Batalla es"
-		line "un recinto donde"
-		cont "luchas usando"
+		text "La Fábrica Batalla"
+		line "es un recinto"
+		cont "donde luchas con"
 		cont "#mon de"
 		cont "préstamo."
 

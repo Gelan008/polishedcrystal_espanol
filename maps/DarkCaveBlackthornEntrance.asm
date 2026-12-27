@@ -48,5 +48,6 @@ DarkCaveBlackthornEntrancePharmacistScript:
 
 	para "Toma unas Gafas de"
 	line "Sol, pero olvida"
-	cont "que me viste, ¿sí?"
+	cont "que me has visto,"
+	cont "¿vale?"
 	done

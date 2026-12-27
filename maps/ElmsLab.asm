@@ -1348,8 +1348,9 @@ ElmGiveMasterBallText2:
 	text "¡La Master Ball es"
 	line "la mejor!"
 
-	para "¡Es la Ball final!"
-	line "¡Atrapa a todo"
+	para "¡Es la Ball"
+	line "definitiva!"
+	cont "¡Atrapa a todo"
 	cont "#mon sin"
 	cont "fallar!"
 

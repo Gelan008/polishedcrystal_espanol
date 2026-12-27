@@ -104,8 +104,8 @@ VioletPokeCenter1FElmsAideScript:
 	line "#mon mientras"
 	cont "te esperaba."
 
-	para "¡Son un gran"
-	line "pasatiempo!"
+	para "Sus cotilleos"
+	line "entretienen mucho…"
 
 	para "En fin, el Prof."
 	line "Elm quiere pedirte"

@@ -258,8 +258,8 @@ CopycatFinalScript:
 	special RefreshSprites
 	jumpthistext
 
-	text "Copiona: ¡Puedes"
-	line "apostarlo! ¡Es la"
+	text "Copiona: ¡Ya te"
+	line "digo! ¡Es la"
 	cont "monda!"
 	done
 

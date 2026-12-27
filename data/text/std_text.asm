@@ -182,9 +182,10 @@ TeamRocketOathText:
 	para "¡Explotar #mon"
 	line "por beneficio!"
 
-	para "¡Todo #mon está"
-	line "para la gloria del"
-	cont "Team Rocket!"
+	para "¡Todo #mon"
+	line "existe para la"
+	cont "gloria del Team"
+	cont "Rocket!"
 	done
 
 IncenseBurnerText:

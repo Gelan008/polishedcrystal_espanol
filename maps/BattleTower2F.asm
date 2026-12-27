@@ -97,8 +97,9 @@ BattleTower2FCherylScript:
 	line "más descubres."
 
 	para "Pero, ¿sabes?"
-	line "¡Amo a los #mon"
-	cont "por eso también!"
+	line "¡Por eso también"
+	cont "me encantan los"
+	cont "#mon!"
 	done
 
 .BeatenText:

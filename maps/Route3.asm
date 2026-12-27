@@ -99,8 +99,8 @@ GenericTrainerFirebreatherOtis:
 	done
 
 .SeenText:
-	text "¡Hace un clima"
-	line "tan bueno como"
+	text "¡Qué buen tiempo"
+	line "hace, como"
 	cont "siempre!"
 	done
 
